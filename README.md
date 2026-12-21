@@ -1,27 +1,28 @@
-# Bounomics Bites — Storytime edition
-58 illustrated fictional Economics stories, with all 84 mapped Cambridge 9708 and IB topic entries retained. White background, Nunito, full-width responsive layout, a separate story slide, economic concept reveal slide, then two interactive questions and a discussion prompt. No student data submitted.
+# Bounomics Bites — Complete subsection edition
+This private replacement package contains 320 new stories mapped to 459 subsection links: all 131 Cambridge AS and 122 A2 three-part numbered objectives (9708, 2026–2028), and 206 Bounomics teaching subdivisions of the 31 numbered IBDP Economics topics (first assessment 2022). IB subdivisions use Bounomics identifiers, not official IB three-part numbering. 148 IB entries are common SL/HL, 58 are HL-only. Closely overlapping objectives across Cambridge and IB reuse the same story. The 58 original overview Bites are removed from the active collection; their URL codes and story IDs are retained as aliases to appropriate new subsection Bites (usually the first subsection). Existing thematic AI illustrations are reused, so illustrations are not bespoke for every story.
 
 ## Preview
-Open index.html in a modern browser. No installation is needed. The separately delivered standalone HTML includes the artwork and fonts. Narration uses browser/OS speech synthesis; choose a natural British English voice if your device offers one. The voice selector and speed setting affect playback. Voice quality varies by device, including when embedded in Google Sites. A direct browser tab can help if speech is blocked in an iframe. No prerecorded audio is included.
+Open index.html in a modern browser, or open the standalone Bounomics_Bites_Preview.html downloaded separately. Pure white backgrounds, Nunito, full-width responsive layout, narrative-first, separate concept summary, two interactive multiple-choice practice questions, discussion prompt. Every original hypothetical story closes with a question revisiting its hook.
+Narration uses browser/OS speech synthesis, prioritising British English voices and permitting voice selection and playback controls. Quality depends on the device, and Google Sites embeds may restrict speech; open the direct URL if necessary. No prerecorded audio or student data collection.
 
-## Existing GitHub Pages repository
-This package uses root-level image and font files, matching Bounomics/bounomics-bites. After review and approval, replace **index.html, style.css, app.js, content-data.js, content.json** in the existing repository root. Keep all existing images, fonts and other files. No changes to the Google Sites links are needed. The ZIP also supplies those image/font files for fresh installations; do not delete existing repository files. The index uses versioned stylesheet and script URLs to avoid stale caches.
+## Deploy to the existing GitHub Pages repository
+After review and approval, replace **index.html, style.css, app.js, content-data.js, content.json** in the existing repository root. Keep all existing images, fonts, and unrelated files. The ZIP uses the root-level asset paths of Bounomics/bounomics-bites and includes image/font files for fresh installs. The former as-subsections.json and as-subsections-data.js are no longer loaded and can be left alone; they are not part of the new active catalogue. The index uses versioned URLs to reduce stale-cache issues.
+GitHub Pages will update after committing to the publishing branch. Do not overwrite unrelated repository content.
 
-For Google Sites: Insert → Embed → By URL; for example:
-- https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:1.1
-- https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:2.4
-- https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6
+## Embed a specific subsection on Google Sites
+Open the live library after deployment, choose course, and use the syllabus map's Copy embed URL button. In Google Sites choose Insert → Embed → By URL and paste. Set approximately 850–1000 px height and adjust after testing. Examples:
+- https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:1.1.3
+- https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:7.1.2
+- https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.4.2
 
-These links will show the redesigned version only after deployment. Direct story links also support ?embed=1&bite=rent&course=HL. Filters: AS, A2, SL, HL, CIE, IB. Set the Google Sites frame height to approximately 850–1000 px and adjust after testing. The continuous story may scroll vertically.
+The included embed-links.csv lists all 459 subsection URLs with qualification, level, parent, title, and story name. Previous two-part URLs will open a corresponding replacement, not the retired overview. The previous story-id query parameter is also aliased.
 
 ## Maintain content
-content.json is the source of truth. Each story contains a unique id, title, topic, description, art index, context, narrative paragraphs, a closingQuestion that revisits the title before revealing the answer, a summary (title, context, explanation, takeaway), original cards (including the two prediction questions, their correct zero-based option and feedback), course prompts and syllabus refs. Edit the narrative and summary to change the story; practice uses the prediction cards. Optionally add separate storyAudio and summaryAudio fields pointing to hosted MP3s of the narrative and concept explanation respectively; each slide uses its own recording before browser narration. No recorded MP3s are supplied.
-
-Run python build.py to regenerate content-data.js and the standalone preview. To add stories, update the art list/alt text in app.js and the syllabus mapping. All 84 numbered topic entries have mapped stories; overlapping concepts share stories rather than reproducing syllabus text. Some IB SL/HL entries include HL-only material. 
-Run node test-logic.cjs to verify all story flows and direct topic links, and node --check app.js for syntax.
+content.json is the sole source of truth; run python build.py to regenerate content-data.js and the standalone preview. Each story has id, title, topic, descriptions, illustration index, narrative paragraphs, closingQuestion, summary and takeaway, two prediction cards with correct zero-based option and feedback, discussion prompt, course prompts and refs. The syllabus rows map curriculum identifiers to story IDs. IB identifiers are local. Existing voices use browser speech synthesis; optionally set storyAudio and summaryAudio to hosted recordings. 
+Run node test-logic.cjs to test all story stages, scoring, direct links and old URL aliases. Review the curriculum mappings and scenarios before classroom publication. Bites are topic introductions, not complete lessons or full diagram/calculation practice.
 
 ## Sources and licences
 - Cambridge 9708 (2026–2028): https://www.cambridgeinternational.org/Images/697423-2026-2028-syllabus.pdf
-- IB Economics (first assessment 2022): https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/economics-guide.pdf
+- IB Economics guide (first assessment 2022, mirrored copy): https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf
 - Illustrations: original AI-generated editorial artwork.
 - Nunito: SIL Open Font License (included).
