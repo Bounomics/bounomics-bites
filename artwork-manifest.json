@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "as-1-1-1",
+    "title": "The billionaire who ran out of Saturday",
+    "file": "story-art/as-1-1-1.jpg",
+    "sha256": "be728156237fb447dea27dd333131e449f831d407d33023b13470b37c6f7b203",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-1-2",
+    "title": "The £50 problem that defeated a government",
+    "file": "story-art/as-1-1-2.jpg",
+    "sha256": "8e7cbaa3d3cd8d94c500b41308fb37a329b8c479051333c0fff27e185f309a6a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-1-3",
+    "title": "The £200 free ticket",
+    "file": "story-art/as-1-1-3.jpg",
+    "sha256": "d9b2301be16e309a09810e727009f71ecb704e7154eff27c76adfd0ec5d5fb05",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-1-4",
+    "title": "One truck. Three disasters.",
+    "file": "story-art/as-1-1-4.jpg",
+    "sha256": "87b074283c3dce418557d52460991b32359750905cedb1466d7a145dbaa7955f",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-2-1",
+    "title": "The experiment that wouldn't behave",
+    "file": "story-art/as-1-2-1.jpg",
+    "sha256": "2fd81bf071bba9bcf83477534e3d957acec52305c0e63b12307695364d67adf9",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-1-2-2",
+    "title": "The newspaper headline that couldn't be proven",
+    "file": "story-art/as-1-2-2.jpg",
+    "sha256": "b16c1b0c002ecfc43ec6c1ee48777fbabf2f9a6b723684885febcd17947c6342",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-1-2-3",
+    "title": "The ice cream shop that raised prices and sold MORE",
+    "file": "story-art/as-1-2-3.jpg",
+    "sha256": "fb3af392469fee73367df7cc7edb9f5fb57b7915502bbaa906c6e8e3bfd6cc5e",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-1-2-4",
+    "title": "The queue that money couldn't fix",
+    "file": "story-art/as-1-2-4.jpg",
+    "sha256": "fa96b741a38998ae95f788ac9de5b79f41bd4fb3c2151b2413c557053a7811d5",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-1-3-1",
+    "title": "The baker who owned nothing",
+    "file": "story-art/as-1-3-1.jpg",
+    "sha256": "3f74f03e4e02a0f158f4d33160343bcabe1393e9e7053137fdb87c4fd9257d24",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-1-3-2",
+    "title": "The machine that made the factory worse",
+    "file": "story-art/as-1-3-2.jpg",
+    "sha256": "2cb7a86582f3c4ae00f02a9add1c743aedd34273552fd87450fae58cd9e04ff0",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-1-3-3",
+    "title": "Four envelopes, one loaf of bread",
+    "file": "story-art/as-1-3-3.jpg",
+    "sha256": "934069ca47719e53ea16929189c30d407c28aa271f6b59b67531716af1e516ab",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-1-3-4",
+    "title": "The sandwich that got faster when nobody finished it",
+    "file": "story-art/as-1-3-4.jpg",
+    "sha256": "b9ae2a43a118e84c1f1238d2b077c29fe3b8ebb67778d4f6f4e807f696828852",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-1-3-5",
+    "title": "The napkin worth more than a kitchen",
+    "file": "story-art/as-1-3-5.jpg",
+    "sha256": "e1f4850dd861cbcc60f88520b05e7f196b5c1e9e066164fec4d2bfb92e50454b",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-4-1",
+    "title": "Three towns. Not enough shoes.",
+    "file": "story-art/as-1-4-1.jpg",
+    "sha256": "bb58ed099b9e114e613b2c7b9933793ba493e9674451a9d0e544e4ec80249198",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-4-2",
+    "title": "One flat. Three families.",
+    "file": "story-art/as-1-4-2.jpg",
+    "sha256": "8648443d1039ccb343441ba53fa477bd8b03dd50d10c43cd512812eb8d42c9d6",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-5-1",
+    "title": "The island that needed two impossible things",
+    "file": "story-art/as-1-5-1.jpg",
+    "sha256": "cf9a6d215e6b981ff12de0e9d7bb4b2e31ef4a23529ba04590cf400532de48f2",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-5-2",
+    "title": "The carpenter who became a terrible fisherman",
+    "file": "story-art/as-1-5-2.jpg",
+    "sha256": "a4bb4efa9b3c65f62097bc3e7b1cb6245b31e114c7c81f069a2d9a605f31f283",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-5-3",
+    "title": "The island that gained a bigger future, then lost it",
+    "file": "story-art/as-1-5-3.jpg",
+    "sha256": "8a865806bbb3d9ef39ace010a6eaf2ef981432df6cae27d6c82376c7ada3ec8a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-5-4",
+    "title": "The empty workshop with an impossible target",
+    "file": "story-art/as-1-5-4.jpg",
+    "sha256": "b9b44f10d94cb9b198b3ed9053255c14ad1b011ad6af820c3c9311a138e4586f",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-1-6-1",
+    "title": "The air that came with a price tag",
+    "file": "story-art/as-1-6-1.jpg",
+    "sha256": "e646f864e792d5131bda5c6cacd2a9f7e072bcfdd782be63d85e03c3e1c96a30",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-1-6-2",
+    "title": "The lighthouse nobody wanted to pay for",
+    "file": "story-art/as-1-6-2.jpg",
+    "sha256": "b84f02944f6fdc7c06b40cbf59436957213155bd174f4da4652d1d8ffc5fb049",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-1-6-3",
+    "title": "The appointment that nobody wanted to book",
+    "file": "story-art/as-1-6-3.jpg",
+    "sha256": "c1f05b44725d9f1e418f4038abc75b6affb491c6c31d42c27720507a1d7b0c28",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-1-6-4",
+    "title": "The warning label that sold fewer drinks",
+    "file": "story-art/as-1-6-4.jpg",
+    "sha256": "d36c1a5f3bf185ffdfe7ef6b08ae55982719ff3cddd3e278d7dfd8800f387c54",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-1",
+    "title": "A thousand fans. Two buyers.",
+    "file": "story-art/as-2-1-1.jpg",
+    "sha256": "23f6b34219ed2b2f31b3b5da0525980d5bec0f8498384466a597a8260d4558e0",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-2",
+    "title": "The sandwich shop with three different appetites",
+    "file": "story-art/as-2-1-2.jpg",
+    "sha256": "44e3aa9123ae11f10109d264a7066719495573caf5f8715dcaf3a731af9964ea",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-3",
+    "title": "The umbrella shop's sunny-day mystery",
+    "file": "story-art/as-2-1-3.jpg",
+    "sha256": "f236db65df3d676949ea90e407ba5c2040ef877092bf84d3e2a283660e4ed901",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-4",
+    "title": "The strawberries that vanished before the price changed",
+    "file": "story-art/as-2-1-4.jpg",
+    "sha256": "c02a17b09fb6eed9d919677a46fa68df4e6e23237395bf4e01dfb2fb30053bf7",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-5",
+    "title": "Ten seconds that made trainers priceless",
+    "file": "story-art/as-2-1-5.jpg",
+    "sha256": "c4a5165a01d5458f6a8508eb819e51fe0bf039fab688675c090d91e5f1618c36",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-1-6",
+    "title": "The bakery's strange disappearance",
+    "file": "story-art/as-2-1-6.jpg",
+    "sha256": "a463f43dc8195cc8801acc9ebb55357b0431ab6de2144af7322d8b026730b7b0",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-1-7",
+    "title": "Two identical queues. Two different mysteries.",
+    "file": "story-art/as-2-1-7.jpg",
+    "sha256": "b05d1714ad43b810dc7d3ae21080c35283734fe6916dbf6de9a00a3e60c02882",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-1",
+    "title": "The coffee shop's three invisible strings",
+    "file": "story-art/as-2-2-1.jpg",
+    "sha256": "a1f0a37d8893d6cf8042fc0d20ed3b10c3ac7166f844eeb11550c913236e2aca",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-2",
+    "title": "The minus sign that told a bigger story",
+    "file": "story-art/as-2-2-2.jpg",
+    "sha256": "cd95e65af35b3f846a06051ae2be82ff01ab7b2339e0ada9795b83074d39f566",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-3",
+    "title": "The pay rise that emptied a noodle shop",
+    "file": "story-art/as-2-2-3.jpg",
+    "sha256": "c3311e94cdcf42d1159b4eb1d1fa90c50bf5ac90cf88b29e4274af6f6d4012ce",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-4",
+    "title": "Four identical price rises. Four different disasters.",
+    "file": "story-art/as-2-2-4.jpg",
+    "sha256": "dcda2a796263e70f2d4c930b520db51555e933dc0d862ab9c18f13c5df188257",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-5",
+    "title": "Ten empty cinema seats aren't always ten empty seats",
+    "file": "story-art/as-2-2-5.jpg",
+    "sha256": "62206d2a39fa24fe1c80862f7b2f44dfbb265bc50fb41ecb56e062f9f4503bde",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-6",
+    "title": "The three shoppers who refused to react alike",
+    "file": "story-art/as-2-2-6.jpg",
+    "sha256": "8cd3ca66eb12721c8d97303d3348cc8c55d96758371e64a084361f328ba8a3af",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-2-7",
+    "title": "The cinema that made more money by charging less",
+    "file": "story-art/as-2-2-7.jpg",
+    "sha256": "29711fdbda3df6be6896ebea3cb5b62e7863c814c6e5aa58c3a285580e0db604",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-2-8",
+    "title": "The price rise that almost ruined a café",
+    "file": "story-art/as-2-2-8.jpg",
+    "sha256": "45e9788307b753dd876996a075523ec555dfe93f3c33b436cba3b9cd47bf7ece",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-3-1",
+    "title": "The hotel that turned down a fortune",
+    "file": "story-art/as-2-3-1.jpg",
+    "sha256": "88bace2dd7eef508f7c4ef2955ace9f9868f7db5a3edebe94db0aecca3c43a08",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-3-2",
+    "title": "The muffin maker who beat a florist",
+    "file": "story-art/as-2-3-2.jpg",
+    "sha256": "2f1c36e2cba58a23e60ceca63b31af1b4d92ba29629a11d65c6508fd189d3d72",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-3-3",
+    "title": "Four stalls. One price rise. Four reactions.",
+    "file": "story-art/as-2-3-3.jpg",
+    "sha256": "08926c4b9e595470317e966826a215128d98a7ce65da6127bc0ab80e0d3d1fdb",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-3-4",
+    "title": "Money can't make strawberries grow overnight",
+    "file": "story-art/as-2-3-4.jpg",
+    "sha256": "0cd5c7e89b95478e265876527659b9accd6801305172bdafd6a9d8c9b71a9ec4",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-3-5",
+    "title": "The festival that rewarded the fastest seller",
+    "file": "story-art/as-2-3-5.jpg",
+    "sha256": "4ee091086b1014f6ca120dae39a062f3b82baf3d8b7fe7177a4312a120f677c7",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-2-4-1",
+    "title": "The mango market that priced itself",
+    "file": "story-art/as-2-4-1.jpg",
+    "sha256": "9b42c75328bf3de1fbe5ae8f6f1bc44193fdb312ac0e66d4600310f989fa8c0a",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-2-4-2",
+    "title": "The fisherman who hoped for empty nets",
+    "file": "story-art/as-2-4-2.jpg",
+    "sha256": "df275fc7abe8e5bfdc67c579951fc978fb97973a78bfd365af03e3841e7fc6c4",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-4-3",
+    "title": "The coffee price rise that reached the tea shop",
+    "file": "story-art/as-2-4-3.jpg",
+    "sha256": "4af3d3ddabf90337150837653b317d172407a6c9a21ddb92afaaa4de2ab385ee",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-4-4",
+    "title": "The message nobody had to send",
+    "file": "story-art/as-2-4-4.jpg",
+    "sha256": "74e75db6d744c525fffc28b8cc47f2bfd6ce74e9003f882bd4e83ab2b65243aa",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-5-1",
+    "title": "The £40 you never saw in your bank account",
+    "file": "story-art/as-2-5-1.jpg",
+    "sha256": "77cd79d554dcdf21908c0ad63acbf918c00bfbdd9d2e0062ec4bb548f21fb089",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-5-2",
+    "title": "The artist who was paid £65 and gained £25",
+    "file": "story-art/as-2-5-2.jpg",
+    "sha256": "4c8179dca05b22b21c3e913f057c483b03d929b96791db37088cfa364eed9f2e",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-2-5-3",
+    "title": "The price cut that opened an invisible door",
+    "file": "story-art/as-2-5-3.jpg",
+    "sha256": "a8913f4cc6450f45f6f9ac8a7ad0685ceac8eb59171db2ae759268db13cfe48a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-2-5-4",
+    "title": "The frost that hurt two markets differently",
+    "file": "story-art/as-2-5-4.jpg",
+    "sha256": "c32030a3a3893475b2284a615526e290ff23e4c8e6551057c630deca4d645282",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-3-1-1",
+    "title": "The streetlight nobody ordered",
+    "file": "story-art/as-3-1-1.jpg",
+    "sha256": "e805ed220e942198ebf62e2e344e1c90561305cc1c8525e39303aa633f86989b",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-3-1-2",
+    "title": "The town that ignored doctors and bought sweets",
+    "file": "story-art/as-3-1-2.jpg",
+    "sha256": "2a12c5654bd7611e6a5d9751812f3d5394ff3cebf1845d35cfc1c9e31fc1c74f",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-3-1-3",
+    "title": "The government that wanted one price lower and another higher",
+    "file": "story-art/as-3-1-3.jpg",
+    "sha256": "2818a5c54276fd48fed4ebd44d2dd60260d083c61ad75b5b5e7346b9478f282e",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-1",
+    "title": "Who stole the extra pound?",
+    "file": "story-art/as-3-2-1.jpg",
+    "sha256": "6076d6c0248ccfb76ccde5e4a447681766d3bf84f0514515390379d022799cc9",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-2",
+    "title": "The bus fare that swallowed a subsidy",
+    "file": "story-art/as-3-2-2.jpg",
+    "sha256": "6ef0d09f6cac9820d5da1d8e47203585819815aa1687f791156a80c7285afb9e",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-3",
+    "title": "The swimming lesson that could make a town better but not a firm richer",
+    "file": "story-art/as-3-2-3.jpg",
+    "sha256": "284521a8d3af04d659cb252533b6ff2389066bea6ff6f0d191b0f862d56a7c64",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-4",
+    "title": "The cheap flat that nobody could find",
+    "file": "story-art/as-3-2-4.jpg",
+    "sha256": "df41b78629194f95648891cb5d2739d103a958ec55fc97e1466c2afd165d741b",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-5",
+    "title": "The warehouse that bought summer and sold winter",
+    "file": "story-art/as-3-2-5.jpg",
+    "sha256": "7be21cdacdcbaa2c8ad9877623682f96ef75c2f8db17338aad45c17cd1af9dfd",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-3-2-6",
+    "title": "The menu that changed your mind without changing the price",
+    "file": "story-art/as-3-2-6.jpg",
+    "sha256": "8f18d93089c46b3d8302b142f042d6ddda6b1bcda7991f3d4d4bfd7b88a32bc4",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-3-3-1",
+    "title": "Same salary. Completely different lives.",
+    "file": "story-art/as-3-3-1.jpg",
+    "sha256": "3e6060d8133e2ae6b57128ba336633250ef9f687eedcec0ad2b2d7f44a3cd7c6",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-3-3-2",
+    "title": "Two identical averages hiding two different towns",
+    "file": "story-art/as-3-3-2.jpg",
+    "sha256": "0ce4c6e83ecfb0c9500273d1b4797dac07b154d60eb71c0bc2e90397270e6f12",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-3-3-3",
+    "title": "Two graduates. Same salary. Different starting line.",
+    "file": "story-art/as-3-3-3.jpg",
+    "sha256": "2e73f67df9eb1ee0645733fc52aa8e0121bd121ea40c1f275a5a0859c5587d7c",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-3-3-4",
+    "title": "Two shopping baskets, one city",
+    "file": "story-art/as-3-3-4.jpg",
+    "sha256": "2380f240196bf261b92ae0a10869bab4377886568c800e455b3a908db4b59408",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-1-1",
+    "title": "The town that counted bread three times",
+    "file": "story-art/as-4-1-1.jpg",
+    "sha256": "9288dc24f6b5a09dc519aacda623e1c123410496ef7d6311f70eb7834550b505",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-1-2",
+    "title": "The factory with two passports",
+    "file": "story-art/as-4-1-2.jpg",
+    "sha256": "f7f9e7589aee8d79cdf91912d8b2d78af19c02eb45696e24b4d99843385af513",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-1-3",
+    "title": "The £120 purchase that wasn't worth £120",
+    "file": "story-art/as-4-1-3.jpg",
+    "sha256": "5942535f8f513c9e1b4d796403cfae634c982d841ccde34e92c480f104b32ba9",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-1-4",
+    "title": "The million pounds that quietly lost £100,000",
+    "file": "story-art/as-4-1-4.jpg",
+    "sha256": "02a4f7df002a7072b4c312a03f829909bc03c87f986f3770148143e63eee6a42",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-2-1",
+    "title": "The ten-pound note that worked all day",
+    "file": "story-art/as-4-2-1.jpg",
+    "sha256": "4246adda85ce0819538c2d4efcf1a01ba2ff76a05a5210b58426d212ca58346b",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-2-2",
+    "title": "The river that kept losing water",
+    "file": "story-art/as-4-2-2.jpg",
+    "sha256": "a050ea0188beae13f3b9144ce613d08187137d1c9247de4cf2551ac7d1fd197f",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-2-3",
+    "title": "The warehouse full of bad news",
+    "file": "story-art/as-4-2-3.jpg",
+    "sha256": "42d48e39e369619492e6be2a931d4c681ab517881026367175217645e8ed819f",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-1",
+    "title": "The queue that fooled a journalist",
+    "file": "story-art/as-4-3-1.jpg",
+    "sha256": "c155c610f137af271619bcd7e22e607f217d605521e6af5b7a264ccd6bdef1b1",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-2",
+    "title": "The four strangers who kept a factory alive",
+    "file": "story-art/as-4-3-2.jpg",
+    "sha256": "62f1ed74ae8ddadafe7cd083bc6d92f955f8595bfaf0f3fb72b4b6848bbbf3bd",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-3",
+    "title": "The day everybody postponed shopping",
+    "file": "story-art/as-4-3-3.jpg",
+    "sha256": "910f391d1d10de29ca2702f78cbc45fd91f615eb5a2f38385f5558f66f21db39",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-4",
+    "title": "The shrinking shopping trolley",
+    "file": "story-art/as-4-3-4.jpg",
+    "sha256": "ac0966a6dfecde8a1ddf9e6d11b41ba52d3849652253a3a3bfd670e51172d6a1",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-5",
+    "title": "The pay-day surprise that changed nothing on the price tags",
+    "file": "story-art/as-4-3-5.jpg",
+    "sha256": "f0dbfeeac4e0b15539dff82b76930a04e315dae7ba920956b9f80029b096ac09",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-3-6",
+    "title": "One thousand factories and one misleading success story",
+    "file": "story-art/as-4-3-6.jpg",
+    "sha256": "7ab21a691d0ff2a24927df2b3fd5d37c6b81cbff0cfe04b91d5c41c0cba04e5e",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-7",
+    "title": "The invoice that hit every factory",
+    "file": "story-art/as-4-3-7.jpg",
+    "sha256": "f2fb13ff7acfce21980b6c940f927f4f3443e3eb0e284b0a9f1985f15357f18a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-8",
+    "title": "The economy that ran out of elbows",
+    "file": "story-art/as-4-3-8.jpg",
+    "sha256": "1f288e28538d08c65386a9c2f628a7be18817c33b91d241d03673462df60e38b",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-9",
+    "title": "A storm and a train change tomorrow",
+    "file": "story-art/as-4-3-9.jpg",
+    "sha256": "6bb06502d1af454c8fc149109f4072df5a069d23809155ff9ebe15521d8e2cab",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-10",
+    "title": "The graph that lied by looking the same",
+    "file": "story-art/as-4-3-10.jpg",
+    "sha256": "c7b9d0731b7b1d81afe49f10662d874273a672e2f6bf9f239bcd416576595457",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-11",
+    "title": "The warehouse versus the queue",
+    "file": "story-art/as-4-3-11.jpg",
+    "sha256": "997ffe30d58588896318ff04e2ca58ad6dadf91ea4d19f955c598aa838157368",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-3-12",
+    "title": "Two booms. One price problem.",
+    "file": "story-art/as-4-3-12.jpg",
+    "sha256": "6b57fc93d40d5972e18697c53407b1af654bb4bdd6f81c5103e8d2b422cfe3e3",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-4-1",
+    "title": "The bakery that got bigger without getting richer",
+    "file": "story-art/as-4-4-1.jpg",
+    "sha256": "289793ef9d63bc23565e4942287c99936899b74c503cad6b9b26c1d374e71c4c",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-4-2",
+    "title": "The smaller country that won the growth race",
+    "file": "story-art/as-4-4-2.jpg",
+    "sha256": "45685daa6d30d59d54559469724cdd90d98690d340b87684fcd378ff14558c74",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-4-3",
+    "title": "The country that got richer on paper",
+    "file": "story-art/as-4-4-3.jpg",
+    "sha256": "cedca959834b9b9f0e2e3cc9afa4704bb65d7e2d278d4ce1e27ed1b908992e5d",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-4-4",
+    "title": "The carpenter who built tomorrow",
+    "file": "story-art/as-4-4-4.jpg",
+    "sha256": "9279d6078f11b10863aae7fe7684fb6386383f9fbcc40f304c771a72e610a783",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-4-5",
+    "title": "The village that grew and complained",
+    "file": "story-art/as-4-4-5.jpg",
+    "sha256": "8af08b942e2bf84892d065860a4548d95f547a7338e8abb5197d7d0608e4990d",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-5-1",
+    "title": "The unemployed person who wasn't unemployed",
+    "file": "story-art/as-4-5-1.jpg",
+    "sha256": "d95e339ae1054ff005fe334ad842e9972df94b704a88f47c8242beb872184375",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-5-2",
+    "title": "The jobless people who disappeared from the statistics",
+    "file": "story-art/as-4-5-2.jpg",
+    "sha256": "31c2115e3fd7ebd2199594d89ce67ceabab92c28cfaa748cc3acecfada447d7b",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-5-3",
+    "title": "Five jobless people. Five different problems.",
+    "file": "story-art/as-4-5-3.jpg",
+    "sha256": "ccb1fd061206875a9e1546a39fb33a67ba231f9d06fb828499ab965c8477a9aa",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-4-5-4",
+    "title": "The empty café table that cost the government money",
+    "file": "story-art/as-4-5-4.jpg",
+    "sha256": "c557e4ba56641f2c748ce26182e3bc80d4f3215f4ea1783ae1b90a36d53bcb6a",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-4-6-1",
+    "title": "Inflation fell. Why did my shopping get dearer?",
+    "file": "story-art/as-4-6-1.jpg",
+    "sha256": "729fce7802528347d6cff09b395368f4ff44d9784c05a808c4ae6f88dc684685",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-6-2",
+    "title": "The shopping basket nobody actually bought",
+    "file": "story-art/as-4-6-2.jpg",
+    "sha256": "d812a727439f80ca53818c4f13be4e578143535d001aecaa7fa4687eb54d3e9f",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-6-3",
+    "title": "The pay rise that made someone poorer",
+    "file": "story-art/as-4-6-3.jpg",
+    "sha256": "2a1e9c43a9df4cef2268c0039ac1855c2f2ca5d5426f333bdf09064992e50001",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-4-6-4",
+    "title": "Same inflation. Different culprit.",
+    "file": "story-art/as-4-6-4.jpg",
+    "sha256": "dfe4f8d072562a36728352847e12aa6d787a135cf357613baac52400c5e4533f",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-4-6-5",
+    "title": "The price rise that helped the person in debt",
+    "file": "story-art/as-4-6-5.jpg",
+    "sha256": "7f5f54fac3716fe30be51fca7a2a20d7ca2e6d96dec465a66f095937a59ec8a2",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-5-1-1",
+    "title": "Three promises that might not fit together",
+    "file": "story-art/as-5-1-1.jpg",
+    "sha256": "d1d3abaf1adb19335adc5588cd4655fc0bbbc4e77c0969395aedc0730ecbe160",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-5-2-1",
+    "title": "The government with a shopping list bigger than a city",
+    "file": "story-art/as-5-2-1.jpg",
+    "sha256": "3665e5ca978007fc6869b05f785ebd5d2e02e26847e445c7e1ab71bad85399ab",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-5-2-2",
+    "title": "The missing £10 billion",
+    "file": "story-art/as-5-2-2.jpg",
+    "sha256": "1491e7f8e63ed45c1c7352750e99afaf59f05c049012500e1afbc8766a6d68f2",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-5-2-3",
+    "title": "The debt that refused to disappear",
+    "file": "story-art/as-5-2-3.jpg",
+    "sha256": "881c16724caaa40b61d01380e5914b396656950a84e09abe3d166c14df5e2508",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-5-2-4",
+    "title": "The tax you never saw on your payslip",
+    "file": "story-art/as-5-2-4.jpg",
+    "sha256": "2a4f6a96872510d7f6cfbd5c5c284edce76134921404c671376a340c378d339b",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-5-2-5",
+    "title": "The two invoices that weren't the same",
+    "file": "story-art/as-5-2-5.jpg",
+    "sha256": "f898f7eb6a99f7ce275309217f8f9862e5a07c214582a073fa8a220b8b4f65ab",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-5-2-6",
+    "title": "Two governments. Opposite pedals.",
+    "file": "story-art/as-5-2-6.jpg",
+    "sha256": "bc1e5f83e64ff4d5ba350aad9275568e554b8b2e6cf5ca639dcc02c9be5e927a",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-5-2-7",
+    "title": "The road that spent more than its own price",
+    "file": "story-art/as-5-2-7.jpg",
+    "sha256": "5f5eeeef32f452a4b5309160d4f18ec1a86c28245be21a285ffb5e21424c2387",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-5-3-1",
+    "title": "The announcement that stopped a house purchase",
+    "file": "story-art/as-5-3-1.jpg",
+    "sha256": "9f03593613cf5bf70824f55e1ad09959a0d83570ff6773e5c49ae40736682b3c",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-5-3-2",
+    "title": "Three ways to lock the loan office",
+    "file": "story-art/as-5-3-2.jpg",
+    "sha256": "d697dc6d4f263c51ca9bbd76b8504052c662d9e5cb690b7e12708b0532ab1a4b",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-5-3-3",
+    "title": "The central bank that pressed opposite buttons",
+    "file": "story-art/as-5-3-3.jpg",
+    "sha256": "287ea5f22a4dbe4e46161bc92eb6f391cec8e9c5d9de5c5ec6ca9001e7c36587",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-5-3-4",
+    "title": "The house purchase that disappeared",
+    "file": "story-art/as-5-3-4.jpg",
+    "sha256": "0833e4d02c702f7d4d95caf57b3a96eb40cda7ea9181d1ed321184bdaf7bd480",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-5-4-1",
+    "title": "The advertising campaign a factory desperately didn't need",
+    "file": "story-art/as-5-4-1.jpg",
+    "sha256": "fa8bfb82b382bea03035e144b3ad7ec21efaabfa77d534113d802b39d458a194",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-5-4-2",
+    "title": "The town that found an extra hour in every hour",
+    "file": "story-art/as-5-4-2.jpg",
+    "sha256": "2bb6a8e99cc24f1ace2097a8db5c09562466b92198b028b493defc8d57a27dc2",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-5-4-3",
+    "title": "The bridge, the school and the secret they share",
+    "file": "story-art/as-5-4-3.jpg",
+    "sha256": "f2539da65f95dfae042eac4bb20f17e1298cc946991d559a9b83207261f37146",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-5-4-4",
+    "title": "The town that grew without more traffic in the queue",
+    "file": "story-art/as-5-4-4.jpg",
+    "sha256": "512e1ffc29557f168a96c4db339ecd3547146f7f21b45ac5c523b06f40b3b216",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-6-1-1",
+    "title": "The surgeon who hired a worse gardener",
+    "file": "story-art/as-6-1-1.jpg",
+    "sha256": "3b66ae9bf97beff689daaaf28a073451fc3640688f2bd7b1d6c93f6ad32949a6",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-6-1-2",
+    "title": "How two islands ate more without growing more food",
+    "file": "story-art/as-6-1-2.jpg",
+    "sha256": "6f29e2187f485618c7f522668801410472c5094d7f905f5bbc94004c386dedf8",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-6-1-3",
+    "title": "The fish that bought more chips",
+    "file": "story-art/as-6-1-3.jpg",
+    "sha256": "501b2708d5d11e4e4ed0ea1dcfda8b69bb6ad5a74f25b874be7177c71b4e2929",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-6-1-4",
+    "title": "The farmer who couldn't become a programmer overnight",
+    "file": "story-art/as-6-1-4.jpg",
+    "sha256": "a7b7caf303e59a3b57dcff07388a305e467fe84753aadafdecbc9556261e9c34",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-6-2-1",
+    "title": "The shoe shop protected by an invisible fence",
+    "file": "story-art/as-6-2-1.jpg",
+    "sha256": "c0a5f4700f2f41420edb57a669fabacb47a9d8158dcacc559aeca950ab223a10",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-6-2-2",
+    "title": "The border with five different barriers",
+    "file": "story-art/as-6-2-2.jpg",
+    "sha256": "ebe6280141b008371bd7e55d1abe7cdd45c663b180387d977cb87022cec3d0b9",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-6-2-3",
+    "title": "The factory that asked to be protected from a fair fight",
+    "file": "story-art/as-6-2-3.jpg",
+    "sha256": "b557abc2d11d0ef4afdc2cbe74d510c3169a6fcc5f8a1712020978f5374db93f",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-6-3-1",
+    "title": "Four ways money can arrive from abroad",
+    "file": "story-art/as-6-3-1.jpg",
+    "sha256": "6854ca57abf2ca2071bb2ca6719162c49539249d194bc9c024eb767f83ab1bea",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-6-3-2",
+    "title": "The missing billions in the trade headline",
+    "file": "story-art/as-6-3-2.jpg",
+    "sha256": "a09cc2aff87dead1220c81ae5657f1a9c5eecd16248b98d66772aabdeba53577",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-6-3-3",
+    "title": "The country with an appetite it couldn't afford from exports",
+    "file": "story-art/as-6-3-3.jpg",
+    "sha256": "5987b214a7479f4cd6cab8cd62c67da87cb0f8b913e3ae18d806dc3289cd32d2",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "as-6-3-4",
+    "title": "The country that bought tomorrow on credit",
+    "file": "story-art/as-6-3-4.jpg",
+    "sha256": "a227516669e63270d0f9c6d3a12928f4a06702ba2227d8f64f7cce83065770de",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "as-6-4-1",
+    "title": "How £100 became $125 without making you richer",
+    "file": "story-art/as-6-4-1.jpg",
+    "sha256": "286a70260c79006670fa4a2d353db0fd4069b49b8005541939d1c788d5b5f70b",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-6-4-2",
+    "title": "The place where people buy money with money",
+    "file": "story-art/as-6-4-2.jpg",
+    "sha256": "683d4198822716509ebc60cd8ef55af9184781d4f470dc94eaee5ab8cb82dc41",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-6-4-3",
+    "title": "The holiday that went on sale while you slept",
+    "file": "story-art/as-6-4-3.jpg",
+    "sha256": "64f9f90ddb498f9c089913cc63219fb64c89e3a4e831769ed20dc5afb54454ee",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-6-4-4",
+    "title": "The concert that made a currency more popular",
+    "file": "story-art/as-6-4-4.jpg",
+    "sha256": "302978e65bfdfb3df38c87b71c4486c7ae599be518c579e8fef54db3d281db55",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-6-4-5",
+    "title": "The cheaper pound that helped and hurt the same factory",
+    "file": "story-art/as-6-4-5.jpg",
+    "sha256": "896234ac075d621c716266ed6d719f40d564025b3b854e232d84b73cb3fc5a07",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "as-6-5-1",
+    "title": "Two identical deficits. Only one is frightening.",
+    "file": "story-art/as-6-5-1.jpg",
+    "sha256": "21d36db98e6e94f6d8115c6e3c400a71c1a7e92ba3f1773a55335df4985a4dbe",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "as-6-5-2",
+    "title": "Four ministers. One problem. Four opposite instincts.",
+    "file": "story-art/as-6-5-2.jpg",
+    "sha256": "ce11d684ce71f73f8fa527a07e547fc08be5ccff0c60456a899123fedac3de77",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-1-1",
+    "title": "The pizza slice that barely counted",
+    "file": "story-art/a2-7-1-1.jpg",
+    "sha256": "699c7924466785db7a5151aebdbc8d3cb8021eca5c08b853e27587c9449508f0",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-1-2",
+    "title": "The free ice cream nobody wanted",
+    "file": "story-art/a2-7-1-2.jpg",
+    "sha256": "36252da122077151218e89c63f7150cc9f4b6f1f9b5fc984c9f2646405d65efd",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-1-3",
+    "title": "The student who bought happiness with noodles",
+    "file": "story-art/a2-7-1-3.jpg",
+    "sha256": "059b66b6926ac9e92c8e46bdce3a6bc75177bb59a15ef01b01ca6a1973e2f838",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-1-4",
+    "title": "The badge that only became desirable at £10",
+    "file": "story-art/a2-7-1-4.jpg",
+    "sha256": "9cd80584779a91a169fc27567acb178995316a8bc6069600d04a1c817adc92f1",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-1-5",
+    "title": "The expensive coffee that tasted exactly the same",
+    "file": "story-art/a2-7-1-5.jpg",
+    "sha256": "920b01cd186ec6e2c6381a9ff823b04c1058795abf32e0365ba21c378978e297",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-2-1",
+    "title": "Two perfect Saturdays. Only one can happen.",
+    "file": "story-art/a2-7-2-1.jpg",
+    "sha256": "f6a9bc51b521b0156c8e96d154f512e4b9ae3311656c8dc6b70e9d22ec40fc68",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-2-2",
+    "title": "The menu that doubled without adding a dish",
+    "file": "story-art/a2-7-2-2.jpg",
+    "sha256": "c0a01b234d3653d48644f222077d1e53ad23d5ca201018e80fd6faa417b1532a",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-2-3",
+    "title": "The rice that got dearer and sold MORE",
+    "file": "story-art/a2-7-2-3.jpg",
+    "sha256": "1ae68bdbb6e83d4e2277bb630797c560ce582f9f5551f4c19b74a372791ff46c",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-2-4",
+    "title": "The shopper whose preferences went in a circle",
+    "file": "story-art/a2-7-2-4.jpg",
+    "sha256": "e5cad03ba861396d25b8ab315c4365b4499c9227eea6c7a5a0157a7af79de8a0",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-3-1",
+    "title": "The perfect factory making exactly the wrong thing",
+    "file": "story-art/a2-7-3-1.jpg",
+    "sha256": "75908a812c48b6cc84885f04dc67e1ecd07ec6f66de8e927035c3e43a46a27ae",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-3-2",
+    "title": "The loaf that wasn't worth baking",
+    "file": "story-art/a2-7-3-2.jpg",
+    "sha256": "64e9fefb062c592e9d9f9d82b7d2e1ba7b31ccebab26c686f8987d30b779772c",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-3-3",
+    "title": "The lunch deal that made both children richer",
+    "file": "story-art/a2-7-3-3.jpg",
+    "sha256": "b822e951d525316d363480627cb3dc0bb515309b5da40038b903f4fe6e7ad388",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-3-4",
+    "title": "The expensive mistakes a bicycle factory celebrated",
+    "file": "story-art/a2-7-3-4.jpg",
+    "sha256": "13484d14b2a372f2476b3d6e67b325e65486bf50e754726bf00019572d1917bd",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-3-5",
+    "title": "The £5 taxi with an invisible bill",
+    "file": "story-art/a2-7-3-5.jpg",
+    "sha256": "e502a46d556da96f2c7643738a971fd8033b7ed83771d86ef2e9b5af4bee1aee",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-3-6",
+    "title": "The siren everybody wanted but nobody bought",
+    "file": "story-art/a2-7-3-6.jpg",
+    "sha256": "49a41dc2031249cc75f628eb8a70a45a6078eb10b3548a0c377c741810d1cf5e",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-4-1",
+    "title": "The £8 shirt that really cost £11",
+    "file": "story-art/a2-7-4-1.jpg",
+    "sha256": "78b1c4ba1c582210937ec13ebaa7960687d7864f086029181624372f584e7fe4",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-4-2",
+    "title": "The lesson that made strangers better off",
+    "file": "story-art/a2-7-4-2.jpg",
+    "sha256": "c7679cf43d316f335e559ccdda1c44faf2d521d0b21e541c70e63c8f0f310880",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-4-3",
+    "title": "The garden party with two surprise guests",
+    "file": "story-art/a2-7-4-3.jpg",
+    "sha256": "8b0072d55ad1e28ab7a3bcfb044d813047d3044b2a5e33536df27d8c16abc98d",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-4-4",
+    "title": "The four purchases with invisible audiences",
+    "file": "story-art/a2-7-4-4.jpg",
+    "sha256": "2ea884125499fa9e087de1b03b015958b0f3edfad5e5b27135c30e1a09497a2e",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-4-5",
+    "title": "The profitable concert that left society poorer",
+    "file": "story-art/a2-7-4-5.jpg",
+    "sha256": "d2d040fc26606f97cd875e269fcdc86bc007c90cad88560bd29144e3483c6694",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-4-6",
+    "title": "The bike rider who became reckless after getting insured",
+    "file": "story-art/a2-7-4-6.jpg",
+    "sha256": "bd74b66650cab9fb90c0157e2ff3a141144a088bbc7bd1211f70f77891a04842",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-4-7",
+    "title": "The bridge that lost to an ordinary bus lane",
+    "file": "story-art/a2-7-4-7.jpg",
+    "sha256": "f5c3c3f19ee1af07127a78fe7c9e28e16417c7a9c9e9373f7be64426e2fbc4b4",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-5-1",
+    "title": "The fifth chef who barely helped",
+    "file": "story-art/a2-7-5-1.jpg",
+    "sha256": "c8deae41ad0be314169def0f41e66063e995e62d50d4f1cdfd010c2d4b0c2765",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-5-2",
+    "title": "The café that lost £100 while selling nothing",
+    "file": "story-art/a2-7-5-2.jpg",
+    "sha256": "7ccab0f4c54a76be02b1b0298fee6d2f874844d5dd2b7130f7f124582fbd0dbb",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-5-3",
+    "title": "The bakery where double meant two and a half",
+    "file": "story-art/a2-7-5-3.jpg",
+    "sha256": "4c24db896030e9b824458d26bbe41055c98141dc581dad1d7c9c756a8e7cbd5b",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-5-4",
+    "title": "The brewery that didn't want to get bigger",
+    "file": "story-art/a2-7-5-4.jpg",
+    "sha256": "adf663c78c829fcc0ab72fc1596a5aa48f53986b559d78ba4db823f46e8eb076",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-5",
+    "title": "The school photo that got cheaper the more you ordered",
+    "file": "story-art/a2-7-5-5.jpg",
+    "sha256": "0e203ca41a83c8f563eebcfe67189212d989dc4df04b70ed31371618b32639e5",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-6",
+    "title": "The tiny shoe factory that grew cheaper without growing",
+    "file": "story-art/a2-7-5-6.jpg",
+    "sha256": "3c0a6705300d938561f231ef0d08d347f8167f30198e16079dc5f359baf05244",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-7",
+    "title": "The meeting to arrange a meeting",
+    "file": "story-art/a2-7-5-7.jpg",
+    "sha256": "41a26713019bbf5a2e4e186f05b17fd2f573877731dac118ea0ccfe172a3906d",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-8",
+    "title": "The £9.60 jacket that only earned £6",
+    "file": "story-art/a2-7-5-8.jpg",
+    "sha256": "297adf3b3cd00f00f4b7e29b45b7766e30e49029453af392a967753c9cfbd09c",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-9",
+    "title": "The baker who earned zero and refused to quit",
+    "file": "story-art/a2-7-5-9.jpg",
+    "sha256": "2a1f106a3543a65aaaf0af7fae0a6ef55c50e353cd498eae44c4ff967f70a8fc",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-5-10",
+    "title": "The £400 day that left just £150",
+    "file": "story-art/a2-7-5-10.jpg",
+    "sha256": "d584faa8ba352c3b4b24c3c46ef5170022555feb14f94ad89d093d00ffd435e8",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-6-1",
+    "title": "Four streets. Four different rules.",
+    "file": "story-art/a2-7-6-1.jpg",
+    "sha256": "d501eadeed30a0a03569a9ce07ae7a2d14a0b52125e98a5f5752467cf470497a",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-6-2",
+    "title": "The café that charged more and kept its customers",
+    "file": "story-art/a2-7-6-2.jpg",
+    "sha256": "522d6d3a872f78a31b17e58d118e754c2c4823019f501a73283ec879ac929a39",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-6-3",
+    "title": "The empty stall with a fortune waiting inside",
+    "file": "story-art/a2-7-6-3.jpg",
+    "sha256": "25f49f20ef7433bd47475828d2725b0ca88455b6ee988022e4108c4b1329c8fe",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-6-4",
+    "title": "The same decision four firms couldn't agree on",
+    "file": "story-art/a2-7-6-4.jpg",
+    "sha256": "5c5b8c5a713c78785325f181270b063869843edb204549786c28bb9de411e014",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-6-5",
+    "title": "The city with dozens of delivery firms and only four that mattered most",
+    "file": "story-art/a2-7-6-5.jpg",
+    "sha256": "f99a198bc0932b1cdfae25b75c0f907ef63457d98f9d3edc822125e7a5f9d36e",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-7-1",
+    "title": "The watchmaker who didn't want a big business",
+    "file": "story-art/a2-7-7-1.jpg",
+    "sha256": "42ec2cccabb9ffa133e98ab08740f4aa06743c541c5dd4370400ee23f34280f8",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-7-2",
+    "title": "The bakery that grew by selling ice cream",
+    "file": "story-art/a2-7-7-2.jpg",
+    "sha256": "60e917a761542414aef0252a6cdecb7938b1c33ea23768b69fde723f76d41f67",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-7-3",
+    "title": "The pizza chain that bought its own flour",
+    "file": "story-art/a2-7-7-3.jpg",
+    "sha256": "a496db23338c51fb35f20beeeac1f465bc6898c1008cd7770d205cb01dfc38b3",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-7-7-4",
+    "title": "The price war that stopped too suddenly",
+    "file": "story-art/a2-7-7-4.jpg",
+    "sha256": "46472521404e67632285416ab1b49fc21e2d28065e65bcae6d28581679e959db",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-7-7-5",
+    "title": "The manager's success that cost shareholders",
+    "file": "story-art/a2-7-7-5.jpg",
+    "sha256": "2a8381ddccb9eb9142d1f8bc0a82e17557d81cbedf56bedcf21b36bf24fe65b1",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-8-1",
+    "title": "The customer the sandwich shop refused to serve",
+    "file": "story-art/a2-7-8-1.jpg",
+    "sha256": "1a56ccf94a5527dfcdaf740b1d8a0523ec4ed4d3fe385c853a9e0b6c374e0ed1",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-8-2",
+    "title": "The app that threw a party for a loss",
+    "file": "story-art/a2-7-8-2.jpg",
+    "sha256": "0dcc7ce0ef75c453af4a0aaba615a5b7969ccdcef2f35ca3c5698fdbdee11e34",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-7-8-3",
+    "title": "Same concert. Same seat. Different price.",
+    "file": "story-art/a2-7-8-3.jpg",
+    "sha256": "905c1bd95fc1ba09d52d21c471b1e463974a123bb276fbfb8f50f9a071f231fe",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-8-4",
+    "title": "The printer cheaper than its own ink",
+    "file": "story-art/a2-7-8-4.jpg",
+    "sha256": "6588bb71aa8c89952e1484655855deb17a77e59fca23a99ed725fab53ea66a5c",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-7-8-5",
+    "title": "The café that got richer by charging less",
+    "file": "story-art/a2-7-8-5.jpg",
+    "sha256": "ec004eb385318917fa1bc09c79359ebcbaee2cac96b10fe5b828461e17e61bd6",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-8-1-1",
+    "title": "Three solutions for the same cloud of smoke",
+    "file": "story-art/a2-8-1-1.jpg",
+    "sha256": "6e3e8c39919528114bea21462eedebe67ddd75929c40b7a532c26606eacb5cad",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-8-1-2",
+    "title": "The bus nobody rode",
+    "file": "story-art/a2-8-1-2.jpg",
+    "sha256": "cc3dbf309b231ea02dca3ec314dc2095d1997617ff090a63e1b348ad03ebba5b",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-8-2-1",
+    "title": "The identical glasses that made a school unfair",
+    "file": "story-art/a2-8-2-1.jpg",
+    "sha256": "80acdca4c6f89faeadf227a328a2dc6be5c14b1631e5c16db4b7aa444db3b129",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-8-2-2",
+    "title": "The fair bonus that changed the work",
+    "file": "story-art/a2-8-2-2.jpg",
+    "sha256": "7976d3ad75186fef0e4791b19494b921896695b00cadb8f262c89640688f41e2",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-8-2-3",
+    "title": "The family that wasn't starving but was still poor",
+    "file": "story-art/a2-8-2-3.jpg",
+    "sha256": "0b910ea21d17bcc963a4d92211e7c1faaf8d2a5de7b8f9dc76fac2b5a2768f63",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-8-2-4",
+    "title": "The pay rise that vanished before payday",
+    "file": "story-art/a2-8-2-4.jpg",
+    "sha256": "5a34708df708e87622da82135f7a62f5ac986c506d54b39463421fc09e0ab3de",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-8-2-5",
+    "title": "The mayor who had to choose between dinner and tomorrow",
+    "file": "story-art/a2-8-2-5.jpg",
+    "sha256": "334285c094923a19b10cf89e58ffb8430a03071033916d24966ec2e599ad130b",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-8-3-1",
+    "title": "The football match that hired a baker",
+    "file": "story-art/a2-8-3-1.jpg",
+    "sha256": "1d6e56e14ab53371dd20241c9f3e6da93415440a6c034071b0f29082447ac7d2",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-8-3-2",
+    "title": "The machine that fired a barista and hired a technician",
+    "file": "story-art/a2-8-3-2.jpg",
+    "sha256": "305a855997ef9016d2e53b0d175369b625f88e7ca82ff1b2614fec8008dc9d51",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-8-3-3",
+    "title": "The hotel that hired more people before wages changed",
+    "file": "story-art/a2-8-3-3.jpg",
+    "sha256": "a24c22bfc513cdbd139c982f0c34be2e01d5f14dfc0b4a74211d3b31a34eec80",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-8-3-4",
+    "title": "The waiter who was worth £80 to his boss",
+    "file": "story-art/a2-8-3-4.jpg",
+    "sha256": "4bbcec4d1a4619821d9af5a0f19d9165a88a9849926b2b9ef4bdfb984c10a40e",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-5",
+    "title": "The town with hundreds of applicants and no chef",
+    "file": "story-art/a2-8-3-5.jpg",
+    "sha256": "21b85e8a98ef6ca49c53716832396e710461762d54b77d3f80461639b9abce5c",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-6",
+    "title": "The hospital where the queue grew at the old salary",
+    "file": "story-art/a2-8-3-6.jpg",
+    "sha256": "4dbfd364df36523450ab21f61b278f77249739e2494ffaa52271210d6b0a1a9b",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-7",
+    "title": "The farmer who couldn't find a worker for £8",
+    "file": "story-art/a2-8-3-7.jpg",
+    "sha256": "0af48083edd71aa65ab76f75ba16d63491ba722300ca65bb27adc673aa8523fe",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-8",
+    "title": "The island where the boss was almost the only buyer",
+    "file": "story-art/a2-8-3-8.jpg",
+    "sha256": "63080f423efc7a34b8f4e59b679ce7c9332ab88b7165fe8bad6e726b4ecef6c1",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-9",
+    "title": "The lighthouse keeper paid more for being lonely",
+    "file": "story-art/a2-8-3-9.jpg",
+    "sha256": "55805a185d0f52a901f010789c385398f5bb496fa3d592b967762261d59dabf6",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-8-3-10",
+    "title": "The footballer who would have played for much less",
+    "file": "story-art/a2-8-3-10.jpg",
+    "sha256": "bb15cc24b270842b2533fd98e9dc7b89e04aaab82e6d1576d741711727ed7831",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-9-1-1",
+    "title": "The £100 that became more than £100 without being printed",
+    "file": "story-art/a2-9-1-1.jpg",
+    "sha256": "cfea138ba7011b38a3be6b0908b3bea817a6dccc99d278e845338c73af0c5588",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-9-1-2",
+    "title": "The new road that couldn't rescue the shops",
+    "file": "story-art/a2-9-1-2.jpg",
+    "sha256": "dc377150617455f17abae54637da0a8b18e3d7fffd4e8dd51ccfbb0c8f3c2c0c",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-1-3",
+    "title": "The economy that settled for being half-empty",
+    "file": "story-art/a2-9-1-3.jpg",
+    "sha256": "9a0eeeb03f21ba4950d9f42316f2fd9274a79ace4a407e465c1668f9c5fd8ee7",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-1",
+    "title": "The restaurant that doubled in size without doubling dinner",
+    "file": "story-art/a2-9-2-1.jpg",
+    "sha256": "aa11f2e9bcc83c6cb42ef7dd9e7c50b008843976eb35e3aa8eb6b009c96c9995",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-2",
+    "title": "The hotel with too many rooms and the hotel with too few",
+    "file": "story-art/a2-9-2-2.jpg",
+    "sha256": "d9a99c9e9ee6d931a0f2b053cc72d757922238a57e16696e6920be914f132c75",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-3",
+    "title": "The town that kept changing its mind",
+    "file": "story-art/a2-9-2-3.jpg",
+    "sha256": "73c0d712d6a9ee5f50abb6e515fe3053c1d640a085df093b83e30eb586237e1e",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-4",
+    "title": "The mayor who had to choose between spending today and producing tomorrow",
+    "file": "story-art/a2-9-2-4.jpg",
+    "sha256": "d1050bb3504cdf8a6339b9852a7fbe8067401460415f1729d8c9e4992f9bb519",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-5",
+    "title": "The rich city that left its workers behind",
+    "file": "story-art/a2-9-2-5.jpg",
+    "sha256": "9fb396fdde6c01d53dedc53d98826b1ca1f8dac504c3244c2702a052646810cf",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-2-6",
+    "title": "The village that sold its future for one good year",
+    "file": "story-art/a2-9-2-6.jpg",
+    "sha256": "50f798823336699ff0dbac8ae226478752bd0abf564122e93c7f74245a2d412d",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-3-1",
+    "title": "The city with full employment and five unemployed people",
+    "file": "story-art/a2-9-3-1.jpg",
+    "sha256": "1d000110fbb2b8577bedb9d92959054b1b4fa1c83c3b08172aa0fc9214a00f3a",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-2",
+    "title": "The recession that ended but didn't leave",
+    "file": "story-art/a2-9-3-2.jpg",
+    "sha256": "490c7726143ce5c158da7346509cd2746f75a944242123ac3e30eddee08e8400",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-3",
+    "title": "Same unemployment. Different choice.",
+    "file": "story-art/a2-9-3-3.jpg",
+    "sha256": "1abefeb0b113e74f4d682be2f17df5892ac0ea4e257e39eceb57aad5685a8a79",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-4",
+    "title": "The jobs board that never became empty",
+    "file": "story-art/a2-9-3-4.jpg",
+    "sha256": "eeb6c084154c2315dcb6010030d185fea193bd29d0b519568dbfba5ceded4062",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-5",
+    "title": "The town where unemployment fell and fewer people worked",
+    "file": "story-art/a2-9-3-5.jpg",
+    "sha256": "1722290b056ec9fb68ccf85a6b72a14c1167a844f12ba595829a72feb7639667",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-6",
+    "title": "The job that was only a ferry ride and five qualifications away",
+    "file": "story-art/a2-9-3-6.jpg",
+    "sha256": "00ccd3f01a5f0c0639009ec2df787e9b32c09338271e41b44e9a6219c364e313",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-9-3-7",
+    "title": "The mayor who couldn't fix two kinds of unemployment with one cheque",
+    "file": "story-art/a2-9-3-7.jpg",
+    "sha256": "451e742d13d31dab92eeabcda05777858f0e64e0d7f325278577331d1b0c6754",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-9-4-1",
+    "title": "The chicken that couldn't buy a haircut",
+    "file": "story-art/a2-9-4-1.jpg",
+    "sha256": "6634a52759f4d6f1994542f404e8d15e1920ecfb598cfd0a45b1918a73034777",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-9-4-2",
+    "title": "The £50 that never touched a wallet",
+    "file": "story-art/a2-9-4-2.jpg",
+    "sha256": "a47225406455722373b0a4650fc869a78c022fb292efc84a894719319cca5f10",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-3",
+    "title": "The village that doubled its money and doubled its prices",
+    "file": "story-art/a2-9-4-3.jpg",
+    "sha256": "88ea413ba96366d673b94ed2e5e674b1522f686656cb8d4d9fbb05b4796a134b",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-4",
+    "title": "The bank that created money without printing it",
+    "file": "story-art/a2-9-4-4.jpg",
+    "sha256": "10a9444327e318f050ab191881fac13197855609b7fbfce439b59084af5c1884",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-5",
+    "title": "The dollars that changed a domestic bank account",
+    "file": "story-art/a2-9-4-5.jpg",
+    "sha256": "3458c01eb33d77794f746331dc963e3b3888980dc4281326eb1760129126ba3f",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-6",
+    "title": "The inflation cure that couldn't create electricity",
+    "file": "story-art/a2-9-4-6.jpg",
+    "sha256": "a017c7330bb28eb1bb1e8a88ddf7c3f9b0b3043df2f4476161e6325fe5173fad",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-7",
+    "title": "The saver who chose to earn no interest",
+    "file": "story-art/a2-9-4-7.jpg",
+    "sha256": "ea8982da07fde2760eb8aca187fc4a2e2d15702df5eb09b3e1452b9fb0a14957",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-9-4-8",
+    "title": "One interest rate. Two economists. Two markets.",
+    "file": "story-art/a2-9-4-8.jpg",
+    "sha256": "494f8b056db29768a88d2f8ba614e06b421127f1004a17f90e5f85cc8667a6d0",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-10-1-1",
+    "title": "The minister who could never make all six clocks behave",
+    "file": "story-art/a2-10-1-1.jpg",
+    "sha256": "3bba2ca963a2d345fa494bd0211cf6ece3ae7fbc09f713a9736a3a54e1be95f2",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-10-2-1",
+    "title": "The pound that lost value twice",
+    "file": "story-art/a2-10-2-1.jpg",
+    "sha256": "7c6b023fdbdbd09aa278f460644abcab2433c0835177660f7cc224ce4827a0fe",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-10-2-2",
+    "title": "The export boom that raised prices at home",
+    "file": "story-art/a2-10-2-2.jpg",
+    "sha256": "96a255f9fc0fa13299802d226be7e6fabf382af18d043d331d19f5f9fc54be9d",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-10-2-3",
+    "title": "The restaurant that grew until growth became expensive",
+    "file": "story-art/a2-10-2-3.jpg",
+    "sha256": "e0c130df31b10dd52543698f2f15ef56a269e454f7052cf182a22fe1dc8306ee",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-10-2-4",
+    "title": "The boom that filled ships in the wrong direction",
+    "file": "story-art/a2-10-2-4.jpg",
+    "sha256": "2c30e654ec26b551009910c9d4d4237532414a7d4d076edff074ec9b643a30b2",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-10-2-5",
+    "title": "The jobs boom that couldn't keep its promise",
+    "file": "story-art/a2-10-2-5.jpg",
+    "sha256": "a6b85cbfae837a669ff02375f2627fe6fd48b7049b3dd92aefd31eba236a1568",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-10-3-1",
+    "title": "The same medicine that helped one economy and failed another",
+    "file": "story-art/a2-10-3-1.jpg",
+    "sha256": "2a45a05fe80524a0bd100127ec0d6c1e444e5a74873bcecd327ea9ff82757e5c",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-10-3-2",
+    "title": "The tax cut that fixed one problem and created another",
+    "file": "story-art/a2-10-3-2.jpg",
+    "sha256": "4d20faf48b7ef9e0e657401b7fb784c7f389be0141968ed4bc00e6ec5dfa9cc7",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-10-3-3",
+    "title": "The government's late birthday present",
+    "file": "story-art/a2-10-3-3.jpg",
+    "sha256": "81b9bcf0f53d40239120b1db6e0f6569824313ba8d9132476a72788eae204228",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-11-1-1",
+    "title": "The American who bought a British promise",
+    "file": "story-art/a2-11-1-1.jpg",
+    "sha256": "9b70066ef77907dc0012743e8085a4c5168fb2d87a04b6f83d64c4101239e6f2",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-1-2",
+    "title": "The imported car with two reasons to cost more",
+    "file": "story-art/a2-11-1-2.jpg",
+    "sha256": "ba9ee13befcb7f42c9559a11199afbdf85bb64ca72a0c80deed074293aa40331",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-1-3",
+    "title": "Two smaller import bills. One smaller shopping trolley.",
+    "file": "story-art/a2-11-1-3.jpg",
+    "sha256": "a3c96ab04b7ff8640ce38ebf340bf0c387e96abf3d1311075802d75432ef745c",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-2-1",
+    "title": "The currency that was stronger and weaker at the same time",
+    "file": "story-art/a2-11-2-1.jpg",
+    "sha256": "353f3b6f645bd1560bef9c088f79a98394ba15bbd7ced9b9dfd9efd1dc54ab25",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-2-2",
+    "title": "The central bank selling dollars to keep a promise",
+    "file": "story-art/a2-11-2-2.jpg",
+    "sha256": "05817c74921ef922f36eb30a60a100b06d6bdb5cce96adf2fcec3ae48bf25447",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-2-3",
+    "title": "The price of foreign money changed by an announcement",
+    "file": "story-art/a2-11-2-3.jpg",
+    "sha256": "80afa8ed9794c8f6c462ce5be82fdf60625da241abb8e7a356b18a9a72314410",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-2-4",
+    "title": "The same currency panic that hit two islands differently",
+    "file": "story-art/a2-11-2-4.jpg",
+    "sha256": "ff4d75f6a8e9ce98c4c757775dd8ca80a1e71e789adc862c3ccbce2e1c912daf",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-2-5",
+    "title": "The cheaper currency that made the trade deficit WORSE",
+    "file": "story-art/a2-11-2-5.jpg",
+    "sha256": "2d60ce5f4d1cdcd10c4362e0e806bfecf901056e53b39c71fa4ba08cc44a4262",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-3-1",
+    "title": "Same income. Different futures.",
+    "file": "story-art/a2-11-3-1.jpg",
+    "sha256": "85de411e96c63a2abe0e2fe46ab1cb90fef4f098a904131d0bbcda72207f5292",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-11-3-2",
+    "title": "The country that changed category overnight without changing lives",
+    "file": "story-art/a2-11-3-2.jpg",
+    "sha256": "20b26df76cdbdd7c00825b0fa282a06d023d6b013cb3a03dfe40dfdd24633d86",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-11-3-3",
+    "title": "The rich town with the shorter life",
+    "file": "story-art/a2-11-3-3.jpg",
+    "sha256": "4395efa86a7e1ff5307d0cb1e82e1a62217c8af545ec8ee3e67758ca2f7c5f25",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-11-3-4",
+    "title": "The city that grew 5% and got poorer per person",
+    "file": "story-art/a2-11-3-4.jpg",
+    "sha256": "02614cb9dc671327409bb63a53b5c0cc1ccd2059a399dcdd80e97a3d05ac4374",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-11-4-1",
+    "title": "The school that became a retirement centre",
+    "file": "story-art/a2-11-4-1.jpg",
+    "sha256": "99a6d03e46660924c6dd2b0f0c4dc2da6c978663f6a112ee9cbf8e9b2933c877",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-11-4-2",
+    "title": "The average citizen who didn't exist",
+    "file": "story-art/a2-11-4-2.jpg",
+    "sha256": "74b1a82113c8addd471abe55badeccee017d0049d0c0c3aead1dce78eeb9afdc",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-11-4-3",
+    "title": "Three generations. Three completely different jobs.",
+    "file": "story-art/a2-11-4-3.jpg",
+    "sha256": "550acd6c50ae34b4e4f2e8c1f77f31d4b2cfc010e32f0b59427734d6627f6b46",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "a2-11-5-1",
+    "title": "The free water pump that became useless",
+    "file": "story-art/a2-11-5-1.jpg",
+    "sha256": "820eb8a9229296eafc1481b602bc5e290354b7eb406b97ea930fc0e862ec9218",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "a2-11-5-2",
+    "title": "The coffee grower who wanted a piece of the café price",
+    "file": "story-art/a2-11-5-2.jpg",
+    "sha256": "1597d5705aee67488ce0aa8a816de3f604172478b27d186f54c7c539e96b61f5",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-5-3",
+    "title": "The factory that gave one family a job and cost another a customer",
+    "file": "story-art/a2-11-5-3.jpg",
+    "sha256": "9a04a3f3a9a8a4b9c6abccbfdfd301488b54b82fd2b56541f75a771ceb671506",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-5-4",
+    "title": "The investor who bought a say in someone else's factory",
+    "file": "story-art/a2-11-5-4.jpg",
+    "sha256": "c148df2e252a13dd7523c216c33aba8f28d5d2e05ce0c2573e57e2acbb06612d",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-5-5",
+    "title": "The unchanged debt that suddenly got bigger",
+    "file": "story-art/a2-11-5-5.jpg",
+    "sha256": "0a72afb83ed8b391c5ee4cc6d28353f54622546fdbe4940fff39a464de81b5aa",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-5-6",
+    "title": "The country that had money but couldn't pay for imports",
+    "file": "story-art/a2-11-5-6.jpg",
+    "sha256": "5248142fd4411e0bbe7c0ab63e5cf24f9d247cd904bd5920fb463c086f95a516",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-5-7",
+    "title": "The road that couldn't pay back by Friday",
+    "file": "story-art/a2-11-5-7.jpg",
+    "sha256": "8d42822055389579164fd310c4e4eb5ef9e5aa8db60594ac18d6537ba2bd0170",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-6-1",
+    "title": "The phone that belonged to no single country",
+    "file": "story-art/a2-11-6-1.jpg",
+    "sha256": "3fb4738fb48566505cbf826ab7c215896bd9590f0a1c09d7bda7f7caa3e63264",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "a2-11-6-2",
+    "title": "The border that disappeared one rule at a time",
+    "file": "story-art/a2-11-6-2.jpg",
+    "sha256": "e1586a70c0986f4155042cb7ee65852e642b286dbfb89bccb23695eb4dc4dce3",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "a2-11-6-3",
+    "title": "The cheaper import that cost more to make",
+    "file": "story-art/a2-11-6-3.jpg",
+    "sha256": "3ba538d9c248092bf01016afe7282e7a664f311c30a1712ba140b07dc0ce8dbd",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-1-2-3",
+    "title": "Three doctors for one sick economy",
+    "file": "story-art/ib-1-2-3.jpg",
+    "sha256": "5f27204ee5e297b27a0f92f8a418bf6ae98a6e48a4dcee9ce798713e87e75d2e",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-1-2-4",
+    "title": "The washing machine designed to come back",
+    "file": "story-art/ib-1-2-4.jpg",
+    "sha256": "23a6f692451892e5dc52447f77fc12c9e60ba2ad102861b1346d063a2a818581",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-2-1",
+    "title": "The strawberries that weren't worth picking at £2",
+    "file": "story-art/ib-2-2-1.jpg",
+    "sha256": "664871f49674b12dded28991eef02343eb0c422a5c504d1646c9d1af49e7e430",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-2-4",
+    "title": "The three bakers whose loaves added up to a surprise",
+    "file": "story-art/ib-2-2-4.jpg",
+    "sha256": "1c167486c6a1d0b25fec21e02fe023cd756e9d9cbdbdd7c9313389ee8049265f",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-3-7",
+    "title": "The £20 umbrella that made two strangers gain",
+    "file": "story-art/ib-2-3-7.jpg",
+    "sha256": "54fb5aef3b26521851120c8172b1b1df7e9635e092f4c6fe4856774d4387e6b3",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-4-2",
+    "title": "The fake £200 price tag that made £80 attractive",
+    "file": "story-art/ib-2-4-2.jpg",
+    "sha256": "6911b4a675c225f2b5e974e602848775025df4390482f5605e06f79260cf50b5",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-4-3",
+    "title": "The flight that became safer without becoming safer",
+    "file": "story-art/ib-2-4-3.jpg",
+    "sha256": "1bc9c8fff6bfc1de4795476d2a024fd8b6bbc7e486bbd4a49bccd5a11c588e08",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-4-4",
+    "title": "The laptop student who deliberately stopped looking",
+    "file": "story-art/ib-2-4-4.jpg",
+    "sha256": "5a26b8f1eac5cc19bc4f479556625f198b85c1584d2d87d722a27a5694098aba",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-4-5",
+    "title": "The Friday-night thief who was actually Leo",
+    "file": "story-art/ib-2-4-5.jpg",
+    "sha256": "3bcdbd673257bb97077f0aef1daad88ee9f2066e09a769f9257afe9f752b643d",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-4-6",
+    "title": "The wallet that made keeping money feel wrong",
+    "file": "story-art/ib-2-4-6.jpg",
+    "sha256": "efacb7fab6c0fe5fabbae5ae1c514016fe4ce53d0c35863b85a5068aa5467993",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-4-7",
+    "title": "The cheapest-looking phone with an invisible price tag",
+    "file": "story-art/ib-2-4-7.jpg",
+    "sha256": "05ee8da50503386ed9674c9397db97a9ee5a20d00507d44a277490b635fb5777",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-4-8",
+    "title": "The pension nobody joined until doing nothing joined it",
+    "file": "story-art/ib-2-4-8.jpg",
+    "sha256": "ffe1bf87de7a478128d615030e71c7dc76264dc2fb6e8379999c9c2083a02451",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-5-8",
+    "title": "The rich town that ate nearly the same rice but flew more",
+    "file": "story-art/ib-2-5-8.jpg",
+    "sha256": "876646f88099f636f56b09b33ac043712e4f407420895cb2dd452cb78e103d00",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-6-5",
+    "title": "The chocolate price that a shoemaker could have fixed faster",
+    "file": "story-art/ib-2-6-5.jpg",
+    "sha256": "b488893425b4427fe0a5841a976f03d5ab63e7eb82dc5a3e224c9eaffb7cd2c8",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-7-7",
+    "title": "The £2 tax that made money and destroyed trade",
+    "file": "story-art/ib-2-7-7.jpg",
+    "sha256": "4fbffed6861f5058549190102e799651cf5763263fb22714a35a65395070432e",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-8-3",
+    "title": "The bargain speaker whose bill arrived next door",
+    "file": "story-art/ib-2-8-3.jpg",
+    "sha256": "76c10459a5f922993c896b477e8ac64e9da7f443189bc5a4ae822265057d2024",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-8-4",
+    "title": "The laboratory that helped its competitors for free",
+    "file": "story-art/ib-2-8-4.jpg",
+    "sha256": "6ba2ed01d87956f1531826b73717bebd8fd4628fc358cbec799d058cf1964693",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-8-7",
+    "title": "The lake everyone loved to death",
+    "file": "story-art/ib-2-8-7.jpg",
+    "sha256": "9b737c4f70f945e872e9d2776fb865620c1524729584fd880c7df7206f29cf70",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-8-8",
+    "title": "The cleaner factory that made money selling unused pollution",
+    "file": "story-art/ib-2-8-8.jpg",
+    "sha256": "b34b90c245225cd61f1246cf48645d23d24213e494ed89afacdbeb0bfbfa785e",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-8-10",
+    "title": "The island that cleaned its air and still faced rising seas",
+    "file": "story-art/ib-2-8-10.jpg",
+    "sha256": "fef0950d75d9399b7b42761c3e98e0346b243523fa40340657c8933cd8a7bc64",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-10-1",
+    "title": "The good cars that disappeared from the showroom",
+    "file": "story-art/ib-2-10-1.jpg",
+    "sha256": "91c0f4212c663c58b5569011bdf269d7aed277b657e9dc96c568c7b698e42b8b",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-10-2",
+    "title": "The insurance club that drove out healthy people",
+    "file": "story-art/ib-2-10-2.jpg",
+    "sha256": "9935bc5b49a162562b06b6e8476ec49781727bbd32c55c895b741582a41268f5",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-2-11-2",
+    "title": "The strawberry stall that advertised its own competition",
+    "file": "story-art/ib-2-11-2.jpg",
+    "sha256": "e89318b3a0d8b565841ad0e0ea7e9c5f80b45e82d2ef05630c1fa79f91d4272a",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-2-11-5",
+    "title": "The lease that locked a factory into the wrong size",
+    "file": "story-art/ib-2-11-5.jpg",
+    "sha256": "86cd437de44eb40600114971e4b7f8aecd82f608109f55aca6703dc1580e4789",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-11-7",
+    "title": "The theatre that refused to sell empty seats",
+    "file": "story-art/ib-2-11-7.jpg",
+    "sha256": "4cf3d66c965a18b2ef534f282c523d4978bf73b9ac791d63d756585866e87af3",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-11-9",
+    "title": "The burger shops that both wished they hadn't advertised",
+    "file": "story-art/ib-2-11-9.jpg",
+    "sha256": "31d9f6e7b0ff7535d7877f056ecdabef5e6337da473e8a3a5da2e772b70eb3cb",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-2-11-13",
+    "title": "The price war without a price change",
+    "file": "story-art/ib-2-11-13.jpg",
+    "sha256": "b2d3fbed5d96221fd9ec66e34063fdd33f9120a79ae3132c5d02f020db11528f",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-11-15",
+    "title": "The expensive coffee with an empty chair",
+    "file": "story-art/ib-2-11-15.jpg",
+    "sha256": "a5ef5a13f57a5070b446272f2733a7b97e38e6a538729b259ce61abdfe8e44e9",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-2-11-16",
+    "title": "The broadband company that owned both of your choices",
+    "file": "story-art/ib-2-11-16.jpg",
+    "sha256": "e81cb6dc628fc3cb5de71574199ddc8f2b3a1128ae0447f4a5ef8e9c9edea0a5",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-3-1-5",
+    "title": "The £1,000 that bought two different lives",
+    "file": "story-art/ib-3-1-5.jpg",
+    "sha256": "56087fb18e20135ac46300eaf94a8ecaaf124cb6705307a04bae4f7d954e12f9",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-3-1-7",
+    "title": "The storm that made GDP rise",
+    "file": "story-art/ib-3-1-7.jpg",
+    "sha256": "09ffd2a64699a9b71b50874c89c9db41b95e82b4f1d393d41764042d02b97f04",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-3-1-8",
+    "title": "The town that got richer and felt worse",
+    "file": "story-art/ib-3-1-8.jpg",
+    "sha256": "a95e2beeff5d0f6d5a460591fa2ec0394904d93b0f815025083f603d27c14b36",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-3-2-9",
+    "title": "The empty shop that two economists told to wait and not wait",
+    "file": "story-art/ib-3-2-9.jpg",
+    "sha256": "4b1a63ea9e91d359aee4d0ecb6229042a4c694703c77c53b197cc2c9380ad14a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-3-3-10",
+    "title": "The average price rise that wasn't zero",
+    "file": "story-art/ib-3-3-10.jpg",
+    "sha256": "8a3066321c050885bae58b1898101813e92908e8b47bbbdc7599502ed24bc2f2",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-3-3-13",
+    "title": "The fridge nobody bought because it was getting cheaper",
+    "file": "story-art/ib-3-3-13.jpg",
+    "sha256": "0ccbd48119284836f30bce1b21b18a4062e7f5a212e4c067cfb9a6cd63ccdcba",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-3-4-4",
+    "title": "The £100 that revealed who didn't share in it",
+    "file": "story-art/ib-3-4-4.jpg",
+    "sha256": "159e9518df9e4501f49970a779f07be6b115eb707d21ec614caa332d72346372",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-3-4-6",
+    "title": "The two families who earned the same but didn't live the same",
+    "file": "story-art/ib-3-4-6.jpg",
+    "sha256": "3d81ea30367f6cf6dea19d4b40aabe82401c573b9c762d6577c1ba98119d7cf1",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-3-4-8",
+    "title": "The student whose talent never reached the employer",
+    "file": "story-art/ib-3-4-8.jpg",
+    "sha256": "3d3306fef77679f6d47d28f04ecb4d067cfd656cd67d3f70bf9a295244b78109",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-3-4-10",
+    "title": "The 20% tax that wasn't 20%",
+    "file": "story-art/ib-3-4-10.jpg",
+    "sha256": "dc60fe5a1994b938201ce924b6974b1b36b5cb7e59fddda850e0812ad0d93d18",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-3-5-4",
+    "title": "The savings account that gained money and lost value",
+    "file": "story-art/ib-3-5-4.jpg",
+    "sha256": "5b535dd9df8561f41e08aa56213b29709e799771b355c1105e9239225969b73c",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-3-5-7",
+    "title": "The cheap loan that nobody wanted",
+    "file": "story-art/ib-3-5-7.jpg",
+    "sha256": "1531e451b31a8380b2dcc3e2d96da49405529ee1a37dee43c696b3d735e9646a",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-3-6-5",
+    "title": "The £100 that grew even after bits of it leaked away",
+    "file": "story-art/ib-3-6-5.jpg",
+    "sha256": "e0832649096a23b18f0174f00bb1308db66f40a0ed3d1f6b83d5cb5bf54ca092",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-2-1",
+    "title": "The foreign shoe that got £5 dearer at an invisible line",
+    "file": "story-art/ib-4-2-1.jpg",
+    "sha256": "cedbd41c4d88126ae15371990e687bcca14b5191f2e6c4b79ed67a58fd5a2fb1",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-2-2",
+    "title": "The piece of paper worth more than the car order",
+    "file": "story-art/ib-4-2-2.jpg",
+    "sha256": "64623af0d6688108ef293b7b675606813a95de1f5f21a50331f78061e1424813",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-2-3",
+    "title": "The export reward that frustrated local shoppers",
+    "file": "story-art/ib-4-2-3.jpg",
+    "sha256": "416bab220ce2ff534c2431be4a527cd13be3126bd6158aef3a636de95b0bea1d",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-2-4",
+    "title": "The jar of jam that couldn't pass a border without a new label",
+    "file": "story-art/ib-4-2-4.jpg",
+    "sha256": "136bce9d8d7afcd76127defa0739fe2d9bdb15bae79137b4024478ea39cb82d5",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-2-5",
+    "title": "The £3 tariff that created £120 and destroyed £30",
+    "file": "story-art/ib-4-2-5.jpg",
+    "sha256": "e29f2fb9bc13513f4bd37064c322b9ce01cd396199422269b9092f2f170c7661",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-3-2",
+    "title": "The battery factory that wanted five years to learn",
+    "file": "story-art/ib-4-3-2.jpg",
+    "sha256": "eb5c26f3f4af27793bc2b0ac3e982fe3178595ebfde5576ed258ce0901d5b075",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-4-4-1",
+    "title": "The coffee deal that outgrew two signatures",
+    "file": "story-art/ib-4-4-1.jpg",
+    "sha256": "0cc32066a70fc8592ff34ee86aa3bf47ef2b8c4715ef85631b1de1a21eb6c0fc",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-4-3",
+    "title": "The bigger market that forced a firm to buy dearer supplies",
+    "file": "story-art/ib-4-4-3.jpg",
+    "sha256": "3eec125a89e262eb6d056f9cda869b70fd57be46fe36b241af84a08ead559648",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-4-4",
+    "title": "The holiday that abolished exchange booths but not problems",
+    "file": "story-art/ib-4-4-4.jpg",
+    "sha256": "86cc306f9c6abaa4c79dd8118eff9b8d060db52c80c57556de72ddfca6d8a3ff",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-4-4-5",
+    "title": "The shoe argument that didn't end in a trade war",
+    "file": "story-art/ib-4-4-5.jpg",
+    "sha256": "3a12d8dce80bb3b3dc5d045d72697d3c950e362631ad3d6f8e36de2f999dfd75",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-4-6-2",
+    "title": "The country that bought £100 more than it sold and somehow paid for it",
+    "file": "story-art/ib-4-6-2.jpg",
+    "sha256": "b9ba91276d7c93649d2d43b1c7f00748eabf6a46e838aa3639be0e8ba988543a",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-6-5",
+    "title": "The surplus that might not deserve a celebration",
+    "file": "story-art/ib-4-6-5.jpg",
+    "sha256": "5bde7c27fc14ae3b5dcec165ce804ac27efb273fea0bd65c70306aba5d52ab3d",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-7-1",
+    "title": "The gold mine that couldn't buy a schoolbook",
+    "file": "story-art/ib-4-7-1.jpg",
+    "sha256": "b6cb264959bde9cc08224c3e31db5452da9458aa2cf9ffabe7146577598da040",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-4-7-2",
+    "title": "The power station that passed one exam and failed another",
+    "file": "story-art/ib-4-7-2.jpg",
+    "sha256": "27ec7b367a215a5f3b67094116ff0f995f999f3bcdd583c228942d20e128a708",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-1",
+    "title": "The family that couldn't afford the thing that would make it richer",
+    "file": "story-art/ib-4-9-1.jpg",
+    "sha256": "9cf007fe1a25087be37304a73956b9331052ff02acaee136b8ad9409916cad59",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-2",
+    "title": "The free clinic that some people couldn't afford to visit",
+    "file": "story-art/ib-4-9-2.jpg",
+    "sha256": "a54a2d48bcf5702eb5c624c9866a0452e7138ef71e0e98904fd48d04c35c52ea",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-3",
+    "title": "The farmer whose best harvest nearly rotted",
+    "file": "story-art/ib-4-9-3.jpg",
+    "sha256": "b0a373ae5af40cd8c392d434e0f600e781090e787c20b6a233967d1c7082ec27",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-4",
+    "title": "The school budget that depended on a metal price",
+    "file": "story-art/ib-4-9-4.jpg",
+    "sha256": "d009f3b9336bc1362a7ca36b2a07d3e0f793d322e60ce4622110eb2a86821fe6",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-6",
+    "title": "The entrepreneur who had customers but couldn't open",
+    "file": "story-art/ib-4-9-6.jpg",
+    "sha256": "f5217e2cd8ef5d7f664f8e7cd284bbfad1587c08dabac10eaa174dfd95e4db3c",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-7",
+    "title": "The village that threw away half its talent",
+    "file": "story-art/ib-4-9-7.jpg",
+    "sha256": "5491cd2bc9582ea9f9f279232f993b805cb5c42f834626c699b5614c8ed2704e",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "ib-4-9-8",
+    "title": "The country with the mountain that made its fruit expensive",
+    "file": "story-art/ib-4-9-8.jpg",
+    "sha256": "c405e80b52848bb6dc8ba6f1aef181f0ca2cc802f3a7ee736049c3e35b21b4ed",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "ib-4-10-2",
+    "title": "The country that stopped betting everything on one crop",
+    "file": "story-art/ib-4-10-2.jpg",
+    "sha256": "c0651a238563d332aa1e11e11439188bcd5b2ffdfe0188bb7f0a87ea623b508b",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "ib-4-10-3",
+    "title": "The two towns that each had half a solution",
+    "file": "story-art/ib-4-10-3.jpg",
+    "sha256": "414d5ac28d4db2dc8aee3f1074d2c606818223c3a3519a7a8512c1d212614715",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-10-8",
+    "title": "The tiny loan that bought a whole new future — or a new problem",
+    "file": "story-art/ib-4-10-8.jpg",
+    "sha256": "eb9c18cadac01ca1ddd81bbc8fb5d0e6a02cf4b64cd135164d8ccc55297329e4",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "ib-4-10-9",
+    "title": "The project that won on one scoreboard and lost on another",
+    "file": "story-art/ib-4-10-9.jpg",
+    "sha256": "d85fc34d67c9047094aa17b459ca33806eccd1aff691efdcfa68232ebf1e2614",
+    "width": 310,
+    "height": 310
+  }
+]
