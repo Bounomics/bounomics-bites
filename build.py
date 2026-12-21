@@ -12,5 +12,5 @@ if __name__=='__main__':
  for i in sorted({story["art"] for story in data["stories"]}):
   path=f'bite-{i}.jpg'
   js=js.replace(path,'data:image/jpeg;base64,'+base64.b64encode((p/path).read_bytes()).decode())
- html=html.replace('<link rel="stylesheet" href="style.css?v=storytime-2">','<style>'+css+'</style>').replace('<script src="content-data.js?v=storytime-2"></script>','<script>'+(p/'content-data.js').read_text()+'</script>').replace('<script src="app.js?v=storytime-2"></script>','<script>' +js+'</script>')
+ html=html.replace('<link rel="stylesheet" href="style.css?v=storytime-3">','<style>'+css+'</style>').replace('<script src="content-data.js?v=storytime-3"></script>','<script>'+(p/'content-data.js').read_text()+'</script>').replace('<script src="app.js?v=storytime-3"></script>','<script>' +js+'</script>')
  (p.parent/'Bounomics_Bites_Preview.html').write_text(html)

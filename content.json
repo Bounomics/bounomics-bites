@@ -761,7 +761,8 @@
         "explanation": "Economists call the value of the next best alternative forgone the opportunity cost. Alex’s scarce resource is his time. Even when something has a zero money price, using your time or resources for it can involve a sacrifice.",
         "takeaway": "Scarcity forces choices. The real trade-off is what you give up.",
         "context": "Just before the concert, Alex’s café manager offers him a one-off evening shift for £200. He would take the shift if he didn’t attend the concert. Unfortunately, the two events overlap. No amount of enthusiasm will let him be in two places at once."
-      }
+      },
+      "closingQuestion": "So, why did Alex’s free concert ticket really cost him £200?"
     },
     {
       "id": "method",
@@ -845,7 +846,8 @@
         "explanation": "Other influences changed at the same time; correlation alone does not establish cause. Economists use models and evidence, holding other relevant influences constant (ceteris paribus).",
         "takeaway": "We cannot tell from these observations.",
         "context": "It was also a public holiday and the street was closed for a festival. A nearby café that kept its music unchanged saw similar sales growth."
-      }
+      },
+      "closingQuestion": "So, why did the café’s doubling of sales prove nothing about the effect of jazz?"
     },
     {
       "id": "factors",
@@ -928,7 +930,8 @@
         "explanation": "Land provides natural resources, labour is human effort, capital is produced equipment and enterprise combines the resources and bears risk.",
         "takeaway": "Organising resources and accepting risk.",
         "context": "He rents premises and ovens, buys ingredients, hires bakers and takes the risk of organising the operation."
-      }
+      },
+      "closingQuestion": "So, how did the baker who owned almost nothing manage to produce a single loaf of bread?"
     },
     {
       "id": "systems",
@@ -1011,7 +1014,8 @@
         "explanation": "Market economies coordinate through prices; planned economies rely on administrative decisions. Mixed economies combine private decisions with public provision and regulation.",
         "takeaway": "A central planning authority.",
         "context": "A shortage of shoes appears in both cities. In the first, prices may rise; in the second, planners may change allocations. Real economies mix these mechanisms."
-      }
+      },
+      "closingQuestion": "So, in the shop with no price tags, who decides which shoes are made and who gets them?"
     },
     {
       "id": "ppc",
@@ -1094,7 +1098,8 @@
         "explanation": "A production possibility curve shows the maximum attainable combinations of two outputs using existing resources and technology. A move along it involves opportunity cost.",
         "takeaway": "Boat repairs must fall.",
         "context": "Every carpenter is already repairing boats or building clinics. Moving a team to the clinic means fewer boat repairs. A storm later damages some equipment."
-      }
+      },
+      "closingQuestion": "So, why couldn't this island build another boat and its new clinic without sacrificing something?"
     },
     {
       "id": "goods",
@@ -1178,7 +1183,8 @@
         "explanation": "A public good is non-rival and non-excludable; the free-rider problem may lead to underprovision. Private goods are rival and excludable.",
         "takeaway": "Captains can benefit without paying.",
         "context": "Once its beam is shining, ships can use it without reducing its availability to others, and excluding non-payers is difficult."
-      }
+      },
+      "closingQuestion": "So, if every captain needed the lighthouse, why did so many hope that somebody else would pay for it?"
     },
     {
       "id": "demand",
@@ -1262,7 +1268,8 @@
         "explanation": "A change in a non-price determinant, such as tastes, shifts demand. A change in the good's own price changes quantity demanded along demand.",
         "takeaway": "Demand shifts right.",
         "context": "The price has not changed, but more buyers now want the shoes at every price. At the same time, more expensive leather could make sellers less willing to supply them."
-      }
+      },
+      "closingQuestion": "So, how did the very same pair of trainers suddenly become so desirable without changing at all?"
     },
     {
       "id": "ped",
@@ -1346,7 +1353,8 @@
         "explanation": "Price elasticity of demand measures responsiveness of quantity demanded to price. Here demand is elastic over the interval using initial-value percentages.",
         "takeaway": "Quantity rose proportionately more than price fell.",
         "context": "At the old price of £10, 100 tickets sold. At £9, 130 tickets sell. Revenue rises from £1,000 to £1,170."
-      }
+      },
+      "closingQuestion": "So, how did a cinema ticket that cost £1 less end up making the cinema more money?"
     },
     {
       "id": "pes",
@@ -1430,7 +1438,8 @@
         "explanation": "Price elasticity of supply measures the quantity response to price. Capacity, stock and time influence how responsive supply is.",
         "takeaway": "Short-run capacity is fixed.",
         "context": "The hotel cannot build an additional room tonight, although it might construct another floor or convert office space over a year."
-      }
+      },
+      "closingQuestion": "So, why might a hotel have to refuse even a million pounds for one more room tonight?"
     },
     {
       "id": "umbrellas",
@@ -1514,7 +1523,8 @@
         "explanation": "Suppose the new market price is £20 per basket. The fleet now sells 60 baskets for £1,200, compared with £1,000 yesterday. A lower supply can push up equilibrium price. Here the price rise more than offsets the fall in quantity, though that is not guaranteed. If the smiling fisherman sells the same share of the fleet’s catch as yesterday, his revenue also rises.",
         "takeaway": "A decrease in supply creates excess demand at the old price and upward pressure on equilibrium price.",
         "context": "Yesterday, the fleet sold 100 baskets at £10 each. Today bad weather leaves just 60 baskets. The same group of buyers still wants fish. At yesterday’s £10 price, there are now too few baskets to go around."
-      }
+      },
+      "closingQuestion": "So, why was the fisherman smiling when his nets came back nearly empty?"
     },
     {
       "id": "surplus",
@@ -1597,7 +1607,8 @@
         "explanation": "Consumer surplus is willingness to pay minus the actual price; producer surplus for this sale is price minus the minimum acceptable price (£25).",
         "takeaway": "£35.",
         "context": "The collector pays less than her willingness to pay. The artist receives more than his minimum acceptable amount."
-      }
+      },
+      "closingQuestion": "So, how could the same painting and the same £65 make two strangers feel they had both gained?"
     },
     {
       "id": "intervention",
@@ -1680,7 +1691,8 @@
         "explanation": "Governments may intervene when markets underprovide merit goods, overprovide demerit goods, create inequality or fail to allocate resources efficiently.",
         "takeaway": "Private decisions may not reflect all relevant costs or information.",
         "context": "Some consumers underestimate future health costs because information is incomplete. Publicly financed healthcare may also bear some costs associated with consumption."
-      }
+      },
+      "closingQuestion": "So, what was the secret bill that wasn't included in the £1 price of the sugary drink, and who might end up paying it?"
     },
     {
       "id": "rent",
@@ -1764,7 +1776,8 @@
         "explanation": "A binding maximum price can benefit tenants who secure flats at the controlled rent. But the shortage means others may wait, compete for properties or remain unhoused. Who gains depends on how flats are allocated.",
         "takeaway": "A binding maximum price creates excess demand under the standard model.",
         "context": "Before the policy, a typical flat rented for HK$20,000 a month. A new law limits rent to HK$12,000. More families start searching, while some owners decide not to rent out their properties at that price. No other housing policy changes."
-      }
+      },
+      "closingQuestion": "So, why did the Hong Kong flat become harder to find just when its rent became affordable?"
     },
     {
       "id": "inequality",
@@ -1848,7 +1861,8 @@
         "explanation": "Income is a flow over time; wealth is a stock of net assets at a point in time. Income and wealth inequality can affect opportunities.",
         "takeaway": "Equal income does not mean equal wealth.",
         "context": "Both receive the same income each month. Their stock of assets minus liabilities is very different. A city can have similar average income but unequal wealth."
-      }
+      },
+      "closingQuestion": "So, why were these two people with identical salaries not equally rich?"
     },
     {
       "id": "gdp",
@@ -1932,7 +1946,8 @@
         "explanation": "GDP measures newly produced final goods and services within an economy during a period. It is not a complete measure of its assets or people's quality of life. Replacing a destroyed home adds economic activity but does not necessarily leave people better off than before the flood.",
         "takeaway": "Rising GDP does not necessarily mean rising economic well-being.",
         "context": "Builders work overtime repairing the damage. Using otherwise idle labour and materials, the town produces an additional £10 million of final construction services. For this thought experiment, assume all other measured output stays unchanged."
-      }
+      },
+      "closingQuestion": "So, why did the town have a reason to celebrate its economic statistics after a disaster that made its residents worse off?"
     },
     {
       "id": "circular",
@@ -2015,7 +2030,8 @@
         "explanation": "In the circular flow model saving, tax and imports withdraw spending; injections add it. Money can circulate without creating the same amount of new wealth each time.",
         "takeaway": "Household saving.",
         "context": "Households provide factors of production and receive income; they spend on firms' output. Saving, taxes and imports are leakages; investment, public spending and exports inject expenditure."
-      }
+      },
+      "closingQuestion": "So, how did that one ten-pound payment end up supporting so many different businesses throughout the day?"
     },
     {
       "id": "adas",
@@ -2099,7 +2115,8 @@
         "explanation": "An increase in aggregate demand may raise real output and the price level; the balance depends on the economy's spare capacity and aggregate supply.",
         "takeaway": "Higher real output.",
         "context": "When demand across many firms rises, spare capacity can allow output to expand. Near capacity, firms may instead raise prices."
-      }
+      },
+      "closingQuestion": "So, why did the factory's sudden popularity initially create more output, but eventually push up prices?"
     },
     {
       "id": "growth",
@@ -2182,7 +2199,8 @@
         "explanation": "Economic growth means an increase in real GDP; actual growth can result from using spare capacity, while potential growth comes from higher productive capacity.",
         "takeaway": "Productivity improved.",
         "context": "Workers learn better techniques and firms introduce more efficient machinery. Real output rises even though the workforce does not."
-      }
+      },
+      "closingQuestion": "So, how did the town manage to make more tables with exactly the same number of people?"
     },
     {
       "id": "unemployment",
@@ -2265,7 +2283,8 @@
         "explanation": "Structural unemployment arises when available workers' skills or locations do not match employers' needs; cyclical and frictional unemployment have different causes.",
         "takeaway": "Structural unemployment.",
         "context": "The vacant jobs require medical qualifications, but most jobseekers previously worked in a closed textile factory. Skills and location do not match."
-      }
+      },
+      "closingQuestion": "So, why was there a job nobody could fill even though so many people were looking for work?"
     },
     {
       "id": "inflation",
@@ -2348,7 +2367,8 @@
         "explanation": "Inflation is a sustained rise in the general price level. If nominal income rises more slowly than prices, real purchasing power falls.",
         "takeaway": "It fell.",
         "context": "Her nominal wage increased, but the general price level rose faster. Her purchasing power fell."
-      }
+      },
+      "closingQuestion": "So, how could a five per cent pay rise leave this worker poorer at the supermarket?"
     },
     {
       "id": "objectives",
@@ -2433,7 +2453,8 @@
         "explanation": "Macroeconomic objectives include growth, employment, price stability and external stability; equity and environmental sustainability also matter. They can complement or conflict.",
         "takeaway": "Price stability.",
         "context": "The economy is near full capacity. Extra spending might temporarily boost employment, but could also put upward pressure on prices and imports."
-      }
+      },
+      "closingQuestion": "So, why couldn't the mayor simply deliver all four excellent promises at once?"
     },
     {
       "id": "fiscal",
@@ -2517,7 +2538,8 @@
         "explanation": "Expansionary fiscal policy uses higher government spending or lower taxation to increase aggregate demand. Effects depend on capacity, leakages and financing.",
         "takeaway": "Increase aggregate demand.",
         "context": "Construction workers lose expected wages, so they may spend less in local cafés. Government spending affects other firms through demand and income."
-      }
+      },
+      "closingQuestion": "So, why did cancelling a road that the café owner had never built threaten her business too?"
     },
     {
       "id": "monetary",
@@ -2601,7 +2623,8 @@
         "explanation": "Higher policy rates tend to discourage interest-sensitive consumption and investment, reducing AD pressure, though transmission is not automatic.",
         "takeaway": "Reduce aggregate demand pressure.",
         "context": "The policy interest rate rises. Their expected mortgage payment increases; businesses also face higher borrowing costs. Some savers earn more interest."
-      }
+      },
+      "closingQuestion": "So, what was the invisible button that could stop a house purchase without changing the house's price?"
     },
     {
       "id": "supplyside",
@@ -2685,7 +2708,8 @@
         "explanation": "Supply-side policies seek to increase productive capacity and efficiency through skills, infrastructure, competition, incentives or innovation.",
         "takeaway": "Higher productive capacity.",
         "context": "After apprentices qualify, the firm can operate more machines. The programme took two years but increased the pool of skilled workers."
-      }
+      },
+      "closingQuestion": "So, how could spending money on a school help fix a problem inside a factory?"
     },
     {
       "id": "trade",
@@ -2769,7 +2793,8 @@
         "explanation": "Comparative advantage is the ability to produce at a lower opportunity cost. Specialisation and exchange can increase total consumption possibilities under appropriate conditions.",
         "takeaway": "Comparative rather than absolute advantage.",
         "context": "The surgeon could instead spend that hour operating; the gardener gives up fewer valuable alternatives when mowing. Each can specialise where the opportunity cost is lower."
-      }
+      },
+      "closingQuestion": "So, why did the surgeon pay a gardener who was slower at mowing the lawn than she was?"
     },
     {
       "id": "tariff",
@@ -2853,7 +2878,8 @@
         "explanation": "A protective tariff raises import prices, tends to reduce imports and increases domestic output. Government earns tariff revenue if imports continue.",
         "takeaway": "Domestic shoe producers.",
         "context": "A tariff has been imposed on imported shoes. With a small importing country and a fixed world price, a full tariff pass-through raises the domestic price."
-      }
+      },
+      "closingQuestion": "So, why did those identical shoes become more expensive simply by crossing the border?"
     },
     {
       "id": "bop",
@@ -2937,7 +2963,8 @@
         "explanation": "Suppose US investors buy £50 of newly issued UK bonds. The UK receives net financing from abroad. The current account deficit is matched by net financial inflows in this simplified case. Real accounts also include income, transfers, other financial transactions, reserves and statistical discrepancies.",
         "takeaway": "A current account deficit can be financed by borrowing or selling assets to non-residents.",
         "context": "Imagine a simplified UK–US economy. UK residents buy US goods and services worth £150, while US residents buy £100 of UK goods and services. Assume no income or transfers and a stable exchange rate. Britain has a £50 gap to finance. Our American investor has an idea."
-      }
+      },
+      "closingQuestion": "So, what exactly was the British promise that the American bought, and how did it help Britain pay for more imports than it sold in exports?"
     },
     {
       "id": "forex",
@@ -3021,7 +3048,8 @@
         "explanation": "Appreciation means a currency increases in value relative to another. Imports become cheaper in domestic currency, while exports can become more expensive to foreigners, other things equal.",
         "takeaway": "It falls.",
         "context": "The pound has appreciated against the dollar: each pound buys more dollars. British tourists need fewer pounds for the same overseas purchases."
-      }
+      },
+      "closingQuestion": "So, why did the same holiday become £50 cheaper overnight without anyone changing its dollar price?"
     },
     {
       "id": "caadjust",
@@ -3104,7 +3132,8 @@
         "explanation": "Expenditure switching can improve the current account when price elasticities are sufficient. Expenditure reducing and supply-side policies offer other routes, with different costs.",
         "takeaway": "When export and import volumes respond sufficiently.",
         "context": "Depreciation increases import prices and makes domestic exports cheaper to foreign buyers, other things equal. But import spending might initially rise if quantities respond slowly."
-      }
+      },
+      "closingQuestion": "So, how could making the gadgets in that suitcase more expensive help the country reduce its deficit, and why might it not work straight away?"
     },
     {
       "id": "utility",
@@ -3187,7 +3216,8 @@
         "explanation": "Marginal utility is the additional satisfaction from consuming one more unit. Diminishing marginal utility helps explain why willingness to pay often falls as consumption rises.",
         "takeaway": "It is diminishing.",
         "context": "Each additional slice brings less extra satisfaction as the guest becomes satiated."
-      }
+      },
+      "closingQuestion": "So, why was the fifth slice of cake so much less tempting than the first, even if it was free?"
     },
     {
       "id": "indifference",
@@ -3270,7 +3300,8 @@
         "explanation": "An indifference curve represents equal satisfaction; a budget line shows affordable combinations. An interior optimum occurs at the highest attainable indifference curve where slopes match.",
         "takeaway": "Bundles giving equal utility.",
         "context": "With a fixed budget, she can trade credits for lunches. A price change alters the affordable combinations even if preferences are unchanged."
-      }
+      },
+      "closingQuestion": "So, how could two very different bundles leave the gamer equally satisfied, and what might change her final choice?"
     },
     {
       "id": "efficiency",
@@ -3353,7 +3384,8 @@
         "explanation": "Productive efficiency means output is produced at minimum feasible average cost or resources are fully used on the PPC. Allocative efficiency concerns producing what yields greatest net social benefit.",
         "takeaway": "Productive inefficiency.",
         "context": "The schedules do not match staffing and demand. A different allocation could allow more operations without sacrificing other services."
-      }
+      },
+      "closingQuestion": "So, why was the operating theatre empty while patients who needed operations were still waiting?"
     },
     {
       "id": "externality",
@@ -3436,7 +3468,8 @@
         "explanation": "An external cost is an uncompensated cost imposed on a third party. Marginal social cost equals marginal private cost plus marginal external cost.",
         "takeaway": "The noise imposed on neighbours.",
         "context": "The rider pays for fuel and maintenance. Residents bear a noise cost without being compensated. The market price may not reflect this extra harm."
-      }
+      },
+      "closingQuestion": "So, how did the motorbike send a bill to neighbours who had never bought it?"
     },
     {
       "id": "costs",
@@ -3519,7 +3552,8 @@
         "explanation": "Diminishing marginal returns occur when adding variable inputs to fixed inputs eventually reduces extra output. Marginal cost then tends to rise, holding input prices constant.",
         "takeaway": "It diminishes.",
         "context": "In the short run the kitchen is fixed. Extra workers initially help but eventually get in each other's way."
-      }
+      },
+      "closingQuestion": "So, why did adding more chefs to the restaurant eventually produce fewer extra meals per chef?"
     },
     {
       "id": "structures",
@@ -3603,7 +3637,8 @@
         "explanation": "Market power is the ability to influence price. Monopoly, oligopoly, monopolistic competition and perfect competition differ in barriers, differentiation and the number of firms.",
         "takeaway": "High barriers and few substitutes.",
         "context": "With no close alternatives nearby, the seller faces less competition. Potential rivals cannot easily obtain a permit to open there."
-      }
+      },
+      "closingQuestion": "So, why could the station charge so much for the very same bottle of water?"
     },
     {
       "id": "firmgrowth",
@@ -3686,7 +3721,8 @@
         "explanation": "Economies of scale lower long-run average cost as output expands; diseconomies may arise from coordination problems. Firms can grow internally or by merger.",
         "takeaway": "Lower long-run average cost due to economies of scale.",
         "context": "The larger firm spreads some fixed costs and purchases in bulk, but communication and quality control become more difficult."
-      }
+      },
+      "closingQuestion": "So, how did the little café become enormous and yet risk losing what made it successful in the first place?"
     },
     {
       "id": "firmobjectives",
@@ -3769,7 +3805,8 @@
         "explanation": "Firms may have different objectives and responsibilities; owners and managers can also have conflicting incentives.",
         "takeaway": "Satisficing with customer loyalty.",
         "context": "Some firms prioritise sales, growth, survival, ethical goals or satisfactory profit instead of maximising short-run profit."
-      }
+      },
+      "closingQuestion": "So, why did the shop owners willingly turn down the chance to earn extra profit?"
     },
     {
       "id": "correction",
@@ -3852,7 +3889,8 @@
         "explanation": "An emissions tax aims to incorporate external costs into private decisions. Regulation, tradable permits, subsidies and information can also address market failure.",
         "takeaway": "Internalising external costs.",
         "context": "Reducing emissions now avoids part of the charge, so installing efficient filters becomes more attractive."
-      }
+      },
+      "closingQuestion": "So, how did the factory discover that making the air cleaner could also be good for its own finances?"
     },
     {
       "id": "equity",
@@ -3936,7 +3974,8 @@
         "explanation": "Equity concerns fairness, not necessarily equality. Redistribution can improve access and reduce inequality, but may involve administrative costs and incentive effects.",
         "takeaway": "The marginal benefit of income can differ across households.",
         "context": "Equal cash amounts may result in very different changes in well-being. A progressive system can transfer resources, but taxation and benefits also affect incentives."
-      }
+      },
+      "closingQuestion": "So, why might the very same loaf of bread be worth so much more to one family than to another?"
     },
     {
       "id": "labour",
@@ -4019,7 +4058,8 @@
         "explanation": "Labour demand derives from demand for the output workers produce. Supply depends on wages, skills, mobility and alternatives; elasticities affect equilibrium wages and employment.",
         "takeaway": "Lengthy training and occupational immobility.",
         "context": "Nurses need training, and moving between employers takes time. A higher wage may attract workers, but the short-run response is limited."
-      }
+      },
+      "closingQuestion": "So, why couldn't the hospital simply offer higher wages and buy itself all the extra nurses it needed?"
     },
     {
       "id": "multiplier",
@@ -4102,7 +4142,8 @@
         "explanation": "The simple expenditure multiplier is 1 divided by the marginal propensity to withdraw. With 0.2 withdrawn each round, the multiplier is 5 under the model assumptions.",
         "takeaway": "5.",
         "context": "At each round some income leaks out. Suppose the marginal propensity to spend on domestic output is 0.8 and the economy has spare capacity."
-      }
+      },
+      "closingQuestion": "So, how did the first hundred pounds recruit its friends and create more income than the original payment?"
     },
     {
       "id": "sustain",
@@ -4186,7 +4227,8 @@
         "explanation": "Sustainable development seeks to meet present needs without compromising future generations' ability to meet theirs. Growth can be compatible with sustainability if resource use and environmental damage are managed.",
         "takeaway": "It depletes resources that support future well-being.",
         "context": "The initial sale adds to measured output, while the loss of natural capital is not necessarily deducted in GDP. Future generations may face fewer resources and higher risks."
-      }
+      },
+      "closingQuestion": "So, did selling the forest really make the village richer if it left the villagers with bigger bills and fewer resources later?"
     },
     {
       "id": "advancedjobs",
@@ -4269,7 +4311,8 @@
         "explanation": "The natural rate reflects structural and frictional influences; the NAIRU is the rate consistent with non-accelerating inflation in the relevant model. Estimates are uncertain.",
         "takeaway": "Frictional and structural unemployment.",
         "context": "Some people are between jobs and others lack the necessary skills. Attempting to push unemployment below its sustainable rate may generate wage and price pressures."
-      }
+      },
+      "closingQuestion": "So, why did the town still have jobs with no suitable workers even when its economy was booming?"
     },
     {
       "id": "banking",
@@ -4352,7 +4395,8 @@
         "explanation": "Bank lending can create deposit money; repayment usually destroys the corresponding deposit money. Central banks influence financial conditions and act as bankers to banks.",
         "takeaway": "A new bank deposit.",
         "context": "The bank records a loan asset and a matching deposit liability. Lending creates broad money, although banks face capital, liquidity, regulation and funding constraints."
-      }
+      },
+      "closingQuestion": "So, where did the new £5,000 in the bank account come from if nobody printed any money?"
     },
     {
       "id": "tradeoff",
@@ -4435,7 +4479,8 @@
         "explanation": "Demand-driven expansion can produce conflicts between price stability, employment and external balance. Supply shocks can worsen inflation and output simultaneously; the short-run Phillips relationship is conditional.",
         "takeaway": "Lower unemployment with higher inflation pressure.",
         "context": "The economy approaches capacity; demand outpaces available output, putting upward pressure on wages and prices. Imports also increase."
-      }
+      },
+      "closingQuestion": "So, why was the finance minister worried about a factory boom that everyone else was celebrating?"
     },
     {
       "id": "effectiveness",
@@ -4518,7 +4563,8 @@
         "explanation": "Policy effectiveness depends on time lags, size, elasticities, expectations, spare capacity and interactions with other policies. A policy mix may work better than one instrument.",
         "takeaway": "Timing and economic conditions changed.",
         "context": "The programme may now add inflation pressure rather than primarily supporting output. Policy suffers from recognition, decision and implementation lags."
-      }
+      },
+      "closingQuestion": "So, why might the economic medicine prescribed during a recession cause problems if it arrives after the patient has recovered?"
     },
     {
       "id": "bopadvanced",
@@ -4601,7 +4647,8 @@
         "explanation": "The current account includes goods, services, primary and secondary income. Sustainability depends on cause, scale, financing and future obligations. Adjustment can involve expenditure switching, reducing and structural improvements.",
         "takeaway": "Other current-account debits may grow faster.",
         "context": "Its import bill rose even faster, and more investment income flowed abroad. Net financial inflows help finance the gap in this simplified example."
-      }
+      },
+      "closingQuestion": "So, why didn't the export boom cure the country's current account deficit?"
     },
     {
       "id": "forexadvanced",
@@ -4684,7 +4731,8 @@
         "explanation": "Fixed and managed rates can provide certainty but require credible policy and intervention. A floating rate adjusts through demand and supply, although volatility can affect trade and investment.",
         "takeaway": "The bank may be forced to abandon or adjust the peg.",
         "context": "To maintain the peg, the central bank may sell foreign reserves and buy domestic currency or adjust interest rates. Reserves are finite."
-      }
+      },
+      "closingQuestion": "So, how can a country keep its promise of one price for its money when investors want to sell it?"
     },
     {
       "id": "development",
@@ -4768,7 +4816,8 @@
         "explanation": "Economic development is a wider improvement in quality of life and opportunities; HDI combines health, education and income indicators, though it has limitations.",
         "takeaway": "The Human Development Index.",
         "context": "Average income does not reveal access to healthcare, literacy, equality or the distribution of resources. Citizens may experience very different well-being."
-      }
+      },
+      "closingQuestion": "So, why did two countries with the same average income seem to exist on different planets?"
     },
     {
       "id": "barriers",
@@ -4852,7 +4901,8 @@
         "explanation": "Infrastructure, human capital, institutions, inequality, primary-product dependence and limited finance can constrain development. Characteristics vary greatly between economies.",
         "takeaway": "Poor infrastructure.",
         "context": "Without effective roads, credit and storage, farmers struggle to sell crops and invest in equipment. A small harvest becomes a low-income trap."
-      }
+      },
+      "closingQuestion": "So, why couldn't the farmers sell their fruit to a town where people desperately wanted to buy it?"
     },
     {
       "id": "developmentpolicy",
@@ -4936,7 +4986,8 @@
         "explanation": "Development strategies can include aid, trade, foreign investment, debt relief, education and domestic reforms. No strategy is automatically successful.",
         "takeaway": "Training and a viable maintenance plan.",
         "context": "Aid can finance investment and essential services, but long-run impact depends on local capacity, design, institutions, maintenance and incentives. Trade and foreign investment offer further opportunities and risks."
-      }
+      },
+      "closingQuestion": "So, why was the free tractor not enough to transform the village's fortunes?"
     },
     {
       "id": "globalisation",
@@ -5019,7 +5070,8 @@
         "explanation": "Globalisation involves increasing integration through trade, investment, finance, technology and labour flows. Gains and costs can be distributed unevenly.",
         "takeaway": "Greater international economic interdependence.",
         "context": "Global supply chains allow production to be split across countries according to costs, skills and technology. A disruption at one link can affect consumers worldwide."
-      }
+      },
+      "closingQuestion": "So, what nationality should we give a phone whose parts, design and assembly come from so many different countries?"
     },
     {
       "id": "supply",
@@ -5102,7 +5154,8 @@
         "explanation": "Higher input costs shift supply left; a good's own selling price causes movement along its supply curve.",
         "takeaway": "Supply decreases.",
         "context": "A flour price increase raises the cost of baking each loaf. At any given bread price, fewer loaves will now be profitable to produce."
-      }
+      },
+      "closingQuestion": "So, why did the bakery start refusing orders even though its customers still wanted bread?"
     },
     {
       "id": "behaviour",
@@ -5185,7 +5238,8 @@
         "explanation": "Behavioural economics recognises bounded rationality, biases, heuristics and framing. Traditional optimisation can be useful but does not describe all choices.",
         "takeaway": "Default bias and limited attention.",
         "context": "No financial incentives need change. Defaults and inertia can shape decisions when people are busy or avoid complex choices."
-      }
+      },
+      "closingQuestion": "So, how did a pension form nobody read change the number of people who ended up saving for retirement?"
     },
     {
       "id": "commons",
@@ -5268,7 +5322,8 @@
         "explanation": "Common-pool resources are rival but difficult to exclude users from. Overuse can create a negative externality and threaten sustainability.",
         "takeaway": "Each fisher ignores some costs imposed on others.",
         "context": "Fish are rival: one fisher's catch leaves fewer fish for others. Exclusion is difficult. Too much fishing harms the stock and other users, imposing external costs."
-      }
+      },
+      "closingQuestion": "So, how did all those people who depended on the lake end up threatening the very resource they loved?"
     },
     {
       "id": "asymmetry",
@@ -5351,7 +5406,8 @@
         "explanation": "Asymmetric information occurs when one party knows more than another; adverse selection can drive better-quality products out of a market. Moral hazard concerns behaviour changing after an agreement.",
         "takeaway": "Adverse selection.",
         "context": "Buyers offer a price reflecting average quality. Honest sellers of good cars may withdraw rather than accept a low price, leaving a worse pool of cars."
-      }
+      },
+      "closingQuestion": "So, how could the car dealer's extra knowledge drive good cars out of the market?"
     },
     {
       "id": "protectioncase",
@@ -5434,7 +5490,8 @@
         "explanation": "An infant-industry argument requires plausible future competitiveness and a credible exit. Protection can create costs, retaliation and inefficiency.",
         "takeaway": "Learning could make the industry competitive later.",
         "context": "Temporary protection may allow learning and scale economies, but buyers face higher prices while assistance lasts and firms may lobby to keep it."
-      }
+      },
+      "closingQuestion": "So, why did the factory ask for five years of help, and what would make that protection worth its cost to customers?"
     },
     {
       "id": "integration",
@@ -5517,7 +5574,8 @@
         "explanation": "Integration can deepen from free trade areas to customs unions, common markets and monetary unions. Trade creation and diversion may affect welfare.",
         "takeaway": "A common external tariff.",
         "context": "The countries have formed a free trade area. If they also agreed on a common external tariff, they would form a customs union."
-      }
+      },
+      "closingQuestion": "So, what actually changed when the two countries moved their economic border, and who might gain or lose from it?"
     }
   ]
 }

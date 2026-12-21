@@ -27,6 +27,7 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
  assert.strictEqual(run('state.stage'),'story');
  assert(run('state.story.narrative.length>=3'));
  assert(!root.html.includes('conceptSummary'));assert(!root.html.includes('beginPractice'));assert(root.html.includes('revealConcept'));
+ assert(run('state.story.closingQuestion.endsWith("?")'));assert(root.html.includes('id="closingQuestion"'));assert(root.html.indexOf('closingQuestion')<root.html.indexOf('revealConcept'));assert(run('narrativeParts(state.story).at(-1)===state.story.closingQuestion'));
  assert(!run('narrativeParts(state.story).join(" ").includes(state.story.summary.takeaway)'));
  assert(root.html.includes('<img src='));
  assert(!root.html.includes('data-answer='));
