@@ -2,12 +2,12 @@ const fs=require('fs'), vm=require('vm'), assert=require('assert');
 const read=n=>fs.readFileSync(__dirname+'/'+n,'utf8');
 function runtime(query=''){
  class Node{
-  constructor(){this.html='';this.dataset={};this.classList={add(){}};this.value='';this.isConnected=true}
+  constructor(){this.html='';this.dataset={};this.style={};this.classList={add(){}};this.value='';this.isConnected=true}
   set innerHTML(s){this.html=s;this.children={}}
   get innerHTML(){return this.html}
   querySelector(s){this.children??={};return this.children[s]??=(new Node)}
   querySelectorAll(s){let attr=s.match(/\[data-(\w+)\]/)?.[1];if(!attr)return[];return [...this.html.matchAll(new RegExp('data-'+attr+'="([^"]+)"','g'))].map(m=>{let n=new Node;n.dataset[attr]=m[1];return n})}
-  addEventListener(){}focus(){}setSelectionRange(){}prepend(n){this.html=n.textContent+this.html}
+  addEventListener(){}setAttribute(){}focus(){}setSelectionRange(){}prepend(n){this.html=n.textContent+this.html}
  }
  const doc=new Node,root=doc.querySelector('#app');
  doc.body=new Node;doc.createElement=()=>new Node;
@@ -16,7 +16,7 @@ function runtime(query=''){
  return {ctx,root,run:x=>vm.runInContext(x,ctx)};
 }
 const {run,root}=runtime();
-assert(root.html.includes('Big ideas'));
+assert(root.html.includes('Economics, one story at a time.'));
 assert.strictEqual(run('DATA.stories.length'),58);
 assert.strictEqual(run('DATA.syllabus.length'),84);
 assert.strictEqual(run('DATA.syllabus.filter(m=>m.bite).length'),84);
@@ -24,19 +24,31 @@ run('state.course="A2";renderLibrary()');assert(!root.html.includes('No complete
 run('state.course="SL";renderLibrary()');assert(!root.html.includes('No completed Bites'));
 for(let id of run('DATA.stories.map(s=>s.id)')){
  run('start('+JSON.stringify(id)+')');
- for(let i=0;i<6;i++){
+ assert.strictEqual(run('state.stage'),'story');
+ assert(run('state.story.narrative.length>=3'));
+ assert(!root.html.includes('conceptSummary'));assert(!root.html.includes('beginPractice'));assert(root.html.includes('revealConcept'));
+ assert(!run('narrativeParts(state.story).join(" ").includes(state.story.summary.takeaway)'));
+ assert(root.html.includes('<img src='));
+ assert(!root.html.includes('data-answer='));
+ assert(run('narrativeParts(state.story).length>3'));
+ root.querySelector('#revealConcept').onclick();
+ assert.strictEqual(run('state.stage'),'summary');
+ assert(root.html.includes('conceptSummary'));assert(root.html.includes('Key takeaway'));assert(!root.html.includes('storyPara0'));assert(!root.html.includes('data-answer='));
+ assert(run('narrativeParts(state.story).join(" ").includes(state.story.summary.takeaway)'));
+ root.querySelector('#backLibrary').onclick();assert.strictEqual(run('state.stage'),'story');assert(!root.html.includes('conceptSummary'));
+ root.querySelector('#revealConcept').onclick();
+ root.querySelector('#beginPractice').onclick();
+ assert.strictEqual(run('state.stage'),'practice');
+ root.querySelector('#storyBack').onclick();assert.strictEqual(run('state.stage'),'summary');root.querySelector('#beginPractice').onclick();
+ for(let i=0;i<2;i++){
   assert.strictEqual(run('state.index'),i);
-  if(run('state.story.cards[state.index].kind==="predict"')){
-   run('step(1)');assert.strictEqual(run('state.index'),i);
-   let answer=run('state.story.cards[state.index].correct');
-   run('app.querySelectorAll("[data-answer]")'); 
-   // Call the registered choice closure from this fake DOM's most recent render.
-   run('state.first[state.index]=state.story.cards[state.index].correct;state.answers[state.index]=state.story.cards[state.index].correct;renderReader()');
-   assert(root.html.includes('feedback'));
-  }
+  run('step(1)');assert.strictEqual(run('state.index'),i);
+  run('state.first[state.index]=questions(state.story)[state.index].correct;state.answers[state.index]=questions(state.story)[state.index].correct;renderPractice()');
+  assert(root.html.includes('feedback'));
   run('step(1)');
  }
- assert(root.html.includes('2 of 2'));assert(run('state.complete'));
+ assert(root.html.includes('Think deeper'));run('step(1)');
+ assert(root.html.includes('2 / 2'));assert(run('state.complete'));
 }
 let direct=runtime('?embed=1&unit=IB:4.6');assert.strictEqual(direct.run('state.story.id'),'bop');
 for(let unit of run('DATA.syllabus.map(m=>m.course+":"+m.code)')){let t=runtime('?embed=1&unit='+unit);assert(t.run('!!state.story'));assert(t.root.html.includes('<img src='));}

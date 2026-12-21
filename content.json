@@ -750,7 +750,18 @@
         "CIE": "Explain why scarcity makes opportunity cost unavoidable. Use a non-money example.",
         "IB": "How might two individuals with the same resources have different opportunity costs? Link choice to economic well-being."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Alex wins a free ticket to see his favourite band. His brother asks how much it will cost him. \"Nothing!\" he laughs. \"Actually, £200,\" his brother replies. Both of them are right. How?",
+        "Alex has been waiting months for this concert. He has already memorised the set list, persuaded a friend to go, and imagined the moment the band walks on stage. The ticket lands in his inbox on Friday morning. He is practically bouncing when his phone lights up with another message. His manager needs someone to cover Saturday evening and is willing to pay two hundred pounds.",
+        "Alex opens his banking app. Two hundred pounds would cover most of the trip he has been saving for. He looks at the concert ticket, then at the message. He cannot accept both, because they happen at exactly the same time. On Saturday he sings along with the crowd, perfectly happy. His brother asks whether he regretted losing the money. Alex says no. But he realises that something can be worth doing even when it involves a very real sacrifice."
+      ],
+      "summary": {
+        "title": "Scarcity & choice",
+        "explanation": "Economists call the value of the next best alternative forgone the opportunity cost. Alex’s scarce resource is his time. Even when something has a zero money price, using your time or resources for it can involve a sacrifice.",
+        "takeaway": "Scarcity forces choices. The real trade-off is what you give up.",
+        "context": "Just before the concert, Alex’s café manager offers him a one-off evening shift for £200. He would take the shift if he didn’t attend the concert. Unfortunately, the two events overlap. No amount of enthusiasm will let him be in two places at once."
+      }
     },
     {
       "id": "method",
@@ -762,7 +773,7 @@
         "IB:1.2"
       ],
       "art": 5,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -823,7 +834,18 @@
         "CIE": "Explain the role of ceteris paribus and distinguish positive from normative statements.",
         "IB": "Explain how an economist might test competing explanations."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A café changes its music. Sales double. The owner immediately declares that jazz makes people thirsty.",
+        "On Monday morning, the café owner changes the playlist and watches the sales counter climb. By lunchtime, every table is taken. Convinced that he has discovered the secret of business, he tells his staff to play jazz from now on. The following Monday, however, the café is almost empty. The music sounds exactly the same.",
+        "His friend, a sceptical economics student, asks for the sales records and looks outside. Last Monday was a festival day. Crowds had filled the street, and the increases at other cafés look remarkably similar. The owner cannot separate music from the event simply by looking at the original figures. He agrees to compare similar days, keeping prices and other conditions as consistent as possible."
+      ],
+      "summary": {
+        "title": "Economic methodology",
+        "explanation": "Other influences changed at the same time; correlation alone does not establish cause. Economists use models and evidence, holding other relevant influences constant (ceteris paribus).",
+        "takeaway": "We cannot tell from these observations.",
+        "context": "It was also a public holiday and the street was closed for a festival. A nearby café that kept its music unchanged saw similar sales growth."
+      }
     },
     {
       "id": "factors",
@@ -834,7 +856,7 @@
         "CIE:1.3"
       ],
       "art": 6,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -895,7 +917,18 @@
         "CIE": "Classify the four factors and explain their rewards.",
         "IB": "Classify the resources and discuss their scarcity."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A successful bakery owner walks into his shop. He owns neither the building, the ovens, nor even the flour. How does he produce bread?",
+        "Before sunrise, the owner unlocks his rented shop and checks the delivery of flour. The oven is already heating and his two bakers are kneading dough. He has arranged a loan to buy ingredients and signed contracts with suppliers. Although very little belongs to him outright, the bakery would not open without someone making those arrangements.",
+        "At seven, an electricity fault threatens to stop production. The owner must decide whether to pay for an urgent repair or lose the morning's sales. The bakers contribute their skills, the property owner provides the premises and the machinery helps turn inputs into bread. The owner brings those pieces together and carries the commercial risk. Each resource plays a different role in making the same loaf."
+      ],
+      "summary": {
+        "title": "Factors of production",
+        "explanation": "Land provides natural resources, labour is human effort, capital is produced equipment and enterprise combines the resources and bears risk.",
+        "takeaway": "Organising resources and accepting risk.",
+        "context": "He rents premises and ovens, buys ingredients, hires bakers and takes the risk of organising the operation."
+      }
     },
     {
       "id": "systems",
@@ -906,7 +939,7 @@
         "CIE:1.4"
       ],
       "art": 7,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -967,7 +1000,18 @@
         "CIE": "Compare allocation, incentives and information in the three systems.",
         "IB": "Discuss efficiency and equity in resource allocation."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Imagine the same city built twice. In one city, shoppers and firms choose what to buy and produce. In the other, an office decides how much of every product each shop receives.",
+        "In the first city, a small shoe shop notices long queues. Customers are offering more money for shoes, and another entrepreneur considers opening a shop. The factory manager sees an opportunity to expand production. Yet the poorest families complain that they cannot afford the new prices.",
+        "Across the border, a planning authority receives reports of a shoe shortage and sends more supplies to the district. It can give priority to families in need, but it may struggle to collect up-to-date information about sizes and styles. Both cities face the same scarcity. Their institutions answer the questions of what to produce, how to produce it, and for whom, in different ways."
+      ],
+      "summary": {
+        "title": "Economic systems",
+        "explanation": "Market economies coordinate through prices; planned economies rely on administrative decisions. Mixed economies combine private decisions with public provision and regulation.",
+        "takeaway": "A central planning authority.",
+        "context": "A shortage of shoes appears in both cities. In the first, prices may rise; in the second, planners may change allocations. Real economies mix these mechanisms."
+      }
     },
     {
       "id": "ppc",
@@ -978,7 +1022,7 @@
         "CIE:1.5"
       ],
       "art": 8,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1039,7 +1083,18 @@
         "CIE": "Draw a PPC, show reallocation, unemployment and an outward shift.",
         "IB": "Use a PPC to discuss scarcity and economic growth."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "An island has clever engineers, abundant timber and a desperate need for a new clinic. Why can't its council simply build everything?",
+        "At the village meeting, the fishing cooperative demands another boat while the doctor asks for a larger clinic. Both proposals sound sensible, especially when each speaker describes the lives that could improve. The council looks at its list of workers and finds that everyone with the necessary skills already has a job.",
+        "The carpenter in charge draws two columns on the board. If his team moves to the clinic, fewer boats can be repaired this season. If they stay at the harbour, the clinic project waits. Later an apprentice suggests better tools to help both sectors. That is a different solution: rather than shifting the existing resources between projects, it might change what the island is capable of producing."
+      ],
+      "summary": {
+        "title": "Production possibilities",
+        "explanation": "A production possibility curve shows the maximum attainable combinations of two outputs using existing resources and technology. A move along it involves opportunity cost.",
+        "takeaway": "Boat repairs must fall.",
+        "context": "Every carpenter is already repairing boats or building clinics. Moving a team to the clinic means fewer boat repairs. A storm later damages some equipment."
+      }
     },
     {
       "id": "goods",
@@ -1051,7 +1106,7 @@
         "IB:2.9"
       ],
       "art": 9,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1112,7 +1167,18 @@
         "CIE": "Distinguish public, private, merit and demerit goods.",
         "IB": "Explain the free-rider problem and evaluate public provision."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Every captain welcomes a lighthouse. When the harbour owner asks for donations, many captains suddenly become strangely quiet.",
+        "One evening a storm blows over the harbour. A ship whose captain paid towards the lighthouse sees its beam and safely navigates the rocks. Behind it comes another ship whose captain never contributed a penny. The lighthouse guides both ships just as effectively, and its beam has not become any weaker.",
+        "The harbour owner tries sending invoices to the non-paying captains. They point out that once the light is switched on, he cannot easily stop them seeing it. He worries that, in the next round of fundraising, even more captains will wait for somebody else to pay. Everybody values the service, but each individual has a reason to hope someone else funds it."
+      ],
+      "summary": {
+        "title": "Types of goods and services",
+        "explanation": "A public good is non-rival and non-excludable; the free-rider problem may lead to underprovision. Private goods are rival and excludable.",
+        "takeaway": "Captains can benefit without paying.",
+        "context": "Once its beam is shining, ships can use it without reducing its availability to others, and excluding non-payers is difficult."
+      }
     },
     {
       "id": "demand",
@@ -1124,7 +1190,7 @@
         "IB:2.1"
       ],
       "art": 10,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1185,7 +1251,18 @@
         "CIE": "Distinguish demand and supply shifts from movements along curves.",
         "IB": "Draw a demand shift and explain a non-price determinant."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A shoe shop sells the same trainers for £50 every week. A famous athlete wears them on television. By tomorrow, the shop's queue stretches round the corner.",
+        "A shop assistant arrives on Saturday expecting the usual dull shift. Instead, a queue winds around the block. People are asking for the same model and size of trainer that hardly anyone wanted last week. A customer offers to pay more for the final pair. The assistant checks the shelf label. It has not changed.",
+        "The manager studies orders on the website. Buyers are interested in more pairs at fifty pounds, and even at sixty pounds, than before. Meanwhile, he hears from a supplier that leather has become dearer. He now faces two separate changes: one in buyers' willingness to purchase and one in the costs of offering shoes for sale. They must not be confused with a simple change in the price tag."
+      ],
+      "summary": {
+        "title": "Demand and supply",
+        "explanation": "A change in a non-price determinant, such as tastes, shifts demand. A change in the good's own price changes quantity demanded along demand.",
+        "takeaway": "Demand shifts right.",
+        "context": "The price has not changed, but more buyers now want the shoes at every price. At the same time, more expensive leather could make sellers less willing to supply them."
+      }
     },
     {
       "id": "ped",
@@ -1197,7 +1274,7 @@
         "IB:2.5"
       ],
       "art": 12,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1258,7 +1335,18 @@
         "CIE": "Calculate PED and explain revenue; distinguish YED and XED.",
         "IB": "Explain determinants of PED and implications for firms."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A cinema manager cuts ticket prices by 10%. Her colleague says the business will lose money. She smiles and shows a 30% increase in tickets sold.",
+        "The manager notices that many of the cinema's seats are empty on weekday evenings. Her colleague insists the sensible thing to do is charge more to compensate. Instead, she prints a new poster offering slightly cheaper tickets. At first he is horrified, imagining a smaller payment from every customer who walks through the door.",
+        "By the end of the week they compare the two sets of sales figures. Last week, one hundred people paid ten pounds each. This week, the lower price of nine pounds persuaded one hundred and thirty people to attend. Each ticket brings in less money, but the extra thirty sales compensate for the lower price. The manager points out that this would not necessarily happen for every product."
+      ],
+      "summary": {
+        "title": "Demand elasticity",
+        "explanation": "Price elasticity of demand measures responsiveness of quantity demanded to price. Here demand is elastic over the interval using initial-value percentages.",
+        "takeaway": "Quantity rose proportionately more than price fell.",
+        "context": "At the old price of £10, 100 tickets sold. At £9, 130 tickets sell. Revenue rises from £1,000 to £1,170."
+      }
     },
     {
       "id": "pes",
@@ -1270,7 +1358,7 @@
         "IB:2.6"
       ],
       "art": 13,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1331,7 +1419,18 @@
         "CIE": "Explain the determinants and calculate PES from supplied data.",
         "IB": "Distinguish short-run and long-run supply elasticity."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A convention arrives unexpectedly. Every room in the town is occupied. A desperate visitor offers the hotel manager an enormous price for another room.",
+        "The convention organiser has phoned every hotel in town. At midnight, a receptionist politely explains that not a bed is available. The visitor increases his offer again and again. The receptionist would love to accept, but she cannot simply produce another guest room between now and morning.",
+        "The manager makes a note of the extraordinary interest and considers a proposal to convert the unused office floor. That might be possible by next year's convention, subject to permissions, workers and materials. Tomorrow is a different matter. There is nothing mysterious about the visitor's willingness to pay, but the physical constraints on the seller are not removed just because the price offered is higher."
+      ],
+      "summary": {
+        "title": "Supply elasticity",
+        "explanation": "Price elasticity of supply measures the quantity response to price. Capacity, stock and time influence how responsive supply is.",
+        "takeaway": "Short-run capacity is fixed.",
+        "context": "The hotel cannot build an additional room tonight, although it might construct another floor or convert office space over a year."
+      }
     },
     {
       "id": "umbrellas",
@@ -1404,7 +1503,18 @@
         "CIE": "Draw demand and supply before and after the smaller catch. Explain excess demand at the initial price and the movement to a new equilibrium.",
         "IB": "Explain how the price mechanism allocates the smaller catch. Who gains or loses from the higher price?"
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A fishing fleet returns to harbour with far fewer fish than yesterday. The buyers are annoyed. The restaurant owners are worried. But one fisherman looks at the nearly empty crates and smiles. Has he lost his mind?",
+        "The fish market wakes up before dawn. The harbour is unusually quiet, and the buyers who run the local restaurants quickly discover that their suppliers have less fish to sell. Some buyers offer the usual price. Others, anxious not to disappoint their dinner customers, begin offering more. The fishermen watch the prices climb.",
+        "Yesterday the fleet sold one hundred baskets for ten pounds each. Today they have just sixty baskets, but buyers compete until each basket sells for twenty pounds. The fleet takes in twelve hundred pounds, rather than yesterday's thousand. This particular jump in price more than compensates for the smaller catch. The smiling fisherman knows that tomorrow things may turn out differently."
+      ],
+      "summary": {
+        "title": "Market equilibrium",
+        "explanation": "Suppose the new market price is £20 per basket. The fleet now sells 60 baskets for £1,200, compared with £1,000 yesterday. A lower supply can push up equilibrium price. Here the price rise more than offsets the fall in quantity, though that is not guaranteed. If the smiling fisherman sells the same share of the fleet’s catch as yesterday, his revenue also rises.",
+        "takeaway": "A decrease in supply creates excess demand at the old price and upward pressure on equilibrium price.",
+        "context": "Yesterday, the fleet sold 100 baskets at £10 each. Today bad weather leaves just 60 baskets. The same group of buyers still wants fish. At yesterday’s £10 price, there are now too few baskets to go around."
+      }
     },
     {
       "id": "surplus",
@@ -1415,7 +1525,7 @@
         "CIE:2.5"
       ],
       "art": 14,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1476,7 +1586,18 @@
         "CIE": "Calculate and show both surpluses on a demand and supply diagram.",
         "IB": "Explain why voluntary exchange can generate mutual benefits."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "An artist is willing to accept £40 for a print. A collector is willing to pay £100. The print sells for £65, and both walk away delighted.",
+        "The collector wanders into a weekend market and spots a print that would look perfect in her living room. Privately, she decides that she would happily pay a hundred pounds. Meanwhile, the artist knows that he would accept forty pounds, which is the minimum he considers worth giving up the print for. Neither tells the other their private figure.",
+        "They negotiate for a minute and settle on sixty-five pounds. The collector leaves with something she valued more than what she paid. The artist receives more than the minimum he would have accepted. Both believe they got a good deal, even though the same sixty-five pounds has moved from one person to another. The interesting question is how much each gained from the trade."
+      ],
+      "summary": {
+        "title": "Consumer and producer surplus",
+        "explanation": "Consumer surplus is willingness to pay minus the actual price; producer surplus for this sale is price minus the minimum acceptable price (£25).",
+        "takeaway": "£35.",
+        "context": "The collector pays less than her willingness to pay. The artist receives more than his minimum acceptable amount."
+      }
     },
     {
       "id": "intervention",
@@ -1487,7 +1608,7 @@
         "CIE:3.1"
       ],
       "art": 15,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1548,7 +1669,18 @@
         "CIE": "Explain reasons for government intervention and distinguish them from methods.",
         "IB": "Evaluate a possible information failure."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A teenager buys a very sugary drink for £1. A public health official argues that the price doesn't tell the whole story.",
+        "At the corner shop, two friends choose their drinks based on taste and price. One reaches for the familiar sugary bottle. The label is small and the consequences of frequent consumption seem distant. The health official watching the pattern worries that the information shoppers use when deciding may be incomplete.",
+        "At a council meeting, the official proposes clearer information, while colleagues suggest a tax or an education campaign. A shopkeeper argues that customers should make their own choices, and a parent asks whether everyone understands the risks equally well. The council must consider whether the market outcome creates a problem, and whether any intervention would improve that outcome rather than just add costs."
+      ],
+      "summary": {
+        "title": "Reasons for intervention",
+        "explanation": "Governments may intervene when markets underprovide merit goods, overprovide demerit goods, create inequality or fail to allocate resources efficiently.",
+        "takeaway": "Private decisions may not reflect all relevant costs or information.",
+        "context": "Some consumers underestimate future health costs because information is incomplete. Publicly financed healthcare may also bear some costs associated with consumption."
+      }
     },
     {
       "id": "rent",
@@ -1560,7 +1692,7 @@
         "IB:2.7"
       ],
       "art": 2,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1621,7 +1753,18 @@
         "CIE": "Draw a binding maximum price and identify the shortage. Discuss one effect on tenants and one on landlords.",
         "IB": "Evaluate the rent cap using equity and efficiency; compare its likely short- and long-run effects."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A Hong Kong family cheers when the city announces that rent in their fictional neighbourhood will become much cheaper. Three months later, they are still sleeping at a relative’s home. The flat they could not afford is now within their budget. Why can’t they move in?",
+        "The family has worked out its monthly budget many times. A flat they had previously crossed off their list appears to be affordable after a new rental law. They start imagining a bedroom for their child and a shorter journey to school. They phone the agent to arrange a viewing.",
+        "The agent says the waiting list is enormous. People who could not afford a flat before are now applying, but some owners no longer wish to rent at that controlled price. The family checks other listings and discovers the same problem everywhere. A neighbour who already has a tenancy is delighted by a lower rent, while the family still has nowhere to move. The two experiences are very different."
+      ],
+      "summary": {
+        "title": "Price controls",
+        "explanation": "A binding maximum price can benefit tenants who secure flats at the controlled rent. But the shortage means others may wait, compete for properties or remain unhoused. Who gains depends on how flats are allocated.",
+        "takeaway": "A binding maximum price creates excess demand under the standard model.",
+        "context": "Before the policy, a typical flat rented for HK$20,000 a month. A new law limits rent to HK$12,000. More families start searching, while some owners decide not to rent out their properties at that price. No other housing policy changes."
+      }
     },
     {
       "id": "inequality",
@@ -1633,7 +1776,7 @@
         "IB:3.4"
       ],
       "art": 16,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1694,7 +1837,18 @@
         "CIE": "Distinguish income and wealth; discuss one redistributive policy.",
         "IB": "Explain inequality and poverty and evaluate a response."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two people earn the same salary. One owns three homes without mortgages. The other rents a small flat and owes money.",
+        "Two colleagues leave work on payday. They receive exactly the same salary. One heads home to a flat she owns outright and checks the rent arriving from another property. The other transfers much of her salary to the landlord and makes the next repayment on a loan. Their pay slips tell the same story, but their balance sheets do not.",
+        "When a difficult month arrives, the first colleague can use savings or sell an asset. The second has very little financial cushion. When the city publishes statistics showing that wages have become more equal, it sounds encouraging, yet the difference between their ability to withstand a financial shock may remain enormous. Income and accumulated wealth are distinct aspects of people's economic circumstances."
+      ],
+      "summary": {
+        "title": "Income and wealth inequality",
+        "explanation": "Income is a flow over time; wealth is a stock of net assets at a point in time. Income and wealth inequality can affect opportunities.",
+        "takeaway": "Equal income does not mean equal wealth.",
+        "context": "Both receive the same income each month. Their stock of assets minus liabilities is very different. A city can have similar average income but unequal wealth."
+      }
     },
     {
       "id": "gdp",
@@ -1767,7 +1921,18 @@
         "CIE": "Explain two limitations of GDP as a measure of living standards.",
         "IB": "Evaluate GDP per capita as a measure of economic well-being, including distribution and non-market outcomes."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A flood devastates a fictional British town. Families lose furniture, businesses lose stock and homes need new roofs. Months later, an official report praises a rise in one of the town’s economic statistics. How can bad news for everyone produce a good-looking number?",
+        "The morning after the flood, business owners stand outside muddy shops and families drag damaged furniture into the street. Nobody thinks they have become richer. A builder's phone, however, starts ringing. In the following months there is a great deal of new work repairing roofs, replacing windows and restoring roads.",
+        "At the end of the year, the figures show extra measured construction output worth ten million pounds, with other production held constant. The town has more recorded economic activity than its imaginary neighbour, where nothing was damaged and residents are enjoying their undisturbed homes. When the mayor reads the output figure aloud, a resident points out the obvious: repairing something you already had is not the same as gaining an additional asset."
+      ],
+      "summary": {
+        "title": "National income",
+        "explanation": "GDP measures newly produced final goods and services within an economy during a period. It is not a complete measure of its assets or people's quality of life. Replacing a destroyed home adds economic activity but does not necessarily leave people better off than before the flood.",
+        "takeaway": "Rising GDP does not necessarily mean rising economic well-being.",
+        "context": "Builders work overtime repairing the damage. Using otherwise idle labour and materials, the town produces an additional £10 million of final construction services. For this thought experiment, assume all other measured output stays unchanged."
+      }
     },
     {
       "id": "circular",
@@ -1778,7 +1943,7 @@
         "CIE:4.2"
       ],
       "art": 17,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1839,7 +2004,18 @@
         "CIE": "Draw the circular flow with households, firms, leakages and injections.",
         "IB": "Explain how spending connects households and firms."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A customer pays a café £10. The café pays a worker, the worker buys lunch and the next shop pays its supplier. The same value seems to keep moving.",
+        "A customer buys coffee and breakfast for ten pounds. The owner uses part of that revenue to pay employees and suppliers. One of the employees spends some of her wages at the neighbouring bakery, whose owner then orders supplies from another business. Following the money through the town reveals a chain of connections.",
+        "Not every pound stays in the local stream of expenditure. One worker saves for a holiday, another pays tax, and someone orders an imported item online. Meanwhile a business invests in a new machine, the council purchases cleaning services and an overseas buyer orders a product. The town's economic activity depends on these flows of income and spending."
+      ],
+      "summary": {
+        "title": "Circular flow of income",
+        "explanation": "In the circular flow model saving, tax and imports withdraw spending; injections add it. Money can circulate without creating the same amount of new wealth each time.",
+        "takeaway": "Household saving.",
+        "context": "Households provide factors of production and receive income; they spend on firms' output. Saving, taxes and imports are leakages; investment, public spending and exports inject expenditure."
+      }
     },
     {
       "id": "adas",
@@ -1851,7 +2027,7 @@
         "IB:3.2"
       ],
       "art": 18,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1912,7 +2088,18 @@
         "CIE": "Use AD and AS diagrams for demand and supply shocks.",
         "IB": "Compare outcomes under different aggregate supply assumptions."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A factory has machines standing idle. A new wave of orders arrives from consumers. The manager starts up machines that were gathering dust.",
+        "The factory manager walks through a hall of idle equipment. When the new orders arrive, she can bring unused machines back into operation and recall workers without facing much competition for additional resources. A nearby supplier does the same. Output grows and customers receive their goods.",
+        "Several months later the order books are still full but every machine is in use. The manager now has to compete for workers and components and to pay overtime. She raises some prices. Across an economy, the effect of extra demand depends on how much capacity is available. The two moments in the factory illustrate why the same increase in spending can produce different outcomes."
+      ],
+      "summary": {
+        "title": "Aggregate demand and supply",
+        "explanation": "An increase in aggregate demand may raise real output and the price level; the balance depends on the economy's spare capacity and aggregate supply.",
+        "takeaway": "Higher real output.",
+        "context": "When demand across many firms rises, spare capacity can allow output to expand. Near capacity, firms may instead raise prices."
+      }
     },
     {
       "id": "growth",
@@ -1923,7 +2110,7 @@
         "CIE:4.4"
       ],
       "art": 19,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -1984,7 +2171,18 @@
         "CIE": "Explain actual and potential growth and identify possible costs.",
         "IB": "Discuss growth and well-being."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A village builds no new factories and recruits no extra workers. Yet next year it produces twice as many tables.",
+        "The village furniture workshop once made one hundred tables a month. Everyone was working hard, and the owner assumed the only way to make more was to employ more people. A worker suggests reorganising the sequence of tasks and introducing machinery that reduces wasted timber and time.",
+        "A year later, the same number of workers makes substantially more tables. The firm's accounts show more goods actually produced, not merely a larger sum of money received because prices increased. The owner can sell more, workers might receive higher wages, and the village has more output available. The story also makes the community consider whether the new jobs, resources and environmental consequences are shared fairly."
+      ],
+      "summary": {
+        "title": "Economic growth",
+        "explanation": "Economic growth means an increase in real GDP; actual growth can result from using spare capacity, while potential growth comes from higher productive capacity.",
+        "takeaway": "Productivity improved.",
+        "context": "Workers learn better techniques and firms introduce more efficient machinery. Real output rises even though the workforce does not."
+      }
     },
     {
       "id": "unemployment",
@@ -1995,7 +2193,7 @@
         "CIE:4.5"
       ],
       "art": 20,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2056,7 +2254,18 @@
         "CIE": "Distinguish unemployment types, causes and effects.",
         "IB": "Discuss barriers to employment."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A town has 100 unemployed workers and 100 vacancies. A newspaper says unemployment should vanish tomorrow. It doesn't.",
+        "One jobseeker spends Friday evening reading adverts for vacant positions. There are plenty, but the local hospital needs trained nurses, the factory seeks electricians, and a software company wants programmers. She worked in textiles until the factory moved away. Her experience does not qualify her for the adverts.",
+        "At the employment centre, the adviser explains that simply matching two equal numbers on a spreadsheet will not solve the problem. Training takes time; moving house can cost money; employers need particular skills. The government could raise overall demand, but that would not instantly turn textile workers into nurses. The nature of the unemployment matters when designing a response."
+      ],
+      "summary": {
+        "title": "Unemployment",
+        "explanation": "Structural unemployment arises when available workers' skills or locations do not match employers' needs; cyclical and frictional unemployment have different causes.",
+        "takeaway": "Structural unemployment.",
+        "context": "The vacant jobs require medical qualifications, but most jobseekers previously worked in a closed textile factory. Skills and location do not match."
+      }
     },
     {
       "id": "inflation",
@@ -2067,7 +2276,7 @@
         "CIE:4.6"
       ],
       "art": 21,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2128,7 +2337,18 @@
         "CIE": "Explain inflation measurement, causes and consequences.",
         "IB": "Distinguish nominal and real variables."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A worker receives a 5% pay rise and celebrates. When she buys her usual groceries, she discovers they now cost 8% more.",
+        "On payday the employee takes her family to the supermarket. She has proudly announced her five per cent pay increase. At the checkout, however, she realises the same basket costs more than it did last year. She has enough notes in her purse, but those notes now buy less.",
+        "She compares the figures carefully. If her wages have risen by five per cent while the general price level has risen by eight per cent, her purchasing power has fallen. Later she hears that inflation has slowed to three per cent and expects the old prices to return. The cashier explains that prices are still rising, just less quickly than before."
+      ],
+      "summary": {
+        "title": "Price stability",
+        "explanation": "Inflation is a sustained rise in the general price level. If nominal income rises more slowly than prices, real purchasing power falls.",
+        "takeaway": "It fell.",
+        "context": "Her nominal wage increased, but the general price level rose faster. Her purchasing power fell."
+      }
     },
     {
       "id": "objectives",
@@ -2141,7 +2361,7 @@
         "IB:3.3"
       ],
       "art": 22,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2202,7 +2422,18 @@
         "CIE": "Discuss why government objectives can conflict.",
         "IB": "Evaluate objectives with reference to well-being and sustainability."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A mayor promises more jobs, stable prices, rapid growth and balanced external accounts. Every promise gets applause. Delivering all four proves much harder.",
+        "At a public meeting, each group in the audience has a different priority. Workers want jobs, shoppers want affordable prices, exporters want competitive conditions, and the council wants higher output and tax revenue. The mayor's promise to deliver every desirable outcome at once sounds popular.",
+        "The advisers examine the economy. Most factories are already operating near capacity and a large spending increase could intensify pressure on prices. An improvement in productive capacity might allow growth without the same conflict. The mayor has to consider the timing of policies, the condition of the economy and which objectives are most urgent."
+      ],
+      "summary": {
+        "title": "Macroeconomic objectives",
+        "explanation": "Macroeconomic objectives include growth, employment, price stability and external stability; equity and environmental sustainability also matter. They can complement or conflict.",
+        "takeaway": "Price stability.",
+        "context": "The economy is near full capacity. Extra spending might temporarily boost employment, but could also put upward pressure on prices and imports."
+      }
     },
     {
       "id": "fiscal",
@@ -2214,7 +2445,7 @@
         "IB:3.6"
       ],
       "art": 23,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2275,7 +2506,18 @@
         "CIE": "Explain expansionary and contractionary fiscal policy.",
         "IB": "Evaluate fiscal policy using AD/AS and time lags."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A town cancels a road project in a recession. A café owner who has never built a road is furious. Why?",
+        "A café owner near an unfinished road had been expecting a daily queue of workers. When the council postpones the project during a recession, the workers never arrive. The construction company loses the contract, a supplier sells fewer materials, and the café orders less bread from the bakery.",
+        "The councillors begin to realise that a project does not affect just the people directly employed to build it. Spending can become someone else's income and support another round of purchases. Restarting the road might help when resources are idle, although the council must still decide how to finance it and whether the project is worthwhile."
+      ],
+      "summary": {
+        "title": "Fiscal policy",
+        "explanation": "Expansionary fiscal policy uses higher government spending or lower taxation to increase aggregate demand. Effects depend on capacity, leakages and financing.",
+        "takeaway": "Increase aggregate demand.",
+        "context": "Construction workers lose expected wages, so they may spend less in local cafés. Government spending affects other firms through demand and income."
+      }
     },
     {
       "id": "monetary",
@@ -2287,7 +2529,7 @@
         "IB:3.5"
       ],
       "art": 24,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2348,7 +2590,18 @@
         "CIE": "Trace monetary policy from rates to AD and inflation.",
         "IB": "Evaluate effectiveness, trade-offs and time lags."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A family plans to buy a house. No house prices change, but a central bank announcement makes them cancel the deal.",
+        "The family have measured furniture for their new home and are about to call the estate agent. The central bank raises its interest rate, and their mortgage adviser recalculates the expected monthly payment. Suddenly the house they had considered affordable is a much bigger commitment.",
+        "Around town, a business delays buying a machine because borrowing has become more expensive. Another household receiving interest on its savings may respond differently. Changes in financial conditions influence many different spending decisions, but they do not affect every person in exactly the same way or at exactly the same time."
+      ],
+      "summary": {
+        "title": "Monetary policy",
+        "explanation": "Higher policy rates tend to discourage interest-sensitive consumption and investment, reducing AD pressure, though transmission is not automatic.",
+        "takeaway": "Reduce aggregate demand pressure.",
+        "context": "The policy interest rate rises. Their expected mortgage payment increases; businesses also face higher borrowing costs. Some savers earn more interest."
+      }
     },
     {
       "id": "supplyside",
@@ -2360,7 +2613,7 @@
         "IB:3.7"
       ],
       "art": 25,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2421,7 +2674,18 @@
         "CIE": "Distinguish market-based and interventionist supply-side policies.",
         "IB": "Evaluate supply-side policies using LRAS and equity."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A firm cannot expand because it cannot find technicians. The local government spends on a college rather than giving the firm an immediate tax rebate.",
+        "A factory director has new orders waiting but cannot recruit technicians with the right skills. She asks the government for help. A politician suggests stimulating demand, but the director points to the empty skilled positions and says customers are not her immediate problem.",
+        "The government works with a training college to establish apprenticeship places. Nothing changes overnight. The new students must learn the skills, complete assessments and gain experience. After they qualify, the firm can recruit people who allow it to operate more machines safely. The policy works through the ability to produce rather than simply creating more orders."
+      ],
+      "summary": {
+        "title": "Supply-side policy",
+        "explanation": "Supply-side policies seek to increase productive capacity and efficiency through skills, infrastructure, competition, incentives or innovation.",
+        "takeaway": "Higher productive capacity.",
+        "context": "After apprentices qualify, the firm can operate more machines. The programme took two years but increased the pool of skilled workers."
+      }
     },
     {
       "id": "trade",
@@ -2433,7 +2697,7 @@
         "IB:4.1"
       ],
       "art": 26,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2494,7 +2758,18 @@
         "CIE": "Explain absolute and comparative advantage and terms of trade.",
         "IB": "Explain benefits and limitations of specialisation and trade."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A surgeon can mow a lawn faster than a professional gardener. Yet she happily pays the gardener. Has she made a mistake?",
+        "The surgeon arrives home with a lawn to mow and a gardener offers to do it. She knows she could finish the job slightly faster herself. A friend therefore assumes it is pointless to hire someone who takes longer. The surgeon checks her timetable and laughs.",
+        "The hour saved could be used for her professional work, whereas the gardener gives up a relatively modest alternative when taking the job. Even if the surgeon is more efficient at both activities, she need not be the one who does everything. Both can benefit by specialising in activities where their sacrifice of alternatives is relatively smaller and agreeing a mutually worthwhile payment."
+      ],
+      "summary": {
+        "title": "International trade",
+        "explanation": "Comparative advantage is the ability to produce at a lower opportunity cost. Specialisation and exchange can increase total consumption possibilities under appropriate conditions.",
+        "takeaway": "Comparative rather than absolute advantage.",
+        "context": "The surgeon could instead spend that hour operating; the gardener gives up fewer valuable alternatives when mowing. Each can specialise where the opportunity cost is lower."
+      }
     },
     {
       "id": "tariff",
@@ -2506,7 +2781,7 @@
         "IB:4.2"
       ],
       "art": 27,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2567,7 +2842,18 @@
         "CIE": "Draw and explain tariff and quota effects.",
         "IB": "Compare trade protection instruments and stakeholder effects."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two identical pairs of shoes leave different factories. One travels overseas and arrives in the shop more expensive, even though transport costs are unchanged.",
+        "A shoe shop previously offered identical-looking shoes from domestic and foreign factories at similar prices. One morning, a new border charge changes the importer's costs. The overseas shoes have not become harder to manufacture, and the boat has not become more expensive to operate. Something else has changed.",
+        "The domestic manufacturer notices that it can now compete at a higher price, while customers find the imported choice less attractive. If the price rise is passed on, domestic output may increase and imports may fall. The government may receive revenue from the remaining imports, but the cost to consumers matters when deciding whether the protection is justified."
+      ],
+      "summary": {
+        "title": "Protectionism",
+        "explanation": "A protective tariff raises import prices, tends to reduce imports and increases domestic output. Government earns tariff revenue if imports continue.",
+        "takeaway": "Domestic shoe producers.",
+        "context": "A tariff has been imposed on imported shoes. With a small importing country and a fixed world price, a full tariff pass-through raises the domestic price."
+      }
     },
     {
       "id": "bop",
@@ -2640,7 +2926,18 @@
         "CIE": "Calculate the simplified current account balance and explain one risk of persistent deficits.",
         "IB": "Explain the connection between current and financial accounts; evaluate why the manner of financing matters."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "An American investor pays £50 for something from Britain. No package arrives. He never visits Britain. He doesn’t even receive a service. Yet he is delighted with the purchase. Meanwhile, Britain is able to buy more from America than it sells. What on earth has changed hands?",
+        "An American investor sits at his desk. He has been studying Britain's accounts and notices that British households and firms have spent more on American products than Americans have spent on British ones. He could buy an English car, but instead he decides to purchase a British financial asset.",
+        "The asset is a claim to future payments. The pounds involved are not being used to buy another shipment of British goods; they are being used to acquire an obligation. In the simplified accounts, foreign financing helps cover the gap between spending on imports and receipts from exports. Britain may owe future payments, even though no additional export of a good has taken place."
+      ],
+      "summary": {
+        "title": "Balance of payments",
+        "explanation": "Suppose US investors buy £50 of newly issued UK bonds. The UK receives net financing from abroad. The current account deficit is matched by net financial inflows in this simplified case. Real accounts also include income, transfers, other financial transactions, reserves and statistical discrepancies.",
+        "takeaway": "A current account deficit can be financed by borrowing or selling assets to non-residents.",
+        "context": "Imagine a simplified UK–US economy. UK residents buy US goods and services worth £150, while US residents buy £100 of UK goods and services. Assume no income or transfers and a stable exchange rate. Britain has a £50 gap to finance. Our American investor has an idea."
+      }
     },
     {
       "id": "forex",
@@ -2652,7 +2949,7 @@
         "IB:4.5"
       ],
       "art": 29,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2713,7 +3010,18 @@
         "CIE": "Draw an exchange rate diagram and explain appreciation or depreciation.",
         "IB": "Analyse depreciation and appreciation for stakeholders."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A holiday costs exactly $1,000. Yesterday a British tourist paid £800. Today the same holiday costs £750. Neither hotel nor airline changed prices.",
+        "A British family has saved the money for a holiday and is about to exchange pounds for dollars. Their hotel sent them the bill last month in dollars, and it has not altered the price by a single cent. The family is surprised when the travel agent asks for fewer pounds than before.",
+        "The pounds now buy more dollars. An American tourist looking at a British hotel might experience the opposite effect: the same pound price can require more dollars. The exchange rate links the prices faced by buyers in different countries. A stronger currency may make imported products cheaper while changing the attractiveness of exports to foreign customers."
+      ],
+      "summary": {
+        "title": "Exchange rates",
+        "explanation": "Appreciation means a currency increases in value relative to another. Imports become cheaper in domestic currency, while exports can become more expensive to foreigners, other things equal.",
+        "takeaway": "It falls.",
+        "context": "The pound has appreciated against the dollar: each pound buys more dollars. British tourists need fewer pounds for the same overseas purchases."
+      }
     },
     {
       "id": "caadjust",
@@ -2724,7 +3032,7 @@
         "CIE:6.5"
       ],
       "art": 30,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2785,7 +3093,18 @@
         "CIE": "Compare expenditure switching, reducing and supply-side policies.",
         "IB": "Evaluate policies to address an external imbalance."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A country has a persistent current account deficit. Its finance minister proposes making foreign holidays and gadgets more expensive by allowing its currency to weaken.",
+        "The minister holds up a suitcase filled with imported products and points to the persistent deficit. Weakening the domestic currency could make the imported gadgets more expensive and domestic goods cheaper to overseas customers. She hopes shoppers will change what they buy and foreign orders will increase.",
+        "The finance adviser warns that contracts and habits do not disappear immediately. Firms may still need imported components, and customers may continue buying familiar products even at higher prices. Import spending can initially rise as prices change faster than quantities. The minister has to compare the likely responses with the costs of reducing expenditure or improving competitiveness."
+      ],
+      "summary": {
+        "title": "Current account adjustment",
+        "explanation": "Expenditure switching can improve the current account when price elasticities are sufficient. Expenditure reducing and supply-side policies offer other routes, with different costs.",
+        "takeaway": "When export and import volumes respond sufficiently.",
+        "context": "Depreciation increases import prices and makes domestic exports cheaper to foreign buyers, other things equal. But import spending might initially rise if quantities respond slowly."
+      }
     },
     {
       "id": "utility",
@@ -2796,7 +3115,7 @@
         "CIE:7.1"
       ],
       "art": 31,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2857,7 +3176,18 @@
         "CIE": "Explain diminishing marginal utility and the equi-marginal principle.",
         "IB": "Discuss how utility relates to consumer choice."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A hungry guest loves the first slice of cake. By the fifth, the host could offer it for free and the guest would still hesitate.",
+        "At the party, a hungry guest sees a cake and takes a generous slice. The first tastes wonderful, and he immediately asks for another. A third slice is still enjoyable, but by the fourth he is beginning to slow down. The host insists there is plenty more and offers a fifth.",
+        "The guest no longer values the extra slice as highly as the first. He would rather save room for a cup of tea, even if both choices were free. The total satisfaction from all the cake already eaten can still be considerable, while the additional satisfaction from one more slice falls. It is that extra benefit which helps explain choices at the margin."
+      ],
+      "summary": {
+        "title": "Utility",
+        "explanation": "Marginal utility is the additional satisfaction from consuming one more unit. Diminishing marginal utility helps explain why willingness to pay often falls as consumption rises.",
+        "takeaway": "It is diminishing.",
+        "context": "Each additional slice brings less extra satisfaction as the guest becomes satiated."
+      }
     },
     {
       "id": "indifference",
@@ -2868,7 +3198,7 @@
         "CIE:7.2"
       ],
       "art": 32,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -2929,7 +3259,18 @@
         "CIE": "Draw the budget line, indifference curve and optimum; distinguish income and substitution effects.",
         "IB": "Analyse consumer choice under a budget constraint."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A student has £30 to buy lunches and game credits. Two very different combinations seem equally satisfying to her.",
+        "The student has thirty pounds for the week. She could buy more lunches and fewer game credits or fewer lunches and more credits. She writes down two combinations that she genuinely likes equally. A third combination would be much nicer, but costs too much.",
+        "When the canteen reduces the price of lunch, she can suddenly afford bundles that were previously out of reach. Her preferences need not have changed at all; what has changed is the set of affordable choices. Economists can use a model to represent her preferences and her budget separately, then examine how the best attainable choice changes."
+      ],
+      "summary": {
+        "title": "Indifference curves and budgets",
+        "explanation": "An indifference curve represents equal satisfaction; a budget line shows affordable combinations. An interior optimum occurs at the highest attainable indifference curve where slopes match.",
+        "takeaway": "Bundles giving equal utility.",
+        "context": "With a fixed budget, she can trade credits for lunches. A price change alters the affordable combinations even if preferences are unchanged."
+      }
     },
     {
       "id": "efficiency",
@@ -2940,7 +3281,7 @@
         "CIE:7.3"
       ],
       "art": 33,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3001,7 +3342,18 @@
         "CIE": "Distinguish productive, allocative and Pareto efficiency; explain market failure.",
         "IB": "Discuss efficiency and distribution."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A hospital has unused operating rooms while patients wait. The building is modern and the surgeons are available on other days. Why can resources coexist with unmet needs?",
+        "A patient waits months for surgery. On a tour of the hospital, she notices an operating theatre sitting empty. The manager explains that it is not broken; the rotas for staff and the use of the room have simply failed to line up. Patients are still waiting elsewhere.",
+        "A scheduling team compares possible arrangements. It identifies a way to match staff and available rooms so more operations can be carried out with the existing resources. But further decisions remain: should the next available slot be allocated to the patient with the greatest medical need, or to another treatment where the benefit might be larger? Making good use of resources and choosing the right output are distinct questions."
+      ],
+      "summary": {
+        "title": "Efficiency and market failure",
+        "explanation": "Productive efficiency means output is produced at minimum feasible average cost or resources are fully used on the PPC. Allocative efficiency concerns producing what yields greatest net social benefit.",
+        "takeaway": "Productive inefficiency.",
+        "context": "The schedules do not match staffing and demand. A different allocation could allow more operations without sacrificing other services."
+      }
     },
     {
       "id": "externality",
@@ -3012,7 +3364,7 @@
         "CIE:7.4"
       ],
       "art": 34,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3073,7 +3425,18 @@
         "CIE": "Draw externality diagrams and identify welfare loss.",
         "IB": "Explain social costs and benefits."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A commuter buys a loud motorbike. The transaction seems private, but nearby residents lose sleep every night.",
+        "The commuter is delighted with his powerful motorbike. He has paid the dealer, bought fuel and feels that the transaction is nobody else's concern. Each morning he starts the engine outside a row of houses, just as the residents are trying to sleep.",
+        "The neighbours did not buy the motorbike, did not agree to the price and receive no payment for the disturbance. Yet their sleep and well-being are affected by the rider's choice. The price of the motorcycle and fuel reflects some costs of the activity, but not necessarily the harm imposed on others. The private decision and its wider consequences can therefore differ."
+      ],
+      "summary": {
+        "title": "Externalities and social costs",
+        "explanation": "An external cost is an uncompensated cost imposed on a third party. Marginal social cost equals marginal private cost plus marginal external cost.",
+        "takeaway": "The noise imposed on neighbours.",
+        "context": "The rider pays for fuel and maintenance. Residents bear a noise cost without being compensated. The market price may not reflect this extra harm."
+      }
     },
     {
       "id": "costs",
@@ -3084,7 +3447,7 @@
         "CIE:7.5"
       ],
       "art": 35,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3145,7 +3508,18 @@
         "CIE": "Link short-run production to cost curves; distinguish revenue and profit.",
         "IB": "Discuss production and costs."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A restaurant owner hires another cook and output rises. Then another. Eventually the tiny kitchen becomes so crowded that the next cook adds only one meal an hour.",
+        "At the restaurant, a chef struggles to keep up with orders. Hiring an assistant helps enormously. A third person chops ingredients and frees the chef to cook. When the owner adds more staff, however, the kitchen becomes cramped. People wait for the oven, bump into one another and run out of counter space.",
+        "Each extra worker can still contribute something, but eventually the increase in meals prepared per extra worker gets smaller. The owner cannot make the kitchen wider tonight. She must decide whether the additional sales cover the additional costs of production, rather than assuming that adding another employee always produces the same increase in output."
+      ],
+      "summary": {
+        "title": "Costs, revenue, profit and production",
+        "explanation": "Diminishing marginal returns occur when adding variable inputs to fixed inputs eventually reduces extra output. Marginal cost then tends to rise, holding input prices constant.",
+        "takeaway": "It diminishes.",
+        "context": "In the short run the kitchen is fixed. Extra workers initially help but eventually get in each other's way."
+      }
     },
     {
       "id": "structures",
@@ -3157,7 +3531,7 @@
         "IB:2.11"
       ],
       "art": 36,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3218,7 +3592,18 @@
         "CIE": "Compare market structures and profit-maximising outcomes.",
         "IB": "Evaluate welfare effects of market power and barriers to entry."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A traveller arrives at a remote station with only one water seller. The same bottle costs three times its supermarket price.",
+        "A traveller reaches a remote railway station after a long journey. She sees a bottle of water priced much higher than at the supermarket. She considers walking to another shop, but there is none nearby and the train is about to leave. The seller can charge more without losing every sale.",
+        "A potential competitor applies to open a kiosk but cannot obtain the necessary licence. The existing seller's position is not just about being good at business; customers have limited substitutes and entry is difficult. If another kiosk opens or a reliable drinking-water fountain becomes available, the seller may find its pricing decisions constrained."
+      ],
+      "summary": {
+        "title": "Market structures",
+        "explanation": "Market power is the ability to influence price. Monopoly, oligopoly, monopolistic competition and perfect competition differ in barriers, differentiation and the number of firms.",
+        "takeaway": "High barriers and few substitutes.",
+        "context": "With no close alternatives nearby, the seller faces less competition. Potential rivals cannot easily obtain a permit to open there."
+      }
     },
     {
       "id": "firmgrowth",
@@ -3229,7 +3614,7 @@
         "CIE:7.7"
       ],
       "art": 37,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3290,7 +3675,18 @@
         "CIE": "Distinguish internal and external growth and reasons for small-firm survival.",
         "IB": "Evaluate the consequences of firm growth."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A single café becomes ten branches. It can now negotiate cheaper coffee beans and use one central accountant. Yet its original regulars complain service is worse.",
+        "The little café begins with one owner who knows every regular customer's name. A new branch allows the business to buy coffee beans in larger quantities. With ten branches, a central office handles accounting and marketing, and some of the costs per cup fall.",
+        "But the owner is now juggling meetings, suppliers, staffing decisions and complaints from distant locations. A customer says that the original café felt personal in a way the chain does not. Bigger operations can bring cost advantages, yet additional complexity can offset them. A small independent competitor may survive by focusing on service, quality or a niche that the chain cannot easily reproduce."
+      ],
+      "summary": {
+        "title": "Growth and survival of firms",
+        "explanation": "Economies of scale lower long-run average cost as output expands; diseconomies may arise from coordination problems. Firms can grow internally or by merger.",
+        "takeaway": "Lower long-run average cost due to economies of scale.",
+        "context": "The larger firm spreads some fixed costs and purchases in bulk, but communication and quality control become more difficult."
+      }
     },
     {
       "id": "firmobjectives",
@@ -3301,7 +3697,7 @@
         "CIE:7.8"
       ],
       "art": 38,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3362,7 +3758,18 @@
         "CIE": "Compare profit maximisation, sales revenue maximisation, growth and satisficing.",
         "IB": "Discuss how objectives affect pricing and output."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A family shop could earn more by raising prices. Its owners refuse, saying they would rather keep loyal customers and make enough to pay staff.",
+        "The shop's accountant presents the owners with several possible prices. One would maximise estimated profit this year. Another would leave enough profit to pay the bills while keeping prices accessible to regular customers. The family discuss what sort of business they actually want to run.",
+        "The owners choose the second price. Their decision is not necessarily a mathematical mistake; they are pursuing objectives other than maximum immediate profit. Meanwhile, a firm that has investors expecting high returns might choose differently. Economists often model profit maximisation as a useful benchmark, but businesses may also value growth, sales, survival or other goals."
+      ],
+      "summary": {
+        "title": "Firm objectives",
+        "explanation": "Firms may have different objectives and responsibilities; owners and managers can also have conflicting incentives.",
+        "takeaway": "Satisficing with customer loyalty.",
+        "context": "Some firms prioritise sales, growth, survival, ethical goals or satisfactory profit instead of maximising short-run profit."
+      }
     },
     {
       "id": "correction",
@@ -3373,7 +3780,7 @@
         "CIE:8.1"
       ],
       "art": 39,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3434,7 +3841,18 @@
         "CIE": "Compare policies to achieve efficient resource allocation and correct market failure.",
         "IB": "Evaluate intervention and possible government failure."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A factory used to release smoke because filtering it cost money. A new emissions charge changes the manager's calculation.",
+        "A factory manager has two choices: install a filter or carry on emitting smoke. Until now, the filter costs money and the residents who breathe the smoke are not part of the factory's calculation. A new charge based on emissions makes the comparison look different.",
+        "Every unit of pollution that can be avoided now saves the firm some of the charge. The manager asks engineers to look for cheaper ways to reduce emissions, whereas before those ideas were unlikely to get funding. The policy seeks to make the firm's decisions reflect wider costs, though the regulator still faces the difficult job of measuring harm and setting an appropriate charge."
+      ],
+      "summary": {
+        "title": "Efficiency and market failure policies",
+        "explanation": "An emissions tax aims to incorporate external costs into private decisions. Regulation, tradable permits, subsidies and information can also address market failure.",
+        "takeaway": "Internalising external costs.",
+        "context": "Reducing emissions now avoids part of the charge, so installing efficient filters becomes more attractive."
+      }
     },
     {
       "id": "equity",
@@ -3446,7 +3864,7 @@
         "IB:2.12"
       ],
       "art": 40,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3507,7 +3925,18 @@
         "CIE": "Evaluate redistribution and the efficiency-equity trade-off.",
         "IB": "Explain market outcomes and evaluate redistributive intervention."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two families receive the same £20 voucher. One can easily buy food without it. For the other it means dinner for several days.",
+        "A council distributes food vouchers worth twenty pounds. One family puts the voucher aside until its next shopping trip. Another family uses it immediately to buy groceries that would otherwise be out of reach. The monetary value of the gift is identical, but its practical importance is different.",
+        "At a public debate, someone proposes giving the same amount to every household, while another speaker argues that more help should go to people with fewer resources. Both claim to favour fairness, yet mean different things. The council has to think about who needs support, how redistribution is financed, and how it might affect incentives and administrative costs."
+      ],
+      "summary": {
+        "title": "Equity and redistribution",
+        "explanation": "Equity concerns fairness, not necessarily equality. Redistribution can improve access and reduce inequality, but may involve administrative costs and incentive effects.",
+        "takeaway": "The marginal benefit of income can differ across households.",
+        "context": "Equal cash amounts may result in very different changes in well-being. A progressive system can transfer resources, but taxation and benefits also affect incentives."
+      }
     },
     {
       "id": "labour",
@@ -3518,7 +3947,7 @@
         "CIE:8.3"
       ],
       "art": 41,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3579,7 +4008,18 @@
         "CIE": "Analyse derived demand, wage determination and minimum wage intervention.",
         "IB": "Discuss labour market outcomes and equity."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A hospital offers higher wages after noticing a long list of open nursing vacancies. Some nurses move from nearby hospitals, but few new nurses qualify overnight.",
+        "The hospital has empty nursing shifts and increases its offered wages. A nurse from another ward takes one of the positions, but her old ward now has a gap instead. The number of qualified nurses in the region has not suddenly grown.",
+        "The recruitment manager visits a nursing college and learns that training people takes considerable time. Higher pay can encourage more people to enter the profession or move to the area, but qualifications and mobility restrict the immediate response. Labour supply and demand therefore interact with skills, location, market power and the rules that govern employment."
+      ],
+      "summary": {
+        "title": "Labour markets and intervention",
+        "explanation": "Labour demand derives from demand for the output workers produce. Supply depends on wages, skills, mobility and alternatives; elasticities affect equilibrium wages and employment.",
+        "takeaway": "Lengthy training and occupational immobility.",
+        "context": "Nurses need training, and moving between employers takes time. A higher wage may attract workers, but the short-run response is limited."
+      }
     },
     {
       "id": "multiplier",
@@ -3590,7 +4030,7 @@
         "CIE:9.1"
       ],
       "art": 42,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3651,7 +4091,18 @@
         "CIE": "Calculate the multiplier and explain equilibrium national income.",
         "IB": "Discuss the multiplier and its limitations."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A local authority pays £100 to a carpenter. He spends £80 locally; the next recipient spends £64. The first payment has started a chain.",
+        "The council pays a carpenter one hundred pounds for a small repair. He keeps twenty pounds and spends eighty at local businesses. Those businesses use part of their new income to make another sixty-four pounds of domestic purchases. Another round follows.",
+        "The chain progressively becomes smaller because some income is saved, taxed or spent on imports. In this simplified economy, the marginal propensity to spend again on domestic output is eighty per cent. If businesses have spare capacity, the initial spending can support a larger total increase in output and income. The same money changing hands is not itself a guarantee of greater real production."
+      ],
+      "summary": {
+        "title": "Circular flow and multiplier",
+        "explanation": "The simple expenditure multiplier is 1 divided by the marginal propensity to withdraw. With 0.2 withdrawn each round, the multiplier is 5 under the model assumptions.",
+        "takeaway": "5.",
+        "context": "At each round some income leaks out. Suppose the marginal propensity to spend on domestic output is 0.8 and the economy has spare capacity."
+      }
     },
     {
       "id": "sustain",
@@ -3663,7 +4114,7 @@
         "IB:4.7"
       ],
       "art": 43,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3724,7 +4175,18 @@
         "CIE": "Evaluate growth and environmental sustainability.",
         "IB": "Discuss sustainable development and intergenerational equity."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A village clears its forest for timber. Its measured income surges today, but farmers later lose the shelter the forest provided and floods become more costly.",
+        "At the village meeting, a timber company offers an attractive price for the forest. The sale creates jobs and boosts measured output this year. Roads and shops become busier, and local leaders celebrate the extra income. Nobody includes the forest's lost services in the headline growth figure.",
+        "In the following years, heavy rain reaches farms more quickly, the trees no longer shelter crops, and residents find that replacing those benefits is expensive. The village compares its short-term income with its long-term capacity to support livelihoods. It must consider whether the way it generates growth leaves enough natural, human and physical resources for future generations."
+      ],
+      "summary": {
+        "title": "Growth and sustainability",
+        "explanation": "Sustainable development seeks to meet present needs without compromising future generations' ability to meet theirs. Growth can be compatible with sustainability if resource use and environmental damage are managed.",
+        "takeaway": "It depletes resources that support future well-being.",
+        "context": "The initial sale adds to measured output, while the loss of natural capital is not necessarily deducted in GDP. Future generations may face fewer resources and higher risks."
+      }
     },
     {
       "id": "advancedjobs",
@@ -3735,7 +4197,7 @@
         "CIE:9.3"
       ],
       "art": 44,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3796,7 +4258,18 @@
         "CIE": "Explain long-run unemployment, NAIRU and policy choices.",
         "IB": "Evaluate labour-market reforms."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "The unemployment rate falls as a town recruits workers. Then it stops falling even though demand keeps booming and vacancies remain high.",
+        "At first, the town's recovery makes finding work much easier. Firms fill vacancies and unemployment falls. Eventually the manager of a new firm notices that, even with considerable spending, some of the remaining jobseekers have the wrong qualifications for the vacancies on offer.",
+        "A policy adviser explains that attempts to drive unemployment lower solely through additional demand may meet capacity constraints and wage-price pressures. Some unemployment reflects normal job transitions, and some reflects structural mismatches. The economy's sustainable employment position may improve through training and matching, but there is uncertainty about where that position actually lies."
+      ],
+      "summary": {
+        "title": "Employment and unemployment",
+        "explanation": "The natural rate reflects structural and frictional influences; the NAIRU is the rate consistent with non-accelerating inflation in the relevant model. Estimates are uncertain.",
+        "takeaway": "Frictional and structural unemployment.",
+        "context": "Some people are between jobs and others lack the necessary skills. Attempting to push unemployment below its sustainable rate may generate wage and price pressures."
+      }
     },
     {
       "id": "banking",
@@ -3807,7 +4280,7 @@
         "CIE:9.4"
       ],
       "art": 45,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3868,7 +4341,18 @@
         "CIE": "Explain money functions, credit creation and central bank roles.",
         "IB": "Discuss how financial institutions influence spending."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A business owner borrows £5,000 from a bank. The amount appears in her deposit account without any truck arriving full of banknotes.",
+        "A business owner enters a branch to borrow five thousand pounds for equipment. Her loan is approved. When she opens her banking app, she sees a new deposit. The bank has recorded an asset, the loan she must repay, and a liability, the deposit she can spend.",
+        "The deposit can now be transferred to the equipment supplier in payment for the machine. The bank still has to manage settlement, funding, liquidity and capital requirements. It cannot simply lend without limit. The transaction reveals how commercial bank lending can change the amount of deposit money, even when no new physical notes are printed."
+      ],
+      "summary": {
+        "title": "Money and banking",
+        "explanation": "Bank lending can create deposit money; repayment usually destroys the corresponding deposit money. Central banks influence financial conditions and act as bankers to banks.",
+        "takeaway": "A new bank deposit.",
+        "context": "The bank records a loan asset and a matching deposit liability. Lending creates broad money, although banks face capital, liquidity, regulation and funding constraints."
+      }
     },
     {
       "id": "tradeoff",
@@ -3879,7 +4363,7 @@
         "CIE:10.2"
       ],
       "art": 46,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -3940,7 +4424,18 @@
         "CIE": "Analyse the links between growth, inflation, unemployment and external balance.",
         "IB": "Evaluate policy trade-offs."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A factory district expands production rapidly. Unemployment falls and wages rise. Shops become busier, yet the minister is concerned.",
+        "Factories in the district are adding shifts. Vacancies disappear quickly, wages begin rising and shops report busy weekends. At a community meeting, the good employment news is welcomed. The finance minister reads another report and notices that the price level is rising more rapidly and households are importing more products.",
+        "The economy is closer to its productive limit. More spending may produce a smaller extra increase in output and a larger increase in prices than earlier in the recovery. A policy that supports one objective might work against another. The minister needs to consider how much demand the economy can accommodate and whether improvements in supply could reduce the conflict."
+      ],
+      "summary": {
+        "title": "Interrelated macroeconomic problems",
+        "explanation": "Demand-driven expansion can produce conflicts between price stability, employment and external balance. Supply shocks can worsen inflation and output simultaneously; the short-run Phillips relationship is conditional.",
+        "takeaway": "Lower unemployment with higher inflation pressure.",
+        "context": "The economy approaches capacity; demand outpaces available output, putting upward pressure on wages and prices. Imports also increase."
+      }
     },
     {
       "id": "effectiveness",
@@ -3951,7 +4446,7 @@
         "CIE:10.3"
       ],
       "art": 47,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4012,7 +4507,18 @@
         "CIE": "Evaluate policy effectiveness and conflicts under specific conditions.",
         "IB": "Evaluate a policy mix using AD/AS."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A government launches a major construction programme in a recession. By the time construction starts, the economy is already booming.",
+        "In the recession, the government announces a major project and businesses expect a much-needed boost to orders. Planning, funding approvals and contracts take longer than expected. By the time the excavators arrive, consumer confidence has returned and many contractors are already busy.",
+        "The policy that was designed to fill spare capacity now competes for workers and supplies. Its economic effect may be quite different from what advisers expected when they first proposed it. Policymakers must deal not only with choosing an instrument but also with uncertainty, time lags, changing conditions and the consequences of other policies being implemented alongside it."
+      ],
+      "summary": {
+        "title": "Policy effectiveness",
+        "explanation": "Policy effectiveness depends on time lags, size, elasticities, expectations, spare capacity and interactions with other policies. A policy mix may work better than one instrument.",
+        "takeaway": "Timing and economic conditions changed.",
+        "context": "The programme may now add inflation pressure rather than primarily supporting output. Policy suffers from recognition, decision and implementation lags."
+      }
     },
     {
       "id": "bopadvanced",
@@ -4023,7 +4529,7 @@
         "CIE:11.1"
       ],
       "art": 48,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4084,7 +4590,18 @@
         "CIE": "Evaluate balance-of-payments adjustment and the Marshall-Lerner condition and J-curve.",
         "IB": "Analyse the sustainability of external imbalances."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A country celebrates rising exports, but its current account remains in deficit. Its finance minister opens the accounts and discovers a different story.",
+        "A minister announces that exports have grown, and newspapers celebrate the improvement. The balance of payments report arrives later and the headline deficit has not narrowed. Looking more carefully, the minister notices that imports have also climbed, and payments to foreign owners of domestic assets have increased.",
+        "The report reminds the minister that exports are only one part of the current account. There are several kinds of cross-border receipts and payments, as well as financing through the financial account. To judge whether adjustment is needed, the minister must examine the causes of the imbalance and the durability of its financing, rather than assuming export growth alone solves it."
+      ],
+      "summary": {
+        "title": "Balance of payments adjustment",
+        "explanation": "The current account includes goods, services, primary and secondary income. Sustainability depends on cause, scale, financing and future obligations. Adjustment can involve expenditure switching, reducing and structural improvements.",
+        "takeaway": "Other current-account debits may grow faster.",
+        "context": "Its import bill rose even faster, and more investment income flowed abroad. Net financial inflows help finance the gap in this simplified example."
+      }
     },
     {
       "id": "forexadvanced",
@@ -4095,7 +4612,7 @@
         "CIE:11.2"
       ],
       "art": 49,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4156,7 +4673,18 @@
         "CIE": "Compare floating, fixed and managed regimes, intervention and consequences.",
         "IB": "Evaluate exchange rate systems."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A central bank promises that its currency will always exchange at a fixed rate against another. Importers like the certainty. Then investors begin selling the home currency.",
+        "A country's central bank tells businesses that its currency will maintain a specified value against another currency. Importers plan purchases with greater certainty, and exporters can quote prices without much immediate exchange-rate uncertainty. For a while the promise appears easy to keep.",
+        "Then investors sell the currency, and the central bank has to respond if it wants to maintain the promised rate. It may use foreign reserves to buy the domestic currency or adjust monetary conditions, with consequences for other policy objectives. A decision to allow the rate to float instead would change the way the currency responds to market pressures and external shocks."
+      ],
+      "summary": {
+        "title": "Exchange rate regimes",
+        "explanation": "Fixed and managed rates can provide certainty but require credible policy and intervention. A floating rate adjusts through demand and supply, although volatility can affect trade and investment.",
+        "takeaway": "The bank may be forced to abandon or adjust the peg.",
+        "context": "To maintain the peg, the central bank may sell foreign reserves and buy domestic currency or adjust interest rates. Reserves are finite."
+      }
     },
     {
       "id": "development",
@@ -4168,7 +4696,7 @@
         "IB:4.8"
       ],
       "art": 50,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4229,7 +4757,18 @@
         "CIE": "Compare economic growth and development and indicators.",
         "IB": "Evaluate GDP per capita, HDI and complementary measures."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two countries have the same real income per person. In one, children attend school and live long healthy lives. In the other, schools and clinics are scarce.",
+        "A visitor travels between two fictional countries with similar average real income per person. In the first, children have access to schools and families can obtain basic healthcare. In the second, she sees crowded classrooms, long journeys to clinics and wide differences in living standards.",
+        "The visitor discovers that the familiar income measure hides important differences in daily life. Averages do not show the distribution of income, and income itself is not the only aspect of well-being. To compare development, she needs evidence about education and health as well as purchasing power, alongside other indicators of opportunities and quality of life."
+      ],
+      "summary": {
+        "title": "Measuring economic development",
+        "explanation": "Economic development is a wider improvement in quality of life and opportunities; HDI combines health, education and income indicators, though it has limitations.",
+        "takeaway": "The Human Development Index.",
+        "context": "Average income does not reveal access to healthcare, literacy, equality or the distribution of resources. Citizens may experience very different well-being."
+      }
     },
     {
       "id": "barriers",
@@ -4241,7 +4780,7 @@
         "IB:4.9"
       ],
       "art": 51,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4302,7 +4841,18 @@
         "CIE": "Explain characteristics of economies at different development levels and obstacles to progress.",
         "IB": "Analyse mutually reinforcing barriers to development."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Farmers grow plenty of fruit. Meanwhile, a town twenty kilometres away has high food prices. A broken bridge prevents the two groups from meeting.",
+        "A farmer wakes before sunrise and fills a basket with ripe fruit. The market in town would pay a good price, but the road is unreliable and a damaged bridge forces a long detour. By the time he can arrange transport, part of his crop has spoiled.",
+        "He would like to improve his farm and buy storage equipment, but his income is low and he struggles to find affordable finance. Each difficulty reinforces another. Better transport might make his crop more valuable, while improved finance and knowledge could raise productivity. A single statistic about a country's income cannot capture all the obstacles to improving living standards."
+      ],
+      "summary": {
+        "title": "Development barriers",
+        "explanation": "Infrastructure, human capital, institutions, inequality, primary-product dependence and limited finance can constrain development. Characteristics vary greatly between economies.",
+        "takeaway": "Poor infrastructure.",
+        "context": "Without effective roads, credit and storage, farmers struggle to sell crops and invest in equipment. A small harvest becomes a low-income trap."
+      }
     },
     {
       "id": "developmentpolicy",
@@ -4314,7 +4864,7 @@
         "IB:4.10"
       ],
       "art": 52,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4375,7 +4925,18 @@
         "CIE": "Evaluate aid, trade, FDI and other international relationships.",
         "IB": "Evaluate growth and development strategies with stakeholder and sustainability considerations."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A donor sends a village a brand-new tractor. The farmers are delighted until they discover it needs spare parts they cannot afford.",
+        "The new tractor arrives in a village to great excitement. Farmers line up to try it, and the donor photographs the delivery. During harvest, a part breaks. Nobody in the village knows how to repair it, and replacements have to be imported at a cost the cooperative cannot easily afford.",
+        "The villagers explain that they need more than the machine: training, maintenance arrangements, finance and access to a reliable market matter too. The donor redesigns the project with the cooperative. Sustainable development depends on how a programme fits local circumstances, not simply on the value of goods that are delivered at the start."
+      ],
+      "summary": {
+        "title": "International development and strategies",
+        "explanation": "Development strategies can include aid, trade, foreign investment, debt relief, education and domestic reforms. No strategy is automatically successful.",
+        "takeaway": "Training and a viable maintenance plan.",
+        "context": "Aid can finance investment and essential services, but long-run impact depends on local capacity, design, institutions, maintenance and incentives. Trade and foreign investment offer further opportunities and risks."
+      }
     },
     {
       "id": "globalisation",
@@ -4386,7 +4947,7 @@
         "CIE:11.6"
       ],
       "art": 53,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4447,7 +5008,18 @@
         "CIE": "Explain globalisation's causes and effects on stakeholders.",
         "IB": "Evaluate economic interdependence."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A student asks where her phone was made. The label names one country, but the screen, chips, software and assembly involve several others.",
+        "A student examines her phone and asks where it came from. One answer describes the country where the device was assembled. But its screen was built elsewhere, chips were designed in another place, software was developed by international teams, and components travelled through many ports.",
+        "Later, a disruption at an overseas supplier delays the next shipment to the local store. The same links that reduce production costs and enable specialisation can transmit difficulties between countries. The student realises that the final product is the result of a network of international relationships, whose benefits and vulnerabilities are not evenly distributed."
+      ],
+      "summary": {
+        "title": "Globalisation",
+        "explanation": "Globalisation involves increasing integration through trade, investment, finance, technology and labour flows. Gains and costs can be distributed unevenly.",
+        "takeaway": "Greater international economic interdependence.",
+        "context": "Global supply chains allow production to be split across countries according to costs, skills and technology. A disruption at one link can affect consumers worldwide."
+      }
     },
     {
       "id": "supply",
@@ -4458,7 +5030,7 @@
         "IB:2.2"
       ],
       "art": 11,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4519,7 +5091,18 @@
         "CIE": "Explain the difference between a supply shift and movement.",
         "IB": "Draw and explain two possible supply shifts."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Every morning a bakery offers 100 loaves. Customers still want bread, but one week the baker decides to offer fewer at every price. Why turn customers away?",
+        "Before opening, the baker checks the invoice from his flour supplier and notices that yesterday's bread price barely covers today's production costs. His regular customers are waiting at the door, and he has not made any less room in the shop. Yet his decision about baking has changed.",
+        "At the previous selling price, the extra loaves he used to produce no longer give him a satisfactory return. He prepares fewer trays. He would bake more if customers paid enough to cover the higher costs, but that would require a different selling price. The change started on the production side, not with any sudden change in customers' tastes."
+      ],
+      "summary": {
+        "title": "Supply",
+        "explanation": "Higher input costs shift supply left; a good's own selling price causes movement along its supply curve.",
+        "takeaway": "Supply decreases.",
+        "context": "A flour price increase raises the cost of baking each loaf. At any given bread price, fewer loaves will now be profitable to produce."
+      }
     },
     {
       "id": "behaviour",
@@ -4530,7 +5113,7 @@
         "IB:2.4"
       ],
       "art": 56,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4591,7 +5174,18 @@
         "CIE": "Discuss behavioural biases and choice architecture.",
         "IB": "Explain behavioural critiques of maximising behaviour and evaluate nudges."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two firms offer identical pension plans. One requires workers to opt in, the other automatically enrols workers unless they opt out. Participation differs dramatically.",
+        "On her first day at a new job, an employee receives a stack of forms to complete. One form asks her to make a complicated pension decision. She intends to look at it properly later, but another form needs her attention and she puts the pension decision aside.",
+        "At another firm, an otherwise identical pension plan uses a different default: people are enrolled unless they choose to leave. A busy new employee who postpones the decision therefore ends up enrolled. Neither firm has taken away the employee's freedom to choose. The arrangement of the options has influenced the behaviour of people who are distracted, uncertain or inclined to stick with the default."
+      ],
+      "summary": {
+        "title": "Consumer and producer behaviour",
+        "explanation": "Behavioural economics recognises bounded rationality, biases, heuristics and framing. Traditional optimisation can be useful but does not describe all choices.",
+        "takeaway": "Default bias and limited attention.",
+        "context": "No financial incentives need change. Defaults and inertia can shape decisions when people are busy or avoid complex choices."
+      }
     },
     {
       "id": "commons",
@@ -4602,7 +5196,7 @@
         "IB:2.8"
       ],
       "art": 57,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4663,7 +5257,18 @@
         "CIE": "Explain external costs and possible solutions.",
         "IB": "Use externality analysis and discuss common-pool resource governance."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Every fisher in a village can use a shared lake. Each catches a few extra fish before the others do, believing one extra basket cannot matter.",
+        "One fisherman on a shared lake decides to catch a few extra fish. He tells himself that if he leaves those fish in the lake, another boat may catch them instead. Neighbouring fishers reason in much the same way. Each decision makes sense from one fisher's perspective.",
+        "As more boats take extra catches, the stock declines and future fishing becomes harder. The community depends on the same resource, but an individual may not fully bear the harm that extra harvesting imposes on everyone else. The fishers discuss enforceable limits and rules that could protect future catches rather than leaving each person to race against the others."
+      ],
+      "summary": {
+        "title": "Externalities and common resources",
+        "explanation": "Common-pool resources are rival but difficult to exclude users from. Overuse can create a negative externality and threaten sustainability.",
+        "takeaway": "Each fisher ignores some costs imposed on others.",
+        "context": "Fish are rival: one fisher's catch leaves fewer fish for others. Exclusion is difficult. Too much fishing harms the stock and other users, imposing external costs."
+      }
     },
     {
       "id": "asymmetry",
@@ -4674,7 +5279,7 @@
         "IB:2.10"
       ],
       "art": 55,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4735,7 +5340,18 @@
         "CIE": "Explain information failures and possible responses.",
         "IB": "Distinguish adverse selection from moral hazard; evaluate intervention."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two used cars look identical. Their sellers know one has a hidden fault, but buyers cannot tell which.",
+        "A buyer arrives at a used-car lot and sees two very similar cars. One seller knows his vehicle has a hidden mechanical fault, while the other has maintained hers carefully. The buyer cannot tell the difference without reliable information and worries about paying too much for a poor car.",
+        "The buyer offers a cautious price reflecting the uncertainty. The honest seller is disappointed because the offer is too low for a well-maintained car, and she considers withdrawing it. The seller of the faulty car is happy to accept. If this pattern continues, good-quality vehicles may become harder to find, leaving buyers with even more reason to distrust the market."
+      ],
+      "summary": {
+        "title": "Asymmetric information",
+        "explanation": "Asymmetric information occurs when one party knows more than another; adverse selection can drive better-quality products out of a market. Moral hazard concerns behaviour changing after an agreement.",
+        "takeaway": "Adverse selection.",
+        "context": "Buyers offer a price reflecting average quality. Honest sellers of good cars may withdraw rather than accept a low price, leaving a worse pool of cars."
+      }
     },
     {
       "id": "protectioncase",
@@ -4746,7 +5362,7 @@
         "IB:4.3"
       ],
       "art": 28,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4807,7 +5423,18 @@
         "CIE": "Evaluate protection with stakeholder analysis.",
         "IB": "Evaluate arguments for and against protection using a conditional judgement."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A young battery factory cannot yet match cheap foreign suppliers. It asks for protection until its costs fall. Its customers are not impressed.",
+        "A young battery manufacturer is struggling to establish itself against well-established overseas competitors. The owner argues that, with time and enough output, the business could learn to produce more efficiently. She asks for temporary protection from cheaper foreign batteries.",
+        "A purchaser who would normally buy imported batteries is concerned about higher prices. The government must decide whether the new firm has a realistic path to competitiveness, and how to withdraw the assistance if the promised improvements never arrive. Protecting it may help develop a productive industry, but continued protection could also keep an inefficient business operating at consumers' expense."
+      ],
+      "summary": {
+        "title": "Arguments about protection",
+        "explanation": "An infant-industry argument requires plausible future competitiveness and a credible exit. Protection can create costs, retaliation and inefficiency.",
+        "takeaway": "Learning could make the industry competitive later.",
+        "context": "Temporary protection may allow learning and scale economies, but buyers face higher prices while assistance lasts and firms may lobby to keep it."
+      }
     },
     {
       "id": "integration",
@@ -4818,7 +5445,7 @@
         "IB:4.4"
       ],
       "art": 54,
-      "minutes": 3,
+      "minutes": 2,
       "cards": [
         {
           "kind": "hook",
@@ -4879,7 +5506,18 @@
         "CIE": "Compare types of integration and trade creation or diversion.",
         "IB": "Evaluate economic integration and sovereignty."
       },
-      "context": "Original hypothetical scenario • illustrative figures"
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two neighbouring countries remove tariffs on each other's goods. A lorry passes the border with fewer trade barriers, but goods from elsewhere still face different tariffs.",
+        "Two neighbouring countries negotiate a trade agreement, and a driver who delivers products across the border notices that tariffs between them have been removed. Businesses begin buying more from suppliers on the other side. Yet each country continues to apply its own tariffs to some goods from outside the group.",
+        "The governments later discuss a common tariff on goods imported from countries that are not members. This would change the form of integration and the incentives faced by traders. Lower-cost purchases may replace more expensive domestic production, but preferential arrangements can also divert purchases away from a cheaper outsider towards a more expensive member. The outcome depends on costs and the design of the agreement."
+      ],
+      "summary": {
+        "title": "Economic integration",
+        "explanation": "Integration can deepen from free trade areas to customs unions, common markets and monetary unions. Trade creation and diversion may affect welfare.",
+        "takeaway": "A common external tariff.",
+        "context": "The countries have formed a free trade area. If they also agreed on a common external tariff, they would form a customs union."
+      }
     }
   ]
 }
