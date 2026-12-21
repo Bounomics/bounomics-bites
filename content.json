@@ -1,5 +1,5 @@
 {
-  "version": "all-subsections-strong-hooks-1",
+  "version": "all-subsections-strong-hooks-2",
   "sources": {
     "cambridge": "https://www.cambridgeinternational.org/Images/697423-2026-2028-syllabus.pdf",
     "ib": "https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf"
@@ -4347,8 +4347,8 @@
     {
       "id": "as-1-1-1",
       "topic": "Scarcity",
-      "title": "The billionaire who ran out of Saturday",
-      "description": "He could buy a football stadium. He could buy a mountain chalet. There was one thing he couldn't buy at any price.",
+      "title": "The one thing a billionaire couldn't buy",
+      "description": "He could buy a private island, a football club and the most expensive car in the world. But no matter how much money he offered, nobody could sell him a 25th hour in his day.",
       "refs": [
         "CIE:1.1.1",
         "IB:1.1.2"
@@ -4357,13 +4357,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "He could buy a football stadium. He could buy a mountain chalet. There was one thing he couldn't buy at any price.",
-        "A billionaire buys a seaside house, a mountain chalet and a football stadium.",
-        "On Saturday morning his children ask which place they will visit.",
+        "He could buy a private island, a football club and the most expensive car in the world. But no matter how much money he offered, nobody could sell him a 25th hour in his day.",
+        "Imagine that one Saturday this billionaire has a choice: a day at his seaside house, a trip to his mountain chalet, or a visit to his football stadium.",
+        "That morning his children ask which place they will visit.",
         "He offers to hire a helicopter, but all three events take place at midday. His daughter points at the clock.",
         "His assistant offers to move the stadium match. The billionaire laughs: that would inconvenience fifty thousand spectators. On the table are three tickets, three invitations and one very ordinary clock."
       ],
-      "closingQuestion": "So, why did a person who could buy almost anything run out of Saturday?",
+      "closingQuestion": "So, can even a billionaire suffer from scarcity?",
       "summary": {
         "title": "Scarcity",
         "context": "",
@@ -4373,7 +4373,7 @@
       "cards": [
         {
           "kind": "predict",
-          "title": "So, why did a person who could buy almost anything run out of Saturday?",
+          "title": "Which scarce resource limits the billionaire's choices?",
           "body": "Think back to the story.",
           "options": [
             "His time is limited",
@@ -4414,7 +4414,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "He could buy a football stadium. He could buy a mountain chalet. There was one thing he couldn't buy at any price.",
+      "hook": "He could buy a private island, a football club and the most expensive car in the world. But no matter how much money he offered, nobody could sell him a 25th hour in his day.",
       "artFile": "story-art/as-1-1-1.jpg"
     },
     {
