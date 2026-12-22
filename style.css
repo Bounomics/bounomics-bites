@@ -44,3 +44,12 @@ footer{padding:18px 30px;border-top:1px solid var(--line);display:flex;gap:15px;
 .narrative .closing-question{font-weight:700;font-size:clamp(20px,2vw,26px);line-height:1.5;border-top:1px solid var(--line);padding-top:24px;margin-top:30px;color:var(--ink)}
 
 .map-row{grid-template-columns:minmax(46px,auto) 1fr auto}.map-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}@media(max-width:550px){.map-row{grid-template-columns:48px 1fr}.map-actions{grid-column:2;justify-content:flex-start}}
+
+/* Optional active-recall reveal on the story slide. */
+.concept-guess{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:22px;background:#fff}
+.guess-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.guess-row h2{font-size:clamp(17px,1.6vw,21px);letter-spacing:0;line-height:1.4}
+.guess-row .quiet{color:var(--accent);flex:none;padding:8px 12px;font-size:14px}
+.guess-answer{font-size:clamp(19px,2vw,25px);font-weight:800;color:var(--accent);padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}
+.guess-answer[hidden]{display:none}
+@media(max-width:550px){.concept-guess{padding:14px}.guess-row .quiet{width:100%}}
