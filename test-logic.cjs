@@ -127,3 +127,24 @@ assert.strictEqual(manifest.length,342);
 assert.strictEqual(new Set(manifest.map(m=>m.sha256)).size,342);
 for(const a of manifest)assert.strictEqual(require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/'+a.file)).digest('hex'),a.sha256);
 console.log('IGCSE: all 113 unique subsection links, course state, story reveal, artwork hashes and specialised PED version passed.');
+
+// Each selected qualification follows the first applicable syllabus reference.
+// Shared stories appear only once; their displayed syllabus labels belong to the active course.
+for(const course of ['IGCSE','AS','A2','SL','HL','CIE','IB']){
+ const t=runtime('?course='+course);
+ const expected=t.run('Array.from(new Set(DATA.syllabus.filter(matchCourse).map(m=>m.bite)))');
+ const actual=[...t.root.html.matchAll(/<button class="tile" data-id="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepStrictEqual(actual,Array.from(expected),course+' tile order');
+ assert(t.run('DATA.stories.filter(s=>courseRefs(s).length).every(s=>courseRefs(s).every(matchCourse))'));
+ if(course==='IGCSE'){
+   assert.strictEqual(actual.length,113);
+   assert(t.root.html.includes('IGCSE 1.1.1'));
+   assert(!t.root.html.includes('CAIE AS 1.1.1'));
+   t.run('state.search="3.2.1";renderLibrary()');
+   assert(t.root.html.includes('igcse-3-2-1'));
+   assert(!t.root.html.includes('CAIE AS'));
+ }
+}
+const all=runtime('?course=all');
+assert.strictEqual([...all.root.html.matchAll(/<button class="tile" data-id="([^"]+)"/g)].length,342);
+console.log('Verified syllabus ordering and course-specific labels in all qualification views.');

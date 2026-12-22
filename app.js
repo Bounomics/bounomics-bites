@@ -12,11 +12,20 @@ const art=(s)=>'<div class="art"><img src="'+ART_SRC[s.art]+'" alt="'+esc(ART_AL
 const rowByRef=r=>DATA.syllabus.find(x=>x.course+':'+x.code===r);
 const matchCourse=m=>state.course==='all'||state.course===m.course||(m.course==='CIE'&&state.course===m.level)||(m.course==='IB'&&(state.course==='HL'||(state.course==='SL'&&m.level==='SL/HL')));
 const refs=s=>s.refs.map(rowByRef).filter(Boolean);
-const meta=s=>refs(s).map(r=>'<span>'+esc(r.course==='IGCSE'?'IGCSE':r.course==='CIE'?'CAIE '+r.level:'IB '+r.level)+' '+esc(r.code)+'</span>').join('<span>·</span>');
+// Read qualification order from the syllabus, not the order stories were authored.
+const syllabusPosition=new Map(DATA.syllabus.map((r,i)=>[r.course+':'+r.code,i]));
+const courseRefs=s=>refs(s).filter(matchCourse).sort((a,b)=>syllabusPosition.get(a.course+':'+a.code)-syllabusPosition.get(b.course+':'+b.code));
+function syllabusOrdered(stories){
+ if(state.course==='all')return stories;
+ const order=new Map();
+ DATA.syllabus.filter(matchCourse).forEach((r,i)=>{if(!order.has(r.bite))order.set(r.bite,i)});
+ return stories.slice().sort((a,b)=>(order.get(a.id)??Infinity)-(order.get(b.id)??Infinity));
+}
+const meta=s=>courseRefs(s).map(r=>'<span>'+esc(r.course==='IGCSE'?'IGCSE':r.course==='CIE'?'CAIE '+r.level:'IB '+r.level)+' '+esc(r.code)+'</span>').join('<span>·</span>');
 const matchSearch=(...v)=>v.join(' ').toLowerCase().includes(state.search.toLowerCase());
 function library(){stopAudio();state.story=null;state.complete=false;state.map=false;renderLibrary();if(!embed)scrollTo(0,0)}
 function renderLibrary(){
- const available=DATA.stories.map(courseStory).filter(s=>refs(s).some(matchCourse)&&matchSearch(s.title,s.topic,s.description,...s.refs,...refs(s).map(m=>m.title)));
+ const available=syllabusOrdered(DATA.stories.map(courseStory).filter(s=>courseRefs(s).length&&matchSearch(s.title,s.topic,s.description,...courseRefs(s).flatMap(m=>[m.course+':'+m.code,m.title]))));
  app.innerHTML='<h1>Economics, one story at a time.</h1><p class="intro">Read or listen to a story, discover the economics, then put your understanding into practice.</p><div class="toolbar"><div class="tabs" aria-label="Course filter">'+[['all','All'],['IGCSE','Cambridge IGCSE'],['AS','Cambridge AS'],['A2','Cambridge A2'],['SL','IB SL'],['HL','IB HL']].map(([v,l])=>'<button data-course="'+v+'" class="'+(state.course===v?'active':'')+'" aria-pressed="'+(state.course===v)+'">'+l+'</button>').join('')+'</div><input id="search" class="search" aria-label="Search topics" placeholder="Search topics or syllabus codes…" value="'+esc(state.search)+'"></div><div class="section-head"><h2>Explore the Bites</h2><span>'+available.length+' available</span></div><div class="grid" id="tiles">'+available.map(s=>'<button class="tile" data-id="'+s.id+'">'+art(s)+'<div class="tile-body"><div class="meta">'+meta(s)+'</div><h3>'+esc(s.title)+'</h3><p>'+esc(s.description)+'</p><div class="tile-end"><span>'+s.minutes+' min · Story & practice</span><span>Read / listen →</span></div></div></button>').join('')+'</div>'+(!available.length?'<p class="intro">No completed Bites match this filter. Check the syllabus map below.</p>':'')+'<div class="section-head"><h2>Syllabus map</h2><span>All subsections · IB three-part codes are Bounomics identifiers</span></div><div id="map" class="map">'+mapHTML()+'</div>';
  app.querySelectorAll('[data-course]').forEach(b=>b.onclick=()=>{state.course=b.dataset.course;renderLibrary()});
  app.querySelector('#search').oninput=e=>{let pos=e.target.selectionStart;state.search=e.target.value;renderLibrary();let input=app.querySelector('#search');input.focus();input.setSelectionRange(pos,pos)};
