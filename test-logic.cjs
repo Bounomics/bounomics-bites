@@ -27,6 +27,10 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
  assert.strictEqual(run('state.stage'),'story');
  assert(run('state.story.narrative.length>=2'));
  const story=JSON.parse(run('JSON.stringify(state.story)'));
+ assert(story.summary.followOn.split(/\s+/).length>=15);
+ assert(!root.html.includes('storyResolution'));
+ assert(!run('narrativeParts(state.story).join(" ").includes(state.story.summary.followOn)'));
+
  const norm=v=>String(v).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  const topic=' '+norm(story.summary.title)+' ';
  for(const passage of [story.title,story.description,story.hook,story.closingQuestion,...story.narrative]){
@@ -53,6 +57,10 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
  assert(run('narrativeParts(state.story).length>=3'));
  root.querySelector('#revealConcept').onclick();
  assert.strictEqual(run('state.stage'),'summary');
+ assert(root.html.includes('storyResolution'));
+ assert(root.html.indexOf('storyResolution')<root.html.indexOf('<h1>'));
+ assert.strictEqual(run('summaryPassages(state.story)[0]'),story.summary.followOn);
+ assert(run('narrativeParts(state.story).join(" ").startsWith(state.story.summary.followOn)'));
  assert(root.html.includes('conceptSummary'));assert(!root.html.includes('guessReveal'));assert(root.html.includes('Key takeaway'));assert(!root.html.includes('storyPara0'));assert(!root.html.includes('data-answer='));
  assert(run('narrativeParts(state.story).join(" ").includes(state.story.summary.takeaway)'));
  root.querySelector('#backLibrary').onclick();assert.strictEqual(run('state.stage'),'story');assert(!root.html.includes('conceptSummary'));
@@ -77,4 +85,24 @@ assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="A2").length'),122);
 assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IB").length'),206);
 for(let [alias,id] of Object.entries(run('DATA.aliases'))){let t=runtime('?embed=1&'+(alias.includes(':')?'unit':'bite')+'='+alias);assert.strictEqual(t.run('state.story.id'),id);}
 let subsection=runtime('?embed=1&unit=CIE:6.4.5');assert.strictEqual(subsection.run('state.story.id'),'as-6-4-5');
-console.log('Logic checks passed for 320 stories, 459 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, question gating and scoring.');
+// Simulate browser speech to verify that the click begins the story-specific
+// explanation immediately, supports pause/resume, and stops on navigation.
+const audioTest=runtime('?embed=1&unit=CIE:1.1.1');
+audioTest.run(`window.spoken=[];window.calls=[];window.SpeechSynthesisUtterance=class{constructor(text){this.text=text}};
+window.speechSynthesis={getVoices:()=>[],cancel:()=>window.calls.push('cancel'),speak:u=>window.spoken.push(u),pause:()=>window.calls.push('pause'),resume:()=>window.calls.push('resume')};
+state.rate=0.8;`);
+audioTest.root.querySelector('#audio').onclick();
+assert(audioTest.run('state.playing'));
+assert(audioTest.run('window.spoken.at(-1).text.includes("billionaire")'));
+const prior=audioTest.run('window.spoken.length');
+audioTest.root.querySelector('#revealConcept').onclick();
+assert.strictEqual(audioTest.run('window.spoken.length'),prior+1);
+assert(audioTest.run('state.playing && state.stage==="summary"'));
+assert(audioTest.run('window.spoken.at(-1).text.startsWith("The billionaire could buy")'));
+assert.strictEqual(audioTest.run('window.spoken.at(-1).rate'),0.8);
+assert.strictEqual(audioTest.run('window.spoken.at(-1).lang'),'en-GB');
+audioTest.root.querySelector('#audio').onclick();assert(audioTest.run('state.paused'));
+audioTest.root.querySelector('#audio').onclick();assert(!audioTest.run('state.paused'));
+audioTest.root.querySelector('#beginPractice').onclick();assert(!audioTest.run('state.playing'));
+assert.strictEqual(audioTest.run('state.stage'),'practice');
+console.log('Logic checks passed for 320 stories, 459 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, narrated answer continuity, question gating and scoring.');

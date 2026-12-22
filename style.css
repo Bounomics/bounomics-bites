@@ -53,3 +53,6 @@ footer{padding:18px 30px;border-top:1px solid var(--line);display:flex;gap:15px;
 .guess-answer{font-size:clamp(19px,2vw,25px);font-weight:800;color:var(--accent);padding-top:12px;margin-top:12px;border-top:1px solid var(--line)}
 .guess-answer[hidden]{display:none}
 @media(max-width:550px){.concept-guess{padding:14px}.guess-row .quiet{width:100%}}
+
+/* Continue the story before introducing the formal economic concept. */
+.reveal-summary>.follow-on{padding:0 0 23px;border-bottom:1px solid var(--line);margin:0 0 26px;font-size:clamp(18px,1.75vw,23px);line-height:1.75;color:var(--ink)}

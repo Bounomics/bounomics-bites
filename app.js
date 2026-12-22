@@ -36,10 +36,10 @@ function coursePrompt(s){return state.course==='IB'||state.course==='HL'||state.
 function renderReader(){
  const s=state.story;if(!s)return;
  const summary=state.stage==='summary';
- const listenText=summary?[s.summary.context,s.summary.explanation,s.summary.takeaway]:[...s.narrative,s.closingQuestion];
+ const listenText=summary?summaryPassages(s):[...s.narrative,s.closingQuestion];
  let words=listenText.join(' ').split(/\s+/).length;
  let minutes=Math.max(1,Math.ceil(words/145));
- app.innerHTML='<div class="reader"><div class="reader-top"><button class="quiet" id="backLibrary">'+(summary?'← Back to story':'← All Bites')+'</button><span class="reading-meta">'+(summary?'2 of 3 · Concept summary':'1 of 3 · Storytime')+' · '+minutes+' min listen</span></div><div class="feature"><div class="feature-cover">'+art(s)+'<div class="audio-panel"><div class="audio-head"><button class="play" id="audio" aria-label="Play narration">▶</button><div><b id="audioLabel">'+(summary?'Listen to the explanation':'Listen to the story')+'</b><p id="audioStatus" role="status">'+(summary?'Economic explanation and key takeaway':'Full illustrated story')+'</p></div><button class="quiet" id="stopNarration" disabled>Stop</button></div><div class="listen-progress" role="progressbar" aria-label="Narration progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="audioProgress"></div></div><div class="audio-controls"><label>Voice<select id="voice" aria-label="Narration voice"><option value="">Best available English voice</option></select></label><label>Speed<select id="rate" aria-label="Narration speed"><option value="0.8">0.8×</option><option value="0.94">Natural</option><option value="1">1×</option><option value="1.15">1.15×</option></select></label></div><small class="audio-note">Voice quality depends on your device. Choose a natural or neural English voice if available.</small></div></div><article class="story-article">'+(summary?'<section class="concept-summary reveal-summary" id="conceptSummary"><p class="kicker">The economics behind the story</p><h1>'+esc(s.summary.title)+'</h1>'+(s.summary.context?'<p>'+esc(s.summary.context)+'</p>':'')+'<p>'+esc(s.summary.explanation)+'</p><div class="key-point"><strong>Key takeaway</strong><p>'+esc(s.summary.takeaway)+'</p></div><p class="meta">'+meta(s)+'</p></section><div class="article-end"><button class="primary" id="beginPractice">Practise your understanding →</button></div>':'<p class="kicker">BOUNOMICS BITES</p><h1>'+esc(s.title)+'</h1><p class="context">'+esc(s.context)+'</p><div class="narrative">'+s.narrative.map((p,i)=>'<p id="storyPara'+i+'">'+esc(p)+'</p>').join('')+'<p class="closing-question" id="closingQuestion">'+esc(s.closingQuestion)+'</p></div><section class="concept-guess" aria-labelledby="guessHeading"><div class="guess-row"><h2 id="guessHeading">Guess the economic concept</h2><button class="quiet" id="guessReveal" aria-expanded="false" aria-controls="guessAnswer">Reveal answer</button></div><p id="guessAnswer" class="guess-answer" role="status" aria-live="polite" hidden></p></section><div class="article-end"><button class="primary" id="revealConcept">Next: discover the economics →</button></div>')+'</article></div></div>';
+ app.innerHTML='<div class="reader"><div class="reader-top"><button class="quiet" id="backLibrary">'+(summary?'← Back to story':'← All Bites')+'</button><span class="reading-meta">'+(summary?'2 of 3 · Concept summary':'1 of 3 · Storytime')+' · '+minutes+' min listen</span></div><div class="feature"><div class="feature-cover">'+art(s)+'<div class="audio-panel"><div class="audio-head"><button class="play" id="audio" aria-label="Play narration">▶</button><div><b id="audioLabel">'+(summary?'Listen to the explanation':'Listen to the story')+'</b><p id="audioStatus" role="status">'+(summary?'Economic explanation and key takeaway':'Full illustrated story')+'</p></div><button class="quiet" id="stopNarration" disabled>Stop</button></div><div class="listen-progress" role="progressbar" aria-label="Narration progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="audioProgress"></div></div><div class="audio-controls"><label>Voice<select id="voice" aria-label="Narration voice"><option value="">Best available English voice</option></select></label><label>Speed<select id="rate" aria-label="Narration speed"><option value="0.8">0.8×</option><option value="0.94">Natural</option><option value="1">1×</option><option value="1.15">1.15×</option></select></label></div><small class="audio-note">Voice quality depends on your device. Choose a natural or neural English voice if available.</small></div></div><article class="story-article">'+(summary?'<section class="concept-summary reveal-summary" id="conceptSummary">'+(s.summary.followOn?'<p class="kicker">The answer to the story</p><p class="follow-on" id="storyResolution">'+esc(s.summary.followOn)+'</p>':'')+'<p class="kicker">The economics behind the story</p><h1>'+esc(s.summary.title)+'</h1>'+(s.summary.context?'<p>'+esc(s.summary.context)+'</p>':'')+'<p>'+esc(s.summary.explanation)+'</p><div class="key-point"><strong>Key takeaway</strong><p>'+esc(s.summary.takeaway)+'</p></div><p class="meta">'+meta(s)+'</p></section><div class="article-end"><button class="primary" id="beginPractice">Practise your understanding →</button></div>':'<p class="kicker">BOUNOMICS BITES</p><h1>'+esc(s.title)+'</h1><p class="context">'+esc(s.context)+'</p><div class="narrative">'+s.narrative.map((p,i)=>'<p id="storyPara'+i+'">'+esc(p)+'</p>').join('')+'<p class="closing-question" id="closingQuestion">'+esc(s.closingQuestion)+'</p></div><section class="concept-guess" aria-labelledby="guessHeading"><div class="guess-row"><h2 id="guessHeading">Guess the economic concept</h2><button class="quiet" id="guessReveal" aria-expanded="false" aria-controls="guessAnswer">Reveal answer</button></div><p id="guessAnswer" class="guess-answer" role="status" aria-live="polite" hidden></p></section><div class="article-end"><button class="primary" id="revealConcept">Next: discover the economics →</button></div>')+'</article></div></div>';
  app.querySelector('#backLibrary').onclick=()=>{if(summary){stopAudio();state.stage='story';renderReader();goTop()}else library()};
  if(summary)app.querySelector('#beginPractice').onclick=()=>{stopAudio();state.stage='practice';state.index=0;renderPractice();goTop()};
  else {
@@ -52,7 +52,7 @@ function renderReader(){
    guessAnswer.hidden=!revealed;
    guessAnswer.textContent=revealed?s.summary.title:'';
   };
-  app.querySelector('#revealConcept').onclick=()=>{stopAudio();state.stage='summary';renderReader();goTop()};
+  app.querySelector('#revealConcept').onclick=()=>{stopAudio();state.stage='summary';renderReader();goTop();toggleNarration()};
  }
  app.querySelector('#audio').onclick=toggleNarration;
  app.querySelector('#stopNarration').onclick=()=>{stopAudio();audioMessage('Narration stopped.')};
@@ -87,9 +87,16 @@ function stopAudio(){
  if(media){media.pause();media=null}
  progress(0);audioUI();
 }
+function summaryPassages(s){
+ const q=s.summary;
+ const passages=[q.followOn,'The economic concept: '+q.title+'.',q.context,q.explanation].filter(Boolean);
+ // Do not read the same takeaway twice when it already appears in the explanation.
+ if(q.takeaway&&!passages.join(' ').includes(q.takeaway))passages.push(q.takeaway);
+ return passages;
+}
 function narrativeParts(s){
  // Keep complete sentences together in short passages to avoid browser timeouts.
- const passages=(state.stage==='summary'?[s.summary.title+'.',s.summary.context,s.summary.explanation,s.summary.takeaway]:[s.title+'.',...s.narrative,s.closingQuestion]).filter(Boolean);
+ const passages=(state.stage==='summary'?summaryPassages(s):[s.title+'.',...s.narrative,s.closingQuestion]).filter(Boolean);
  return passages.flatMap(p=>{
   const sentences=p.split(/(?<=[.!?])\s+/);let current='',chunks=[];
   for(const sentence of sentences){const next=sentence.trim();if(!next)continue;if(current&&(current+' '+next).length>230){chunks.push(current);current=''}current+=(current?' ':'')+next}
@@ -111,7 +118,7 @@ function toggleNarration(){
  if(state.playing&&state.paused){if(media)media.play().catch(()=>audioMessage('Unable to resume audio.'));else if(api)api.resume();state.paused=false;audioUI();audioMessage('Continuing the story…');return}
  if(state.playing){if(media)media.pause();else if(api)api.pause();state.paused=true;audioUI();audioMessage('Paused. Press play to continue.');return}
  const s=state.story;
- const recording=state.stage==='summary'?s.summaryAudio:s.storyAudio;
+ const recording=state.stage==='summary'?(s.summary.followOn?null:s.summaryAudio):s.storyAudio;
  if(recording&&typeof Audio!=='undefined'){
   const token=++generation;media=new Audio(recording);media.playbackRate=state.rate;media.ontimeupdate=()=>{if(token===generation&&media?.duration)progress(media.currentTime/media.duration*100)};
   media.onended=()=>{if(token===generation){state.playing=false;state.paused=false;media=null;audioUI();progress(100);audioMessage(state.stage==='summary'?'Narration complete. Ready to practise.':'Story complete. Discover the economics on the next slide.')}};
