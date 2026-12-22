@@ -13,6 +13,11 @@ def inline():
  js=(p/'app.js').read_text()
  art=[data_uri(s['artFile'],'image/jpeg') for s in data['stories']]
  js=re.sub(r'const ART_SRC=.*?;\n',lambda _: 'const ART_SRC='+json.dumps(art)+';\n',js,count=1)
+ photo_manifest=p/'photo-art-manifest.json'
+ if photo_manifest.exists():
+  photo=json.loads(photo_manifest.read_text())
+  sheets=[data_uri(z['file'],'image/webp') for z in photo['sheets']]
+  js=re.sub(r'const PHOTO_SRC=.*?;',lambda _: 'const PHOTO_SRC='+json.dumps(sheets)+';',js,count=1)
  html=re.sub(r'<link rel="stylesheet" href="style\.css[^"]*">',lambda _: '<style>'+css+'</style>',html)
  html=re.sub(r'<script src="content-data\.js[^"]*"></script>',lambda _: '<script>'+(p/'content-data.js').read_text()+'</script>',html)
  html=re.sub(r'<script src="app\.js[^"]*"></script>',lambda _: '<script>'+js+'</script>',html)

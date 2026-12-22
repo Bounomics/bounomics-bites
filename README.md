@@ -35,3 +35,7 @@ The Cambridge IGCSE tab adds all 113 numbered subsection objectives across six s
 - Embed an exact subsection: `https://bounomics.github.io/bounomics-bites/?embed=1&unit=IGCSE:3.2.1`
 - Parent-topic aliases resolve to the first mapped subsection.
 - See `embed-links.csv` for all subsection links and the official [0455 2027–2029 syllabus](https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf).
+
+### Photographic covers
+
+Each Bite now displays a unique, AI-generated realistic photograph. The new compressed WebP contact sheets are served lazily, with an individual square scene extracted by CSS for each story; this allows the library to load efficiently. `photo-art-manifest.json` identifies every photograph's sheet and cell and records its hash. The previous art files remain as fallbacks. The photographs depict fictional teaching scenarios, not documented real events.

@@ -56,3 +56,9 @@ footer{padding:18px 30px;border-top:1px solid var(--line);display:flex;gap:15px;
 
 /* Continue the story before introducing the formal economic concept. */
 .reveal-summary>.follow-on{padding:0 0 23px;border-bottom:1px solid var(--line);margin:0 0 26px;font-size:clamp(18px,1.75vw,23px);line-height:1.75;color:var(--ink)}
+
+/* Display one distinct square photograph from each contact sheet, without distortion. */
+.photo-art{container-type:size}
+.photo-art .photo-cell{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;aspect-ratio:1;overflow:hidden}
+@supports(width:100cqw){.photo-art .photo-cell{width:max(100cqw,100cqh);height:max(100cqw,100cqh)}}
+.photo-art .photo-cell img{position:absolute;max-width:none;object-fit:fill;display:block}

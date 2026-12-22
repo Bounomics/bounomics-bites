@@ -148,3 +148,20 @@ for(const course of ['IGCSE','AS','A2','SL','HL','CIE','IB']){
 const all=runtime('?course=all');
 assert.strictEqual([...all.root.html.matchAll(/<button class="tile" data-id="([^"]+)"/g)].length,342);
 console.log('Verified syllabus ordering and course-specific labels in all qualification views.');
+
+// Each original Bite renders exactly one distinct AI-generated photograph.
+// The sheet mapping is intentionally independent of course ordering.
+const photoManifest=JSON.parse(read('photo-art-manifest.json'));
+assert.strictEqual(photoManifest.tiles.length,342);
+assert.strictEqual(photoManifest.sheets.length,22);
+assert.strictEqual(new Set(photoManifest.tiles.map(t=>t.sha256)).size,342);
+assert.strictEqual(new Set(photoManifest.tiles.map(t=>[t.sheet,t.row,t.column].join(':'))).size,342);
+for(const sheet of photoManifest.sheets)assert.strictEqual(require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/'+sheet.file)).digest('hex'),sheet.sha256);
+for(const tile of photoManifest.tiles){
+ const s=photoManifest.sheets[tile.sheet];
+ const t=runtime('?embed=1&bite='+tile.id);
+ assert(t.root.html.includes('class="art photo-art"'));
+ assert(t.root.html.includes('src="'+s.file+'"'));
+ assert(t.root.html.includes('left:'+(-tile.column*100)+'%;top:'+(-tile.row*100)+'%'));
+}
+console.log('All 342 Bites reference unique photographic tiles; all 22 image assets are integrity-checked.');
