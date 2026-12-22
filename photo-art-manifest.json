@@ -176,6 +176,22 @@
       "width": 930,
       "height": 620,
       "sha256": "55419dbe0d70e1662f593d53ea8fe690f86998c7aefc318b1e90fe151739aca3"
+    },
+    {
+      "file": "photo-art/sheet-23.webp",
+      "columns": 4,
+      "rows": 4,
+      "width": 1240,
+      "height": 1240,
+      "sha256": "98e3427d10cb8adecb9e4e3167f7f02765d90eb84620119e378e0990d96248c4"
+    },
+    {
+      "file": "photo-art/sheet-24.webp",
+      "columns": 4,
+      "rows": 4,
+      "width": 1240,
+      "height": 1240,
+      "sha256": "c400e32ee87db92754df474b91837d406ceaf346e7cd5f345905acfb95169840"
     }
   ],
   "tiles": [
@@ -2914,6 +2930,262 @@
       "column": 2,
       "row": 1,
       "sha256": "4730db7bf9694b3e74f398d216abfd976bacd440595fa9a45a8f90a2c36f0754"
+    },
+    {
+      "id": "focus-production-subsidy",
+      "title": "The shoes that got cheaper without a cheaper factory",
+      "sheet": 22,
+      "column": 0,
+      "row": 0,
+      "sha256": "f652058388873865fc43e788059375e2cff023fccc258c032450120c789f7b5a"
+    },
+    {
+      "id": "focus-embargo",
+      "title": "The cargo that could not cross at any price",
+      "sheet": 22,
+      "column": 1,
+      "row": 0,
+      "sha256": "09b3a4983d0c0f0fb6d4b6ee2777afcc5531e4f37919eb8e6fbfeab928aeb8b5"
+    },
+    {
+      "id": "focus-protect-jobs",
+      "title": "The factory that survived at the supermarket's expense",
+      "sheet": 22,
+      "column": 2,
+      "row": 0,
+      "sha256": "8894f887e27823c09fc529c82887fa5a5a7d7cbfd1861fe0344dbc8b4e5edbe9"
+    },
+    {
+      "id": "focus-security",
+      "title": "The hospital that could afford everything except delivery",
+      "sheet": 22,
+      "column": 3,
+      "row": 0,
+      "sha256": "b68ff59de389a1fd48a38d4d95979dea01031dff3fd4e149d75b90144e258873"
+    },
+    {
+      "id": "focus-dumping",
+      "title": "The bicycles that seemed too cheap to refuse",
+      "sheet": 22,
+      "column": 0,
+      "row": 1,
+      "sha256": "d3bd83a394a786c6b9c84412ead3c894f0f036d9659b00b5037e92b9f66c17d1"
+    },
+    {
+      "id": "focus-against-prices",
+      "title": "The coat that made winter more expensive",
+      "sheet": 22,
+      "column": 1,
+      "row": 1,
+      "sha256": "1f6cdbeb900dcdedd904a3aa819514b9af1cbfa26f91d98f3b683df8930343b6"
+    },
+    {
+      "id": "focus-retaliation",
+      "title": "The apple farmer who paid for a steel dispute",
+      "sheet": 22,
+      "column": 2,
+      "row": 1,
+      "sha256": "81c0e7389d61ac7868ef78c87bfe9126f1c65ce45d7ee1934ecbf7db629ffdd5"
+    },
+    {
+      "id": "focus-inefficiency",
+      "title": "The factory that stopped trying",
+      "sheet": 22,
+      "column": 3,
+      "row": 1,
+      "sha256": "a65f864af74af76a449ac547c7052e00e5248bcf5682470647946e63fde01d26"
+    },
+    {
+      "id": "focus-direct-tax",
+      "title": "The money that never reached payday",
+      "sheet": 22,
+      "column": 0,
+      "row": 2,
+      "sha256": "da320971cc18553ac178e9bce3e8496bab7658e9f84265bec18883adfe5857b2"
+    },
+    {
+      "id": "focus-indirect-tax",
+      "title": "The café's invisible third customer",
+      "sheet": 22,
+      "column": 1,
+      "row": 2,
+      "sha256": "c8f2083bb1ff104befb0564c49bc04d6b9bd47aa6c37c6556605e8c6c0886589"
+    },
+    {
+      "id": "focus-ad-valorem",
+      "title": "The two bags with very different bills",
+      "sheet": 22,
+      "column": 2,
+      "row": 2,
+      "sha256": "eeac5d09dd65b8cec44d486c63f1169572866e8a1e802abd1384a897e75eff07"
+    },
+    {
+      "id": "focus-progressive",
+      "title": "The person who paid more than twice as much on twice the income",
+      "sheet": 22,
+      "column": 3,
+      "row": 2,
+      "sha256": "3bb7433c6646dad4d674199561c82300c34a4d49255ddf6b768ac9f1e8e38717"
+    },
+    {
+      "id": "focus-regressive",
+      "title": "The identical checkout bill that hit one family harder",
+      "sheet": 22,
+      "column": 0,
+      "row": 3,
+      "sha256": "28e9a07c39883826b1de440c51e68d19cd817573b029087e6122f53107dda03a"
+    },
+    {
+      "id": "focus-proportional",
+      "title": "The pay gap that a flat percentage could not close",
+      "sheet": 22,
+      "column": 1,
+      "row": 3,
+      "sha256": "1d2dc36f1403db79360e905288e7865c8670c639bacbc04655a12a328fdb5df9"
+    },
+    {
+      "id": "focus-tax-incidence",
+      "title": "The bakery that could not pass on the extra pound",
+      "sheet": 22,
+      "column": 2,
+      "row": 3,
+      "sha256": "25ec39232fef17db4ec668f6b640a81863917640e3471048ca0f539c6b80851f"
+    },
+    {
+      "id": "focus-price-ceiling",
+      "title": "The cheaper flat that nobody could rent",
+      "sheet": 22,
+      "column": 3,
+      "row": 3,
+      "sha256": "c669a5367aeab4d3f83c761e54b1c7015f94eee3e9ccf95b2cd99ea417099538"
+    },
+    {
+      "id": "focus-price-floor",
+      "title": "The milk nobody was allowed to sell cheaply",
+      "sheet": 23,
+      "column": 0,
+      "row": 0,
+      "sha256": "a87292ee0c6c21185866d9e268b10d916ca63476c337ef29f59bc240745fd3ff"
+    },
+    {
+      "id": "focus-noise-regulation",
+      "title": "The restaurant that was busy but made nobody sleep",
+      "sheet": 23,
+      "column": 1,
+      "row": 0,
+      "sha256": "2d6a83e20f1628f4c08d81635f07d60cab34d17d1a348987ef307fda987db88f"
+    },
+    {
+      "id": "focus-positive-consumption",
+      "title": "The garden that made next door richer",
+      "sheet": 23,
+      "column": 2,
+      "row": 0,
+      "sha256": "3010e1e5b526c31a875b0dd78fc83955a949b71165f50802b873878d98a05ef9"
+    },
+    {
+      "id": "focus-carbon-tax",
+      "title": "The pipe that suddenly became an expensive habit",
+      "sheet": 23,
+      "column": 3,
+      "row": 0,
+      "sha256": "dd43c10fc7e1c33cde2d9359e973127107f887824f59831a9415705ea5692c5c"
+    },
+    {
+      "id": "focus-permits",
+      "title": "The factory that made money by not using a licence",
+      "sheet": 23,
+      "column": 0,
+      "row": 1,
+      "sha256": "34c9f831d716bb3c83be97408b494cd02c84ce1f4da25056d8e23c5d76734564"
+    },
+    {
+      "id": "focus-transport-subsidy",
+      "title": "The bus ride that was worth more than its ticket",
+      "sheet": 23,
+      "column": 1,
+      "row": 1,
+      "sha256": "171e8629d721982c84de2664ae2ee4de0baae4f3d0afa09b462200a785248323"
+    },
+    {
+      "id": "focus-frictional",
+      "title": "The worker who quit on a Friday and started on a Monday, weeks later",
+      "sheet": 23,
+      "column": 2,
+      "row": 1,
+      "sha256": "15a0fbd65e296fb5c95d5ec114002d792408ef3e696b9b5b9eae470a60ea20de"
+    },
+    {
+      "id": "focus-structural",
+      "title": "The town with empty factories and unfilled jobs",
+      "sheet": 23,
+      "column": 3,
+      "row": 1,
+      "sha256": "3f8cb99f4c06d603ae5bb2e133d9957625474cfcd89f4c23a52de5d3d013b444"
+    },
+    {
+      "id": "focus-cyclical",
+      "title": "The shop assistants who did nothing wrong",
+      "sheet": 23,
+      "column": 0,
+      "row": 2,
+      "sha256": "47337a8e15e27af83e1111a54bd79dcdec9506d3cc601ab39049f12319b88717"
+    },
+    {
+      "id": "focus-seasonal",
+      "title": "The hotel that hired and fired the same people every year",
+      "sheet": 23,
+      "column": 1,
+      "row": 2,
+      "sha256": "df6dbdad81b4640b359e5f1be569f5a540f34e6f28c77ecd9516511ea4804ac2"
+    },
+    {
+      "id": "focus-demand-pull",
+      "title": "The shopping spree that made everyone feel poorer",
+      "sheet": 23,
+      "column": 2,
+      "row": 2,
+      "sha256": "b7c0c55f77802feef32485fa98864ff6b3864a8404e38616663ac451e5fbb41f"
+    },
+    {
+      "id": "focus-cost-push",
+      "title": "The chef who sold the same meals for more money but earned less",
+      "sheet": 23,
+      "column": 3,
+      "row": 2,
+      "sha256": "4f1a022a5fcc24c90b41db916b91c5e356779e38e0684a3cf7d68d06fdd3d31c"
+    },
+    {
+      "id": "focus-deflation",
+      "title": "The television bargain that made shoppers wait",
+      "sheet": 23,
+      "column": 0,
+      "row": 3,
+      "sha256": "09b1b51e92433db3e822b7119e2bb6ebd541e736fa4f4dcf32ada7b3c1b91449"
+    },
+    {
+      "id": "focus-monetary-contraction",
+      "title": "The house that became more expensive without changing its price",
+      "sheet": 23,
+      "column": 1,
+      "row": 3,
+      "sha256": "e24b00af53291330dc03c5caa0be7f739848b2ea44d6a55212722057af58bf4f"
+    },
+    {
+      "id": "focus-monetary-expansion",
+      "title": "The machine that the bank made worth buying",
+      "sheet": 23,
+      "column": 2,
+      "row": 3,
+      "sha256": "5a7d62458c96762949a797444becef49d4125c0caa368dffffa7cbac7c88ef28"
+    },
+    {
+      "id": "focus-training",
+      "title": "The apprentice who made the whole workshop faster",
+      "sheet": 23,
+      "column": 3,
+      "row": 3,
+      "sha256": "3556224c660c11126dd9c6e9e1a71fe587c752cbae38e0533e7415825648b72a"
     }
   ]
 }

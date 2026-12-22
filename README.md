@@ -39,3 +39,6 @@ The Cambridge IGCSE tab adds all 113 numbered subsection objectives across six s
 ### Photographic covers
 
 Each Bite now displays a unique, AI-generated realistic photograph. The new compressed WebP contact sheets are served lazily, with an individual square scene extracted by CSS for each story; this allows the library to load efficiently. `photo-art-manifest.json` identifies every photograph's sheet and cell and records its hash. The previous art files remain as fallbacks. The photographs depict fictional teaching scenarios, not documented real events.
+
+## Focused concept Bites
+This expansion adds 32 original photographic stories and 129 supplementary teaching mappings (374 distinct Bites, 701 links overall). Existing 572 subsection links remain unchanged. The extra rows are marked **Focus** and follow their original subsection in syllabus order. Their `-focus-` URL suffixes are local Bounomics identifiers, not official syllabus codes. Related existing stories (for example tariffs, quotas, export subsidies, administrative barriers and externality types) are reused across qualifications rather than duplicated. Search by concept or the original syllabus code to find them. Each focus row has an independent embed URL in `embed-links.csv`.

@@ -4,17 +4,17 @@ from playwright.sync_api import sync_playwright
 import json, os
 p=Path(__file__).parent.resolve()
 d=json.loads((p/'content.json').read_text())
-assert len(d['stories'])==342
-assert len(d['syllabus'])==572
+assert len(d['stories'])==374
+assert len(d['syllabus'])==701
 assert len({(r['course'],r['code']) for r in d['syllabus']})==len(d['syllabus'])
-assert len([r for r in d['syllabus'] if r['course']=='IGCSE'])==113
+assert len([r for r in d['syllabus'] if r['course']=='IGCSE'])==158
 with sync_playwright() as w:
  browser=w.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':1200,'height':850})
  errors=[]; page.on('pageerror',lambda error:errors.append(str(error)))
  base=(p/'index.html').as_uri()
  page.goto(base+'?course=IGCSE')
- assert page.locator('.tile').count()==113
+ assert page.locator('.tile').count()==157
  assert page.get_by_role('button',name='Cambridge IGCSE').get_attribute('aria-pressed')=='true'
  page.locator('#search').fill('3.2.1')
  assert page.locator('.tile').count()>=1

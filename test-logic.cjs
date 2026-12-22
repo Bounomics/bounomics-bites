@@ -17,10 +17,10 @@ function runtime(query=''){
 }
 const {run,root}=runtime();
 assert(root.html.includes('Economics, one story at a time.'));
-assert.strictEqual(run('DATA.stories.length'),342);
-assert.strictEqual(run('DATA.syllabus.length'),572);
-assert.strictEqual(run('DATA.syllabus.filter(m=>m.bite).length'),572);
-run('state.course="IGCSE";renderLibrary()');assert(root.html.includes('113 available'));assert(root.html.includes('Cambridge IGCSE'));assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IGCSE").length'),113);
+assert.strictEqual(run('DATA.stories.length'),374);
+assert.strictEqual(run('DATA.syllabus.length'),701);
+assert.strictEqual(run('DATA.syllabus.filter(m=>m.bite).length'),701);
+run('state.course="IGCSE";renderLibrary()');assert(root.html.includes('157 available'));assert(root.html.includes('Cambridge IGCSE'));assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IGCSE").length'),158);
 let igcse=runtime('?embed=1&unit=IGCSE:3.2.1');assert.strictEqual(igcse.run('state.course'),'IGCSE');assert.strictEqual(igcse.run('state.story.id'),'igcse-3-2-1');
 run('state.course="A2";renderLibrary()');assert(!root.html.includes('No completed Bites'));
 run('state.course="SL";renderLibrary()');assert(!root.html.includes('No completed Bites'));
@@ -82,9 +82,9 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
 }
 let direct=runtime('?embed=1&unit=IB:4.6');assert.strictEqual(direct.run('state.story.id'),'a2-11-1-1');
 for(let unit of run('DATA.syllabus.map(m=>m.course+":"+m.code)')){let t=runtime('?embed=1&unit='+unit);assert(t.run('!!state.story'));assert(t.root.html.includes('<img src='));}
-assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="AS").length'),131);
-assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="A2").length'),122);
-assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IB").length'),206);
+assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="AS"&&!m.focus).length'),131);
+assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="A2"&&!m.focus).length'),122);
+assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IB"&&!m.focus).length'),206);
 for(let [alias,id] of Object.entries(run('DATA.aliases'))){let t=runtime('?embed=1&'+(alias.includes(':')?'unit':'bite')+'='+alias);assert.strictEqual(t.run('state.story.id'),id);}
 let subsection=runtime('?embed=1&unit=CIE:6.4.5');assert.strictEqual(subsection.run('state.story.id'),'as-6-4-5');
 // Simulate browser speech to verify that the click begins the story-specific
@@ -107,7 +107,7 @@ audioTest.root.querySelector('#audio').onclick();assert(audioTest.run('state.pau
 audioTest.root.querySelector('#audio').onclick();assert(!audioTest.run('state.paused'));
 audioTest.root.querySelector('#beginPractice').onclick();assert(!audioTest.run('state.playing'));
 assert.strictEqual(audioTest.run('state.stage'),'practice');
-console.log('Logic checks passed for 342 stories, 572 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, narrated answer continuity, question gating and scoring.');
+console.log('Logic checks passed for 374 stories, 701 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, narrated answer continuity, question gating and scoring.');
 for(const row of run('DATA.syllabus.filter(m=>m.course==="IGCSE")')){
  const t=runtime('?embed=1&unit=IGCSE:'+row.code);
  assert.strictEqual(t.run('state.course'),'IGCSE');assert.strictEqual(t.run('state.story.id'),row.bite);
@@ -119,14 +119,14 @@ for(const row of run('DATA.syllabus.filter(m=>m.course==="IGCSE")')){
  t.root.querySelector('#revealConcept').onclick();
  assert(t.root.html.includes('storyResolution'));assert(t.root.html.includes('conceptSummary'));
 }
-assert.strictEqual(run('new Set(DATA.syllabus.filter(m=>m.course==="IGCSE").map(m=>m.bite)).size'),113);
+assert.strictEqual(run('new Set(DATA.syllabus.filter(m=>m.course==="IGCSE").map(m=>m.bite)).size'),157);
 const ped=runtime('?embed=1&unit=IGCSE:2.6.2');assert.strictEqual(ped.run('state.story.summary.title'),'Calculating PED');
 const old=runtime('?embed=1&unit=CIE:2.2.2');assert.notStrictEqual(old.run('state.story.summary.title'),'Calculating PED');
 const content=JSON.parse(read('content.json')), manifest=JSON.parse(read('artwork-manifest.json'));
-assert.strictEqual(manifest.length,342);
-assert.strictEqual(new Set(manifest.map(m=>m.sha256)).size,342);
+assert.strictEqual(manifest.length,374);
+assert.strictEqual(new Set(manifest.map(m=>m.sha256)).size,374);
 for(const a of manifest)assert.strictEqual(require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/'+a.file)).digest('hex'),a.sha256);
-console.log('IGCSE: all 113 unique subsection links, course state, story reveal, artwork hashes and specialised PED version passed.');
+console.log('IGCSE: all 158 subsection and focus links, course state, story reveal, artwork hashes and specialised PED version passed.');
 
 // Each selected qualification follows the first applicable syllabus reference.
 // Shared stories appear only once; their displayed syllabus labels belong to the active course.
@@ -137,7 +137,7 @@ for(const course of ['IGCSE','AS','A2','SL','HL','CIE','IB']){
  assert.deepStrictEqual(actual,Array.from(expected),course+' tile order');
  assert(t.run('DATA.stories.filter(s=>courseRefs(s).length).every(s=>courseRefs(s).every(matchCourse))'));
  if(course==='IGCSE'){
-   assert.strictEqual(actual.length,113);
+   assert.strictEqual(actual.length,157);
    assert(t.root.html.includes('IGCSE 1.1.1'));
    assert(!t.root.html.includes('CAIE AS 1.1.1'));
    t.run('state.search="3.2.1";renderLibrary()');
@@ -146,22 +146,22 @@ for(const course of ['IGCSE','AS','A2','SL','HL','CIE','IB']){
  }
 }
 const all=runtime('?course=all');
-assert.strictEqual([...all.root.html.matchAll(/<button class="tile" data-id="([^"]+)"/g)].length,342);
+assert.strictEqual([...all.root.html.matchAll(/<button class="tile" data-id="([^"]+)"/g)].length,374);
 console.log('Verified syllabus ordering and course-specific labels in all qualification views.');
 
 // Each original Bite renders exactly one distinct AI-generated photograph.
 // The sheet mapping is intentionally independent of course ordering.
 const photoManifest=JSON.parse(read('photo-art-manifest.json'));
-assert.strictEqual(photoManifest.tiles.length,342);
-assert.strictEqual(photoManifest.sheets.length,22);
-assert.strictEqual(new Set(photoManifest.tiles.map(t=>t.sha256)).size,342);
-assert.strictEqual(new Set(photoManifest.tiles.map(t=>[t.sheet,t.row,t.column].join(':'))).size,342);
+assert.strictEqual(photoManifest.tiles.length,374);
+assert.strictEqual(photoManifest.sheets.length,24);
+assert.strictEqual(new Set(photoManifest.tiles.map(t=>t.sha256)).size,374);
+assert.strictEqual(new Set(photoManifest.tiles.map(t=>[t.sheet,t.row,t.column].join(':'))).size,374);
 for(const sheet of photoManifest.sheets)assert.strictEqual(require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/'+sheet.file)).digest('hex'),sheet.sha256);
 for(const tile of photoManifest.tiles){
  const s=photoManifest.sheets[tile.sheet];
  const t=runtime('?embed=1&bite='+tile.id);
- assert(t.root.html.includes('class="art photo-art"'));
+ assert(t.root.html.includes('class="art photo-art"'),tile.id);
  assert(t.root.html.includes('src="'+s.file+'"'));
  assert(t.root.html.includes('left:'+(-tile.column*100)+'%;top:'+(-tile.row*100)+'%'));
 }
-console.log('All 342 Bites reference unique photographic tiles; all 22 image assets are integrity-checked.');
+console.log('All 374 Bites reference unique photographic tiles; all 24 image assets are integrity-checked.');
