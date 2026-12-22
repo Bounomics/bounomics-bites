@@ -1,8 +1,9 @@
 {
-  "version": "all-subsections-narrated-answers-1",
+  "version": "all-subsections-narrated-answers-1-igcse",
   "sources": {
     "cambridge": "https://www.cambridgeinternational.org/Images/697423-2026-2028-syllabus.pdf",
-    "ib": "https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf"
+    "ib": "https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf",
+    "igcse": "https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf"
   },
   "syllabus": [
     {
@@ -4341,6 +4342,1023 @@
       "bite": "ib-4-10-9",
       "parent": "4.10",
       "internalCode": true
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.1.1",
+      "group": "The basic economic problem",
+      "title": "Limited resources and unlimited wants",
+      "level": "IGCSE",
+      "bite": "as-1-1-1",
+      "parent": "1.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.1.2",
+      "group": "The basic economic problem",
+      "title": "What, how and for whom to produce",
+      "level": "IGCSE",
+      "bite": "as-1-1-4",
+      "parent": "1.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.1.3",
+      "group": "The basic economic problem",
+      "title": "Economic and free goods",
+      "level": "IGCSE",
+      "bite": "as-1-6-1",
+      "parent": "1.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.2.1",
+      "group": "The basic economic problem",
+      "title": "Factors of production and rewards",
+      "level": "IGCSE",
+      "bite": "as-1-3-3",
+      "parent": "1.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.2.2",
+      "group": "The basic economic problem",
+      "title": "Quantity and quality of productive resources",
+      "level": "IGCSE",
+      "bite": "as-1-3-2",
+      "parent": "1.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.3.1",
+      "group": "The basic economic problem",
+      "title": "Meaning of opportunity cost",
+      "level": "IGCSE",
+      "bite": "as-1-1-3",
+      "parent": "1.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.3.2",
+      "group": "The basic economic problem",
+      "title": "Opportunity cost in decision-making",
+      "level": "IGCSE",
+      "bite": "as-1-1-2",
+      "parent": "1.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.4.1",
+      "group": "The basic economic problem",
+      "title": "Production possibility curves",
+      "level": "IGCSE",
+      "bite": "as-1-5-1",
+      "parent": "1.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.4.2",
+      "group": "The basic economic problem",
+      "title": "Positions on, within and outside a PPC",
+      "level": "IGCSE",
+      "bite": "as-1-5-4",
+      "parent": "1.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.4.3",
+      "group": "The basic economic problem",
+      "title": "Moving along the PPC",
+      "level": "IGCSE",
+      "bite": "as-1-5-2",
+      "parent": "1.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "1.4.4",
+      "group": "The basic economic problem",
+      "title": "PPC shifts",
+      "level": "IGCSE",
+      "bite": "as-1-5-3",
+      "parent": "1.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.1.1",
+      "group": "Resource allocation",
+      "title": "How markets allocate resources",
+      "level": "IGCSE",
+      "bite": "igcse-2-1-1",
+      "parent": "2.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.2.1",
+      "group": "Resource allocation",
+      "title": "Individual and market demand",
+      "level": "IGCSE",
+      "bite": "as-2-1-2",
+      "parent": "2.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.2.2",
+      "group": "Resource allocation",
+      "title": "Movement along demand",
+      "level": "IGCSE",
+      "bite": "igcse-2-2-2",
+      "parent": "2.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.2.3",
+      "group": "Resource allocation",
+      "title": "Demand curve shifts",
+      "level": "IGCSE",
+      "bite": "as-2-1-5",
+      "parent": "2.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.3.1",
+      "group": "Resource allocation",
+      "title": "Individual and market supply",
+      "level": "IGCSE",
+      "bite": "ib-2-2-4",
+      "parent": "2.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.3.2",
+      "group": "Resource allocation",
+      "title": "Movement along supply",
+      "level": "IGCSE",
+      "bite": "igcse-2-3-2",
+      "parent": "2.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.3.3",
+      "group": "Resource allocation",
+      "title": "Supply curve shifts",
+      "level": "IGCSE",
+      "bite": "as-2-1-6",
+      "parent": "2.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.4.1",
+      "group": "Resource allocation",
+      "title": "Price mechanism",
+      "level": "IGCSE",
+      "bite": "as-2-4-4",
+      "parent": "2.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.4.2",
+      "group": "Resource allocation",
+      "title": "Market equilibrium",
+      "level": "IGCSE",
+      "bite": "as-2-4-1",
+      "parent": "2.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.4.3",
+      "group": "Resource allocation",
+      "title": "Market disequilibrium",
+      "level": "IGCSE",
+      "bite": "igcse-2-4-3",
+      "parent": "2.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.5.1",
+      "group": "Resource allocation",
+      "title": "Causes of price changes",
+      "level": "IGCSE",
+      "bite": "as-2-4-2",
+      "parent": "2.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.5.2",
+      "group": "Resource allocation",
+      "title": "Consequences of price changes",
+      "level": "IGCSE",
+      "bite": "as-2-4-3",
+      "parent": "2.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.6.1",
+      "group": "Resource allocation",
+      "title": "Meaning of PED",
+      "level": "IGCSE",
+      "bite": "as-2-2-4",
+      "parent": "2.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.6.2",
+      "group": "Resource allocation",
+      "title": "Calculating PED",
+      "level": "IGCSE",
+      "bite": "as-2-2-2",
+      "parent": "2.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.6.3",
+      "group": "Resource allocation",
+      "title": "Factors influencing PED",
+      "level": "IGCSE",
+      "bite": "as-2-2-6",
+      "parent": "2.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.6.4",
+      "group": "Resource allocation",
+      "title": "PED, expenditure and revenue",
+      "level": "IGCSE",
+      "bite": "as-2-2-7",
+      "parent": "2.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.6.5",
+      "group": "Resource allocation",
+      "title": "Why PED matters",
+      "level": "IGCSE",
+      "bite": "as-2-2-8",
+      "parent": "2.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.7.1",
+      "group": "Resource allocation",
+      "title": "Meaning of PES",
+      "level": "IGCSE",
+      "bite": "as-2-3-1",
+      "parent": "2.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.7.2",
+      "group": "Resource allocation",
+      "title": "Calculating PES",
+      "level": "IGCSE",
+      "bite": "as-2-3-2",
+      "parent": "2.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.7.3",
+      "group": "Resource allocation",
+      "title": "Factors influencing PES",
+      "level": "IGCSE",
+      "bite": "as-2-3-4",
+      "parent": "2.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.8.1",
+      "group": "Resource allocation",
+      "title": "Market economy",
+      "level": "IGCSE",
+      "bite": "as-1-4-1",
+      "parent": "2.8"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.8.2",
+      "group": "Resource allocation",
+      "title": "Market economy benefits and drawbacks",
+      "level": "IGCSE",
+      "bite": "as-1-4-2",
+      "parent": "2.8"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.9.1",
+      "group": "Resource allocation",
+      "title": "Meaning of market failure",
+      "level": "IGCSE",
+      "bite": "a2-7-3-5",
+      "parent": "2.9"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.9.2",
+      "group": "Resource allocation",
+      "title": "Private, external and social costs and benefits",
+      "level": "IGCSE",
+      "bite": "a2-7-4-1",
+      "parent": "2.9"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.9.3",
+      "group": "Resource allocation",
+      "title": "Why markets fail",
+      "level": "IGCSE",
+      "bite": "a2-7-3-6",
+      "parent": "2.9"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.9.4",
+      "group": "Resource allocation",
+      "title": "Consequences of market failure",
+      "level": "IGCSE",
+      "bite": "a2-7-4-5",
+      "parent": "2.9"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.10.1",
+      "group": "Resource allocation",
+      "title": "Mixed economy",
+      "level": "IGCSE",
+      "bite": "igcse-2-10-1",
+      "parent": "2.10"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.10.2",
+      "group": "Resource allocation",
+      "title": "Mixed economy benefits and drawbacks",
+      "level": "IGCSE",
+      "bite": "igcse-2-10-2",
+      "parent": "2.10"
+    },
+    {
+      "course": "IGCSE",
+      "code": "2.10.3",
+      "group": "Resource allocation",
+      "title": "Government responses to market failure",
+      "level": "IGCSE",
+      "bite": "a2-8-1-1",
+      "parent": "2.10"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.1.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Money and its functions",
+      "level": "IGCSE",
+      "bite": "a2-9-4-1",
+      "parent": "3.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.1.2",
+      "group": "Microeconomic decision-makers",
+      "title": "Central and commercial banks",
+      "level": "IGCSE",
+      "bite": "igcse-3-1-2",
+      "parent": "3.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.2.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Household spending, saving and borrowing",
+      "level": "IGCSE",
+      "bite": "igcse-3-2-1",
+      "parent": "3.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.3.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Choosing an occupation",
+      "level": "IGCSE",
+      "bite": "igcse-3-3-1",
+      "parent": "3.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.3.2",
+      "group": "Microeconomic decision-makers",
+      "title": "What determines wages",
+      "level": "IGCSE",
+      "bite": "igcse-3-3-2",
+      "parent": "3.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.3.3",
+      "group": "Microeconomic decision-makers",
+      "title": "Why wages differ",
+      "level": "IGCSE",
+      "bite": "a2-8-3-9",
+      "parent": "3.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.3.4",
+      "group": "Microeconomic decision-makers",
+      "title": "Labour mobility",
+      "level": "IGCSE",
+      "bite": "a2-9-3-6",
+      "parent": "3.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.3.5",
+      "group": "Microeconomic decision-makers",
+      "title": "Division of labour",
+      "level": "IGCSE",
+      "bite": "as-1-3-4",
+      "parent": "3.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.4.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Types of firms",
+      "level": "IGCSE",
+      "bite": "igcse-3-4-1",
+      "parent": "3.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.4.2",
+      "group": "Microeconomic decision-makers",
+      "title": "Mergers",
+      "level": "IGCSE",
+      "bite": "a2-7-7-3",
+      "parent": "3.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.4.3",
+      "group": "Microeconomic decision-makers",
+      "title": "Economies and diseconomies of scale",
+      "level": "IGCSE",
+      "bite": "a2-7-5-7",
+      "parent": "3.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.5.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Demand for factors of production",
+      "level": "IGCSE",
+      "bite": "a2-8-3-2",
+      "parent": "3.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.5.2",
+      "group": "Microeconomic decision-makers",
+      "title": "Labour-intensive and capital-intensive production",
+      "level": "IGCSE",
+      "bite": "igcse-3-5-2",
+      "parent": "3.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.5.3",
+      "group": "Microeconomic decision-makers",
+      "title": "Output and productivity",
+      "level": "IGCSE",
+      "bite": "igcse-3-5-3",
+      "parent": "3.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.6.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Production cost definitions",
+      "level": "IGCSE",
+      "bite": "a2-7-5-2",
+      "parent": "3.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.6.2",
+      "group": "Microeconomic decision-makers",
+      "title": "Calculating production costs",
+      "level": "IGCSE",
+      "bite": "igcse-3-6-2",
+      "parent": "3.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.6.3",
+      "group": "Microeconomic decision-makers",
+      "title": "Revenue definitions",
+      "level": "IGCSE",
+      "bite": "a2-7-5-8",
+      "parent": "3.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.6.4",
+      "group": "Microeconomic decision-makers",
+      "title": "Calculating revenue",
+      "level": "IGCSE",
+      "bite": "igcse-3-6-4",
+      "parent": "3.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.6.5",
+      "group": "Microeconomic decision-makers",
+      "title": "Business objectives",
+      "level": "IGCSE",
+      "bite": "a2-7-8-2",
+      "parent": "3.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.7.1",
+      "group": "Microeconomic decision-makers",
+      "title": "Competitive markets",
+      "level": "IGCSE",
+      "bite": "igcse-3-7-1",
+      "parent": "3.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "3.7.2",
+      "group": "Microeconomic decision-makers",
+      "title": "Monopoly markets",
+      "level": "IGCSE",
+      "bite": "ib-2-11-16",
+      "parent": "3.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.1.1",
+      "group": "Government and the macroeconomy",
+      "title": "Government macroeconomic aims",
+      "level": "IGCSE",
+      "bite": "as-5-1-1",
+      "parent": "4.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.1",
+      "group": "Government and the macroeconomy",
+      "title": "Government budget",
+      "level": "IGCSE",
+      "bite": "as-5-2-2",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.2",
+      "group": "Government and the macroeconomy",
+      "title": "Why governments spend",
+      "level": "IGCSE",
+      "bite": "as-5-2-1",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.3",
+      "group": "Government and the macroeconomy",
+      "title": "Taxation",
+      "level": "IGCSE",
+      "bite": "as-5-2-4",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.4",
+      "group": "Government and the macroeconomy",
+      "title": "Meaning of fiscal policy",
+      "level": "IGCSE",
+      "bite": "as-5-2-6",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.5",
+      "group": "Government and the macroeconomy",
+      "title": "Fiscal policy tools",
+      "level": "IGCSE",
+      "bite": "as-5-2-5",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.2.6",
+      "group": "Government and the macroeconomy",
+      "title": "Fiscal policy effects",
+      "level": "IGCSE",
+      "bite": "as-5-2-7",
+      "parent": "4.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.3.1",
+      "group": "Government and the macroeconomy",
+      "title": "Money supply and monetary policy",
+      "level": "IGCSE",
+      "bite": "as-5-3-1",
+      "parent": "4.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.3.2",
+      "group": "Government and the macroeconomy",
+      "title": "Monetary policy tools",
+      "level": "IGCSE",
+      "bite": "as-5-3-2",
+      "parent": "4.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.3.3",
+      "group": "Government and the macroeconomy",
+      "title": "Monetary policy effects",
+      "level": "IGCSE",
+      "bite": "as-5-3-4",
+      "parent": "4.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.4.1",
+      "group": "Government and the macroeconomy",
+      "title": "Meaning of supply-side policy",
+      "level": "IGCSE",
+      "bite": "as-5-4-1",
+      "parent": "4.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.4.2",
+      "group": "Government and the macroeconomy",
+      "title": "Supply-side policy tools",
+      "level": "IGCSE",
+      "bite": "as-5-4-3",
+      "parent": "4.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.4.3",
+      "group": "Government and the macroeconomy",
+      "title": "Supply-side policy effects",
+      "level": "IGCSE",
+      "bite": "as-5-4-2",
+      "parent": "4.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.5.1",
+      "group": "Government and the macroeconomy",
+      "title": "Meaning of economic growth",
+      "level": "IGCSE",
+      "bite": "as-4-4-1",
+      "parent": "4.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.5.2",
+      "group": "Government and the macroeconomy",
+      "title": "Measuring growth",
+      "level": "IGCSE",
+      "bite": "as-4-4-2",
+      "parent": "4.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.5.3",
+      "group": "Government and the macroeconomy",
+      "title": "Causes and effects of growth",
+      "level": "IGCSE",
+      "bite": "as-4-4-5",
+      "parent": "4.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.5.4",
+      "group": "Government and the macroeconomy",
+      "title": "Recession causes and consequences",
+      "level": "IGCSE",
+      "bite": "igcse-4-5-4",
+      "parent": "4.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.5.5",
+      "group": "Government and the macroeconomy",
+      "title": "Promoting growth",
+      "level": "IGCSE",
+      "bite": "a2-9-2-4",
+      "parent": "4.5"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.6.1",
+      "group": "Government and the macroeconomy",
+      "title": "Employment, unemployment and full employment",
+      "level": "IGCSE",
+      "bite": "as-4-5-1",
+      "parent": "4.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.6.2",
+      "group": "Government and the macroeconomy",
+      "title": "Measuring unemployment",
+      "level": "IGCSE",
+      "bite": "as-4-5-2",
+      "parent": "4.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.6.3",
+      "group": "Government and the macroeconomy",
+      "title": "Types and causes of unemployment",
+      "level": "IGCSE",
+      "bite": "as-4-5-3",
+      "parent": "4.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.6.4",
+      "group": "Government and the macroeconomy",
+      "title": "Effects of unemployment",
+      "level": "IGCSE",
+      "bite": "as-4-5-4",
+      "parent": "4.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.6.5",
+      "group": "Government and the macroeconomy",
+      "title": "Reducing unemployment",
+      "level": "IGCSE",
+      "bite": "a2-9-3-7",
+      "parent": "4.6"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.7.1",
+      "group": "Government and the macroeconomy",
+      "title": "Inflation and deflation",
+      "level": "IGCSE",
+      "bite": "as-4-6-1",
+      "parent": "4.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.7.2",
+      "group": "Government and the macroeconomy",
+      "title": "Measuring inflation",
+      "level": "IGCSE",
+      "bite": "as-4-6-2",
+      "parent": "4.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.7.3",
+      "group": "Government and the macroeconomy",
+      "title": "Causes of inflation",
+      "level": "IGCSE",
+      "bite": "as-4-6-4",
+      "parent": "4.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.7.4",
+      "group": "Government and the macroeconomy",
+      "title": "Effects of inflation",
+      "level": "IGCSE",
+      "bite": "as-4-6-5",
+      "parent": "4.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "4.7.5",
+      "group": "Government and the macroeconomy",
+      "title": "Controlling inflation",
+      "level": "IGCSE",
+      "bite": "a2-9-4-6",
+      "parent": "4.7"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.1.1",
+      "group": "Economic development",
+      "title": "Indicators of living standards",
+      "level": "IGCSE",
+      "bite": "a2-11-3-3",
+      "parent": "5.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.1.2",
+      "group": "Economic development",
+      "title": "Comparing living standards and income distribution",
+      "level": "IGCSE",
+      "bite": "igcse-5-1-2",
+      "parent": "5.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.2.1",
+      "group": "Economic development",
+      "title": "Absolute and relative poverty",
+      "level": "IGCSE",
+      "bite": "a2-8-2-3",
+      "parent": "5.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.2.2",
+      "group": "Economic development",
+      "title": "Causes of poverty",
+      "level": "IGCSE",
+      "bite": "ib-4-9-1",
+      "parent": "5.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.2.3",
+      "group": "Economic development",
+      "title": "Reducing poverty and redistributing income",
+      "level": "IGCSE",
+      "bite": "as-3-3-4",
+      "parent": "5.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.3.1",
+      "group": "Economic development",
+      "title": "Population growth factors",
+      "level": "IGCSE",
+      "bite": "igcse-5-3-1",
+      "parent": "5.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.3.2",
+      "group": "Economic development",
+      "title": "Population size and structure effects",
+      "level": "IGCSE",
+      "bite": "a2-11-4-1",
+      "parent": "5.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "5.4.1",
+      "group": "Economic development",
+      "title": "International differences in development",
+      "level": "IGCSE",
+      "bite": "igcse-5-4-1",
+      "parent": "5.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.1.1",
+      "group": "International trade and globalisation",
+      "title": "National specialisation",
+      "level": "IGCSE",
+      "bite": "as-6-1-1",
+      "parent": "6.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.1.2",
+      "group": "International trade and globalisation",
+      "title": "Free trade",
+      "level": "IGCSE",
+      "bite": "as-6-1-2",
+      "parent": "6.1"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.1",
+      "group": "International trade and globalisation",
+      "title": "Meaning of globalisation",
+      "level": "IGCSE",
+      "bite": "a2-11-6-1",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.2",
+      "group": "International trade and globalisation",
+      "title": "Causes and effects of globalisation",
+      "level": "IGCSE",
+      "bite": "igcse-6-2-2",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.3",
+      "group": "International trade and globalisation",
+      "title": "Multinational companies",
+      "level": "IGCSE",
+      "bite": "a2-11-5-3",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.4",
+      "group": "International trade and globalisation",
+      "title": "Trade restrictions",
+      "level": "IGCSE",
+      "bite": "as-6-2-2",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.5",
+      "group": "International trade and globalisation",
+      "title": "Reasons for protection",
+      "level": "IGCSE",
+      "bite": "as-6-2-3",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.2.6",
+      "group": "International trade and globalisation",
+      "title": "Effects of trade restrictions",
+      "level": "IGCSE",
+      "bite": "ib-4-2-1",
+      "parent": "6.2"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.3.1",
+      "group": "International trade and globalisation",
+      "title": "Meaning of exchange rate",
+      "level": "IGCSE",
+      "bite": "as-6-4-1",
+      "parent": "6.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.3.2",
+      "group": "International trade and globalisation",
+      "title": "Why currencies are traded",
+      "level": "IGCSE",
+      "bite": "igcse-6-3-2",
+      "parent": "6.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.3.3",
+      "group": "International trade and globalisation",
+      "title": "Exchange rate determination",
+      "level": "IGCSE",
+      "bite": "as-6-4-2",
+      "parent": "6.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.3.4",
+      "group": "International trade and globalisation",
+      "title": "Consequences of exchange rate changes",
+      "level": "IGCSE",
+      "bite": "as-6-4-5",
+      "parent": "6.3"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.4.1",
+      "group": "International trade and globalisation",
+      "title": "Current account structure",
+      "level": "IGCSE",
+      "bite": "as-6-3-1",
+      "parent": "6.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.4.2",
+      "group": "International trade and globalisation",
+      "title": "Causes of current account imbalances",
+      "level": "IGCSE",
+      "bite": "as-6-3-3",
+      "parent": "6.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.4.3",
+      "group": "International trade and globalisation",
+      "title": "Consequences of current account imbalances",
+      "level": "IGCSE",
+      "bite": "as-6-3-4",
+      "parent": "6.4"
+    },
+    {
+      "course": "IGCSE",
+      "code": "6.4.4",
+      "group": "International trade and globalisation",
+      "title": "Policies for current account stability",
+      "level": "IGCSE",
+      "bite": "as-6-5-2",
+      "parent": "6.4"
     }
   ],
   "stories": [
@@ -4351,7 +5369,8 @@
       "description": "He could buy a private island, a football club and the most expensive car in the world. But no matter how much money he offered, nobody could sell him a 25th hour in his day.",
       "refs": [
         "CIE:1.1.1",
-        "IB:1.1.2"
+        "IB:1.1.2",
+        "IGCSE:1.1.1"
       ],
       "art": 0,
       "minutes": 2,
@@ -4424,7 +5443,8 @@
       "title": "The £50 problem that defeated a government",
       "description": "What does a teenager buying trainers have in common with a town council spending millions? They both end up putting something back.",
       "refs": [
-        "CIE:1.1.2"
+        "CIE:1.1.2",
+        "IGCSE:1.3.2"
       ],
       "art": 1,
       "minutes": 2,
@@ -4498,7 +5518,8 @@
       "description": "Alex's ticket cost exactly £0. His brother told him he was about to lose £200.",
       "refs": [
         "CIE:1.1.3",
-        "IB:1.1.3"
+        "IB:1.1.3",
+        "IGCSE:1.3.1"
       ],
       "art": 2,
       "minutes": 2,
@@ -4572,7 +5593,8 @@
       "description": "A single truck arrives on an island. Everybody cheers. Within minutes, almost everybody is arguing.",
       "refs": [
         "CIE:1.1.4",
-        "IB:1.1.4"
+        "IB:1.1.4",
+        "IGCSE:1.1.2"
       ],
       "art": 3,
       "minutes": 2,
@@ -5014,7 +6036,8 @@
       "title": "The machine that made the factory worse",
       "description": "The factory buys an expensive machine to save time. Its workers stand around staring at it.",
       "refs": [
-        "CIE:1.3.2"
+        "CIE:1.3.2",
+        "IGCSE:1.2.2"
       ],
       "art": 9,
       "minutes": 2,
@@ -5087,7 +6110,8 @@
       "title": "Four envelopes, one loaf of bread",
       "description": "A café owner has four envelopes to fill. Everyone involved in producing lunch expects a different reward.",
       "refs": [
-        "CIE:1.3.3"
+        "CIE:1.3.3",
+        "IGCSE:1.2.1"
       ],
       "art": 10,
       "minutes": 2,
@@ -5160,7 +6184,8 @@
       "title": "The sandwich that got faster when nobody finished it",
       "description": "Three workers stop making complete sandwiches. Strangely, the sandwich shop begins serving customers faster.",
       "refs": [
-        "CIE:1.3.4"
+        "CIE:1.3.4",
+        "IGCSE:3.3.5"
       ],
       "art": 11,
       "minutes": 2,
@@ -5306,7 +6331,8 @@
       "title": "Three towns. Not enough shoes.",
       "description": "Three towns have the same problem: too few shoes. They devise three completely different answers. Which children get shoes?",
       "refs": [
-        "CIE:1.4.1"
+        "CIE:1.4.1",
+        "IGCSE:2.8.1"
       ],
       "art": 13,
       "minutes": 2,
@@ -5380,7 +6406,8 @@
       "description": "Three families want the same flat. All have a good reason to live there. Only one gets the keys.",
       "refs": [
         "CIE:1.4.2",
-        "IB:1.1.8"
+        "IB:1.1.8",
+        "IGCSE:2.8.2"
       ],
       "art": 14,
       "minutes": 2,
@@ -5453,7 +6480,8 @@
       "title": "The island that needed two impossible things",
       "description": "The island needs more boats and repaired houses. The builders can hit either target. Hitting both is a different matter.",
       "refs": [
-        "CIE:1.5.1"
+        "CIE:1.5.1",
+        "IGCSE:1.4.1"
       ],
       "art": 15,
       "minutes": 2,
@@ -5526,7 +6554,8 @@
       "title": "The carpenter who became a terrible fisherman",
       "description": "The island sends its best boatbuilders fishing. The first switch is painless. The last one is a disaster.",
       "refs": [
-        "CIE:1.5.2"
+        "CIE:1.5.2",
+        "IGCSE:1.4.3"
       ],
       "art": 16,
       "minutes": 2,
@@ -5600,7 +6629,8 @@
       "description": "One morning, the island can make more things than yesterday. Later, part of that future disappears again.",
       "refs": [
         "CIE:1.5.3",
-        "IB:1.1.7"
+        "IB:1.1.7",
+        "IGCSE:1.4.4"
       ],
       "art": 17,
       "minutes": 2,
@@ -5674,7 +6704,8 @@
       "description": "The manager sees tools gathering dust. Surely the workshop can produce anything she wants? One target still refuses to be met.",
       "refs": [
         "CIE:1.5.4",
-        "IB:1.1.6"
+        "IB:1.1.6",
+        "IGCSE:1.4.2"
       ],
       "art": 18,
       "minutes": 2,
@@ -5747,7 +6778,8 @@
       "title": "The air that came with a price tag",
       "description": "You breathe for free every day. So why can a mountain walker suddenly find himself paying for air?",
       "refs": [
-        "CIE:1.6.1"
+        "CIE:1.6.1",
+        "IGCSE:1.1.3"
       ],
       "art": 19,
       "minutes": 2,
@@ -6115,7 +7147,8 @@
       "description": "Three pupils walk into lunch. One price is displayed. Their combined appetite turns into a surprisingly useful number.",
       "refs": [
         "CIE:2.1.2",
-        "IB:2.1.4"
+        "IB:2.1.4",
+        "IGCSE:2.2.1"
       ],
       "art": 24,
       "minutes": 2,
@@ -6336,7 +7369,8 @@
       "title": "Ten seconds that made trainers priceless",
       "description": "Yesterday, the trainers sat untouched. Today, people are hunting for the very same pair. All it took was ten seconds on television.",
       "refs": [
-        "CIE:2.1.5"
+        "CIE:2.1.5",
+        "IGCSE:2.2.3"
       ],
       "art": 27,
       "minutes": 2,
@@ -6410,7 +7444,8 @@
       "description": "The bakery hasn't changed the price of its bread. Yet there are fewer loaves at every possible price. The clue is on a flour invoice.",
       "refs": [
         "CIE:2.1.6",
-        "IB:2.2.6"
+        "IB:2.2.6",
+        "IGCSE:2.3.3"
       ],
       "art": 28,
       "minutes": 2,
@@ -6631,7 +7666,8 @@
       "description": "The cinema cuts its ticket price. A spreadsheet produces a negative number. The manager is delighted.",
       "refs": [
         "CIE:2.2.2",
-        "IB:2.5.1"
+        "IB:2.5.1",
+        "IGCSE:2.6.2"
       ],
       "art": 31,
       "minutes": 2,
@@ -6696,7 +7732,66 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "The cinema cuts its ticket price. A spreadsheet produces a negative number. The manager is delighted.",
-      "artFile": "story-art/as-2-2-2.jpg"
+      "artFile": "story-art/as-2-2-2.jpg",
+      "igcseVersion": {
+        "topic": "Calculating PED",
+        "summary": {
+          "title": "Calculating PED",
+          "context": "",
+          "explanation": "PED equals percentage change in quantity demanded divided by percentage change in price. A 30% rise in quantity demanded after a 10% price fall gives −3, or magnitude 3. Demand is price elastic.",
+          "takeaway": "Compare percentage changes, not absolute changes.",
+          "followOn": "The cinema recorded a 30% rise in ticket sales divided by a 10% fall in price. The result was −3. The minus sign reflects the opposite direction of the two changes; the size tells the manager that ticket sales are quite responsive."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "What is the magnitude of PED in the cinema example?",
+            "body": "Think back to the story.",
+            "options": [
+              "3",
+              "0.3",
+              "30"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. 3.",
+              "Not quite. 3.",
+              "Not quite. 3."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "Price rises 5% and quantity demanded falls 10%. What is the magnitude of PED?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "0.5",
+              "2",
+              "5"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. 2.",
+              "Correct. 2.",
+              "Not quite. 2."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Compare percentage changes, not absolute changes."
+          }
+        ],
+        "narrative": [
+          "The cinema cuts its ticket price. A spreadsheet produces a negative number. The manager is delighted.",
+          "The cinema reduced its ticket price from £10 to £9, a fall of 10%. Ticket sales rose from 100 to 130, an increase of 30%.",
+          "The manager wanted to know how responsive customers had been. A friend suggested comparing the changes in percentages rather than pounds and tickets.",
+          "The spreadsheet divided the 30% increase by minus 10%. It displayed a negative number, but the manager was smiling."
+        ],
+        "description": "The cinema cuts its ticket price. A spreadsheet produces a negative number. The manager is delighted.",
+        "hook": "The cinema cuts its ticket price. A spreadsheet produces a negative number. The manager is delighted.",
+        "closingQuestion": "Why did a negative number make the cinema manager so happy?"
+      }
     },
     {
       "id": "as-2-2-3",
@@ -6779,7 +7874,8 @@
       "description": "Four sellers increase their prices by the same percentage. Some hardly lose customers. Others regret the decision almost immediately.",
       "refs": [
         "CIE:2.2.4",
-        "IB:2.5.2"
+        "IB:2.5.2",
+        "IGCSE:2.6.1"
       ],
       "art": 33,
       "minutes": 2,
@@ -6927,7 +8023,8 @@
       "description": "One customer abandons a purchase after a tiny price rise. Another barely notices. A third changes her shopping when her income rises.",
       "refs": [
         "CIE:2.2.6",
-        "IB:2.5.3"
+        "IB:2.5.3",
+        "IGCSE:2.6.3"
       ],
       "art": 35,
       "minutes": 2,
@@ -6992,7 +8089,66 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "One customer abandons a purchase after a tiny price rise. Another barely notices. A third changes her shopping when her income rises.",
-      "artFile": "story-art/as-2-2-6.jpg"
+      "artFile": "story-art/as-2-2-6.jpg",
+      "igcseVersion": {
+        "topic": "Determinants of PED",
+        "summary": {
+          "title": "Determinants of PED",
+          "context": "",
+          "explanation": "Demand tends to be more price elastic when there are close substitutes, the good is less essential, it takes a large share of income, or consumers have longer to adjust.",
+          "takeaway": "Alternatives, necessity, budget share and time matter.",
+          "followOn": "A customer with plenty of alternatives can easily switch; someone who urgently needs medicine may have few choices. A sofa buyer can delay the purchase and compare prices. The different circumstances explain the different reactions."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Which shopper is likely to respond most to a price rise?",
+            "body": "Think back to the story.",
+            "options": [
+              "The shopper with many close substitutes",
+              "The shopper who urgently needs a medicine",
+              "All consumers respond identically"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. The shopper with many close substitutes.",
+              "Not quite. The shopper with many close substitutes.",
+              "Not quite. The shopper with many close substitutes."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "Why might petrol demand become more responsive over time?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "The price cannot change",
+              "People have more time to change transport habits",
+              "People never adjust to prices"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. People have more time to change transport habits.",
+              "Correct. People have more time to change transport habits.",
+              "Not quite. People have more time to change transport habits."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Alternatives, necessity, budget share and time matter."
+          }
+        ],
+        "narrative": [
+          "One customer abandons a purchase after a tiny price rise. Another barely notices. A third waits weeks before deciding.",
+          "One shopper keeps buying a necessary medicine despite a price rise; another switches between similar cereals easily.",
+          "A third delays buying an expensive sofa until she can compare prices. A commuter continues buying fuel today but may look for a new bus route next month.",
+          "The shoppers compare receipts over lunch. Their different alternatives, needs and circumstances help explain their different choices."
+        ],
+        "description": "One customer abandons a purchase after a tiny price rise. Another barely notices. A third waits weeks before deciding.",
+        "hook": "One customer abandons a purchase after a tiny price rise. Another barely notices. A third waits weeks before deciding.",
+        "closingQuestion": "Why do customers react so differently to similar price rises?"
+      }
     },
     {
       "id": "as-2-2-7",
@@ -7000,7 +8156,8 @@
       "title": "The cinema that made more money by charging less",
       "description": "Ticket prices fall. The cinema owner expects a smaller takings figure. Instead, she opens the till and discovers more money.",
       "refs": [
-        "CIE:2.2.7"
+        "CIE:2.2.7",
+        "IGCSE:2.6.4"
       ],
       "art": 36,
       "minutes": 2,
@@ -7074,7 +8231,8 @@
       "description": "The manager thinks an extra pound per coffee means more money. The calculations suggest that one innocent price change might hurt several products.",
       "refs": [
         "CIE:2.2.8",
-        "IB:2.5.6"
+        "IB:2.5.6",
+        "IGCSE:2.6.5"
       ],
       "art": 37,
       "minutes": 2,
@@ -7139,7 +8297,66 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "The manager thinks an extra pound per coffee means more money. The calculations suggest that one innocent price change might hurt several products.",
-      "artFile": "story-art/as-2-2-8.jpg"
+      "artFile": "story-art/as-2-2-8.jpg",
+      "igcseVersion": {
+        "topic": "Significance of PED",
+        "summary": {
+          "title": "Significance of PED",
+          "context": "",
+          "explanation": "Knowing the responsiveness of demand helps firms predict how price changes affect revenue and helps governments judge how taxes may affect spending and behaviour. The result depends on how much quantity responds.",
+          "takeaway": "A higher price need not increase total revenue.",
+          "followOn": "The café has many nearby rivals. Its quantity sold could fall proportionately more than its price rises. By estimating the size of customer reactions, the café can make a better pricing decision."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why might the café avoid increasing its price?",
+            "body": "Think back to the story.",
+            "options": [
+              "Customers could switch and revenue could fall",
+              "Higher prices always increase revenue",
+              "Customers cannot switch"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Customers could switch and revenue could fall.",
+              "Not quite. Customers could switch and revenue could fall.",
+              "Not quite. Customers could switch and revenue could fall."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "If price rises and demand is price inelastic, total revenue generally does what?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "Falls to zero",
+              "Rises",
+              "Never changes"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Rises.",
+              "Correct. Rises.",
+              "Not quite. Rises."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "A higher price need not increase total revenue."
+          }
+        ],
+        "narrative": [
+          "The manager thinks an extra pound per coffee means more money. The till may tell a different story.",
+          "A café owner knows customers readily switch to nearby cafés when coffee becomes expensive.",
+          "She sells 100 coffees at £3 each. She considers charging £4, but her assistant predicts she would sell only 60 coffees.",
+          "The manager writes down the two possible totals: £300 and £240. She is surprised by the result."
+        ],
+        "description": "The manager thinks an extra pound per coffee means more money. The till may tell a different story.",
+        "hook": "The manager thinks an extra pound per coffee means more money. The till may tell a different story.",
+        "closingQuestion": "How could charging more for every coffee leave the café with less money?"
+      }
     },
     {
       "id": "as-2-3-1",
@@ -7148,7 +8365,8 @@
       "description": "Guests offer more money to stay at a fully booked hotel. The manager still has to send them away. Why can't higher prices summon extra rooms?",
       "refs": [
         "CIE:2.3.1",
-        "IB:2.6.1"
+        "IB:2.6.1",
+        "IGCSE:2.7.1"
       ],
       "art": 38,
       "minutes": 2,
@@ -7222,7 +8440,8 @@
       "description": "A florist and a muffin seller both receive a ten per cent price rise. One can respond four times as strongly as the other.",
       "refs": [
         "CIE:2.3.2",
-        "IB:2.6.2"
+        "IB:2.6.2",
+        "IGCSE:2.7.2"
       ],
       "art": 39,
       "minutes": 2,
@@ -7370,7 +8589,8 @@
       "description": "Customers offer the farmer more money. The furniture maker can respond immediately. The strawberries refuse to listen.",
       "refs": [
         "CIE:2.3.4",
-        "IB:2.6.4"
+        "IB:2.6.4",
+        "IGCSE:2.7.3"
       ],
       "art": 41,
       "minutes": 2,
@@ -7517,7 +8737,8 @@
       "description": "The mango sellers arrive expecting a good day. By lunchtime, fruit is piling up and their original price is looking ridiculous.",
       "refs": [
         "CIE:2.4.1",
-        "IB:2.3.1"
+        "IB:2.3.1",
+        "IGCSE:2.4.2"
       ],
       "art": 43,
       "minutes": 2,
@@ -7591,7 +8812,8 @@
       "description": "Most fishermen want a boat full of fish. This one is actually relieved when his nets come back nearly empty.",
       "refs": [
         "CIE:2.4.2",
-        "IB:2.3.2"
+        "IB:2.3.2",
+        "IGCSE:2.5.1"
       ],
       "art": 44,
       "minutes": 2,
@@ -7664,7 +8886,8 @@
       "title": "The coffee price rise that reached the tea shop",
       "description": "One café raises its coffee price. Businesses that don't even sell coffee start receiving different orders. How far can one price travel?",
       "refs": [
-        "CIE:2.4.3"
+        "CIE:2.4.3",
+        "IGCSE:2.5.2"
       ],
       "art": 45,
       "minutes": 2,
@@ -7738,7 +8961,8 @@
       "description": "A market sends a message to thousands of people. No emails, signs or instructions are needed. Just a number.",
       "refs": [
         "CIE:2.4.4",
-        "IB:2.3.3"
+        "IB:2.3.3",
+        "IGCSE:2.4.1"
       ],
       "art": 46,
       "minutes": 2,
@@ -8992,7 +10216,8 @@
       "description": "Two families shop in the same city. The amount of money available to them makes their choices look like entirely different worlds.",
       "refs": [
         "CIE:3.3.4",
-        "IB:3.4.9"
+        "IB:3.4.9",
+        "IGCSE:5.2.3"
       ],
       "art": 63,
       "minutes": 2,
@@ -10461,7 +11686,8 @@
       "title": "The bakery that got bigger without getting richer",
       "description": "More bread comes out of the oven than last year. The owner looks at the cash and isn't nearly as impressed.",
       "refs": [
-        "CIE:4.4.1"
+        "CIE:4.4.1",
+        "IGCSE:4.5.1"
       ],
       "art": 83,
       "minutes": 2,
@@ -10535,7 +11761,8 @@
       "description": "One country adds more pounds of output. Another adds fewer pounds and claims it grew faster. Both may be right.",
       "refs": [
         "CIE:4.4.2",
-        "IB:3.3.2"
+        "IB:3.3.2",
+        "IGCSE:4.5.2"
       ],
       "art": 84,
       "minutes": 2,
@@ -10756,7 +11983,8 @@
       "description": "A new road brings business and visitors. The village celebrates. Then some of the villagers begin asking whether they were better off before.",
       "refs": [
         "CIE:4.4.5",
-        "IB:3.3.3"
+        "IB:3.3.3",
+        "IGCSE:4.5.3"
       ],
       "art": 87,
       "minutes": 2,
@@ -10829,7 +12057,8 @@
       "title": "Three people without jobs. Only one makes the list.",
       "description": "Three neighbours have no paid job. The official jobseeker figures count just one of them. Is the statistician cheating?",
       "refs": [
-        "CIE:4.5.1"
+        "CIE:4.5.1",
+        "IGCSE:4.6.1"
       ],
       "art": 88,
       "minutes": 2,
@@ -10903,7 +12132,8 @@
       "description": "The headline says fewer people are out of work and looking. A job centre says some stopped looking. How can both be true?",
       "refs": [
         "CIE:4.5.2",
-        "IB:3.3.4"
+        "IB:3.3.4",
+        "IGCSE:4.6.2"
       ],
       "art": 89,
       "minutes": 2,
@@ -10977,7 +12207,8 @@
       "description": "Five people stand outside the same employment office. One solution might help one of them, but do absolutely nothing for another.",
       "refs": [
         "CIE:4.5.3",
-        "IB:3.3.5"
+        "IB:3.3.5",
+        "IGCSE:4.6.3"
       ],
       "art": 90,
       "minutes": 2,
@@ -11050,7 +12281,8 @@
       "description": "A factory closes. Across town a café loses customers, and the tax office loses revenue. Why does losing one job reach so many strangers?",
       "refs": [
         "CIE:4.5.4",
-        "IB:3.3.7"
+        "IB:3.3.7",
+        "IGCSE:4.6.4"
       ],
       "art": 91,
       "minutes": 2,
@@ -11124,7 +12356,8 @@
       "description": "The news is good: prices are rising more slowly. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
       "refs": [
         "CIE:4.6.1",
-        "IB:3.3.8"
+        "IB:3.3.8",
+        "IGCSE:4.7.1"
       ],
       "art": 92,
       "minutes": 2,
@@ -11198,7 +12431,8 @@
       "description": "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose rate of price increases is it?",
       "refs": [
         "CIE:4.6.2",
-        "IB:3.3.9"
+        "IB:3.3.9",
+        "IGCSE:4.7.2"
       ],
       "art": 93,
       "minutes": 2,
@@ -11345,7 +12579,8 @@
       "description": "Two countries report exactly the same price rise. One is buying too much; the other is struggling to produce enough. Should they take the same medicine?",
       "refs": [
         "CIE:4.6.4",
-        "IB:3.3.11"
+        "IB:3.3.11",
+        "IGCSE:4.7.3"
       ],
       "art": 95,
       "minutes": 2,
@@ -11410,7 +12645,57 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "Two countries report exactly the same price rise. One is buying too much; the other is struggling to produce enough. Should they take the same medicine?",
-      "artFile": "story-art/as-4-6-4.jpg"
+      "artFile": "story-art/as-4-6-4.jpg",
+      "igcseVersion": {
+        "topic": "Causes of inflation",
+        "summary": {
+          "title": "Causes of inflation",
+          "context": "",
+          "explanation": "Demand-pull inflation occurs when total spending grows faster than the economy’s ability to produce. Cost-push inflation occurs when production costs rise and firms pass them into prices.",
+          "takeaway": "Similar price rises can have very different causes.",
+          "followOn": "The first economy had more spending pressing against its production capacity. The second faced higher costs that firms passed into selling prices, even though demand was weaker."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "What can cause cost-push inflation?",
+            "body": "Think back to the story.",
+            "options": [
+              "Higher fuel and production costs",
+              "Lower costs for all firms",
+              "Less spending alone"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Higher fuel and production costs.",
+              "Not quite. Higher fuel and production costs.",
+              "Not quite. Higher fuel and production costs."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "What may cause demand-pull inflation?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "A fall in demand",
+              "A surge in spending when output cannot keep up",
+              "A fall in production costs"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. A surge in spending when output cannot keep up.",
+              "Correct. A surge in spending when output cannot keep up.",
+              "Not quite. A surge in spending when output cannot keep up."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Similar price rises can have very different causes."
+          }
+        ]
+      }
     },
     {
       "id": "as-4-6-5",
@@ -11419,7 +12704,8 @@
       "description": "Prices rise at the same rate for everyone. A saver complains. A borrower might benefit. How can the same event produce opposite winners?",
       "refs": [
         "CIE:4.6.5",
-        "IB:3.3.12"
+        "IB:3.3.12",
+        "IGCSE:4.7.4"
       ],
       "art": 96,
       "minutes": 2,
@@ -11493,7 +12779,8 @@
       "description": "The mayor wants cheap living, jobs and more growth. Each promise sounds wonderful. Fulfilling all three could be much harder than making them.",
       "refs": [
         "CIE:5.1.1",
-        "IB:3.5.2"
+        "IB:3.5.2",
+        "IGCSE:4.1.1"
       ],
       "art": 97,
       "minutes": 2,
@@ -11567,7 +12854,8 @@
       "description": "A finance minister opens the country's enormous notebook. What is going into it, and what will be left after the bills are paid?",
       "refs": [
         "CIE:5.2.1",
-        "IB:3.6.1"
+        "IB:3.6.1",
+        "IGCSE:4.2.2"
       ],
       "art": 98,
       "minutes": 2,
@@ -11639,7 +12927,8 @@
       "title": "The missing £10 billion",
       "description": "Two governments set out their plans. One ends the year with money left over. The other is £10 billion short. Where will it find it?",
       "refs": [
-        "CIE:5.2.2"
+        "CIE:5.2.2",
+        "IGCSE:4.2.1"
       ],
       "art": 99,
       "minutes": 2,
@@ -11786,7 +13075,8 @@
       "title": "The government charge you never saw on your payslip",
       "description": "A worker sees a tax deduction on payday. A coffee drinker pays a different tax without ever seeing a payslip. Who bears the burden?",
       "refs": [
-        "CIE:5.2.4"
+        "CIE:5.2.4",
+        "IGCSE:4.2.3"
       ],
       "art": 101,
       "minutes": 2,
@@ -11859,7 +13149,8 @@
       "title": "The two invoices that weren't the same",
       "description": "A school receives two invoices. One keeps it open today. The other might improve what it can do for years. The accountant refuses to put them in the same column.",
       "refs": [
-        "CIE:5.2.5"
+        "CIE:5.2.5",
+        "IGCSE:4.2.5"
       ],
       "art": 102,
       "minutes": 2,
@@ -11933,7 +13224,8 @@
       "description": "Both governments want a healthier economy. One presses the accelerator by changing its budget. The other deliberately hits the brake.",
       "refs": [
         "CIE:5.2.6",
-        "IB:3.6.2"
+        "IB:3.6.2",
+        "IGCSE:4.2.4"
       ],
       "art": 103,
       "minutes": 2,
@@ -12007,7 +13299,8 @@
       "description": "Building a road employs workers. Those workers go shopping. In a very busy town, however, the road may create quite a different result.",
       "refs": [
         "CIE:5.2.7",
-        "IB:3.6.3"
+        "IB:3.6.3",
+        "IGCSE:4.2.6"
       ],
       "art": 104,
       "minutes": 2,
@@ -12072,7 +13365,57 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "Building a road employs workers. Those workers go shopping. In a very busy town, however, the road may create quite a different result.",
-      "artFile": "story-art/as-5-2-7.jpg"
+      "artFile": "story-art/as-5-2-7.jpg",
+      "igcseVersion": {
+        "topic": "Effects of fiscal policy",
+        "summary": {
+          "title": "Effects of fiscal policy",
+          "context": "",
+          "explanation": "Higher government spending or lower taxes can increase total spending, output and jobs. If the economy has little spare capacity, prices may rise instead. Lower spending or higher taxes can reduce inflationary pressure but also slow activity.",
+          "takeaway": "The effect depends on how much capacity the economy has.",
+          "followOn": "A new road increases purchases from construction firms and workers. With idle resources it may raise output substantially; when capacity is stretched, more of the additional spending may push up prices."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why might the road create more jobs during a downturn?",
+            "body": "Think back to the story.",
+            "options": [
+              "Construction firms have spare workers and equipment",
+              "All workers were already fully occupied",
+              "Taxes always increase instantly"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Construction firms have spare workers and equipment.",
+              "Not quite. Construction firms have spare workers and equipment.",
+              "Not quite. Construction firms have spare workers and equipment."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "If taxes rise, what may happen to household spending, other things equal?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "It always doubles",
+              "It falls",
+              "It cannot change"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. It falls.",
+              "Correct. It falls.",
+              "Not quite. It falls."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "The effect depends on how much capacity the economy has."
+          }
+        ]
+      }
     },
     {
       "id": "as-5-3-1",
@@ -12081,7 +13424,8 @@
       "description": "No new laws. No change in tax. One message from a central bank, and families begin changing their plans for mortgages and purchases.",
       "refs": [
         "CIE:5.3.1",
-        "IB:3.5.1"
+        "IB:3.5.1",
+        "IGCSE:4.3.1"
       ],
       "art": 105,
       "minutes": 2,
@@ -12155,7 +13499,8 @@
       "description": "A business needs a loan. Its bank changes the conditions even though a single interest rate is not the only thing that matters.",
       "refs": [
         "CIE:5.3.2",
-        "IB:3.5.3"
+        "IB:3.5.3",
+        "IGCSE:4.3.2"
       ],
       "art": 106,
       "minutes": 2,
@@ -12302,7 +13647,8 @@
       "description": "A family has chosen the perfect house. Then the bank changes its rates. A builder, estate agent and furniture shop all lose an order.",
       "refs": [
         "CIE:5.3.4",
-        "IB:3.5.6"
+        "IB:3.5.6",
+        "IGCSE:4.3.3"
       ],
       "art": 108,
       "minutes": 2,
@@ -12367,7 +13713,57 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "A family has chosen the perfect house. Then the bank changes its rates. A builder, estate agent and furniture shop all lose an order.",
-      "artFile": "story-art/as-5-3-4.jpg"
+      "artFile": "story-art/as-5-3-4.jpg",
+      "igcseVersion": {
+        "topic": "Effects of monetary policy",
+        "summary": {
+          "title": "Effects of monetary policy",
+          "context": "",
+          "explanation": "Higher interest rates can reduce borrowing, consumption and investment, easing inflation but potentially reducing growth and employment. Lower rates may encourage spending and growth, with risks of higher inflation.",
+          "takeaway": "Interest-rate changes affect spending across the economy.",
+          "followOn": "Dearer loans may persuade households to postpone purchases and firms to delay investment. With less planned spending, production and employment may weaken and price pressures may ease."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why did the family postpone buying a house?",
+            "body": "Think back to the story.",
+            "options": [
+              "Borrowing became more expensive",
+              "Their house became physically smaller",
+              "The central bank built houses"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Borrowing became more expensive.",
+              "Not quite. Borrowing became more expensive.",
+              "Not quite. Borrowing became more expensive."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "If interest rates fall, what may happen to business investment?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "It must fall",
+              "It rises",
+              "It always remains unchanged"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. It rises.",
+              "Correct. It rises.",
+              "Not quite. It rises."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Interest-rate changes affect spending across the economy."
+          }
+        ]
+      }
     },
     {
       "id": "as-5-4-1",
@@ -12375,7 +13771,8 @@
       "title": "The advertising campaign a factory desperately didn't need",
       "description": "The factory's machines are jammed and its order book is full. A clever marketing campaign would only make the manager's problem worse.",
       "refs": [
-        "CIE:5.4.1"
+        "CIE:5.4.1",
+        "IGCSE:4.4.1"
       ],
       "art": 109,
       "minutes": 2,
@@ -12440,7 +13837,57 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "The factory's machines are jammed and its order book is full. A clever marketing campaign would only make the manager's problem worse.",
-      "artFile": "story-art/as-5-4-1.jpg"
+      "artFile": "story-art/as-5-4-1.jpg",
+      "igcseVersion": {
+        "topic": "Supply-side policy",
+        "summary": {
+          "title": "Supply-side policy",
+          "context": "",
+          "explanation": "Supply-side policies aim to increase productive capacity and efficiency, for example through education, training, infrastructure and investment incentives. They can improve growth and competitiveness over time.",
+          "takeaway": "Improve the economy’s ability to produce rather than simply raising spending.",
+          "followOn": "The factory already had customers waiting; attracting even more would not solve its inability to produce enough. Better equipment, skills or processes could raise the amount it can supply."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why would better equipment help a busy factory?",
+            "body": "Think back to the story.",
+            "options": [
+              "It can increase output capacity",
+              "It guarantees fewer customers",
+              "It removes all costs"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. It can increase output capacity.",
+              "Not quite. It can increase output capacity.",
+              "Not quite. It can increase output capacity."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "Which is an example of a supply-side policy?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "A ban on all training",
+              "Investment in worker training",
+              "A fall in productive capacity"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Investment in worker training.",
+              "Correct. Investment in worker training.",
+              "Not quite. Investment in worker training."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Improve the economy’s ability to produce rather than simply raising spending."
+          }
+        ]
+      }
     },
     {
       "id": "as-5-4-2",
@@ -12449,7 +13896,8 @@
       "description": "The clock still ticks sixty minutes. Workers now produce twice as much in that hour. What can the town do with that change?",
       "refs": [
         "CIE:5.4.2",
-        "IB:3.7.1"
+        "IB:3.7.1",
+        "IGCSE:4.4.3"
       ],
       "art": 110,
       "minutes": 2,
@@ -12523,7 +13971,8 @@
       "description": "A bridge looks like transport. A school looks like education. An invention looks like technology. Why might an economist put them in one policy plan?",
       "refs": [
         "CIE:5.4.3",
-        "IB:3.7.2"
+        "IB:3.7.2",
+        "IGCSE:4.4.2"
       ],
       "art": 111,
       "minutes": 2,
@@ -12671,7 +14120,8 @@
       "description": "A surgeon mows a lawn faster than a professional gardener. Yet she pays the gardener to do it more slowly. Is she wasting money?",
       "refs": [
         "CIE:6.1.1",
-        "IB:4.1.2"
+        "IB:4.1.2",
+        "IGCSE:6.1.1"
       ],
       "art": 113,
       "minutes": 2,
@@ -12745,7 +14195,8 @@
       "description": "Two islands trade dinner ingredients. Afterwards, both can enjoy combinations of food that neither could have produced alone.",
       "refs": [
         "CIE:6.1.2",
-        "IB:4.1.1"
+        "IB:4.1.1",
+        "IGCSE:6.1.2"
       ],
       "art": 114,
       "minutes": 2,
@@ -13039,7 +14490,8 @@
       "title": "The border with five different barriers",
       "description": "A lorry pays extra to enter. Another waits. Another can't enter at all. A domestic exporter gets help, and another shipment drowns in paperwork.",
       "refs": [
-        "CIE:6.2.2"
+        "CIE:6.2.2",
+        "IGCSE:6.2.4"
       ],
       "art": 118,
       "minutes": 2,
@@ -13113,7 +14565,8 @@
       "description": "A new factory is more expensive than its foreign rivals. It asks its government to give it five years of special treatment. Should customers pay for that chance?",
       "refs": [
         "CIE:6.2.3",
-        "IB:4.3.1"
+        "IB:4.3.1",
+        "IGCSE:6.2.5"
       ],
       "art": 119,
       "minutes": 2,
@@ -13186,7 +14639,8 @@
       "title": "Four ways money can arrive from abroad",
       "description": "A shop sells goods overseas. A tourist visits, a citizen receives a dividend, and a relative sends money. Only one of these looks like a container full of exports.",
       "refs": [
-        "CIE:6.3.1"
+        "CIE:6.3.1",
+        "IGCSE:6.4.1"
       ],
       "art": 120,
       "minutes": 2,
@@ -13333,7 +14787,8 @@
       "description": "The country's shops fill with overseas products. Its factories sell abroad too, but not nearly fast enough. Someone has to finance the gap.",
       "refs": [
         "CIE:6.3.3",
-        "IB:4.6.3"
+        "IB:4.6.3",
+        "IGCSE:6.4.2"
       ],
       "art": 122,
       "minutes": 2,
@@ -13407,7 +14862,8 @@
       "description": "Two countries buy more from abroad than they earn there. One borrows to invest, one may simply be covering today's purchases. Which should worry you?",
       "refs": [
         "CIE:6.3.4",
-        "IB:4.6.4"
+        "IB:4.6.4",
+        "IGCSE:6.4.3"
       ],
       "art": 123,
       "minutes": 2,
@@ -13480,7 +14936,8 @@
       "title": "How £100 became $125 without making you richer",
       "description": "The exchange booth hands over 125 dollars for £100. You've got a bigger number of notes. Have you actually gained anything?",
       "refs": [
-        "CIE:6.4.1"
+        "CIE:6.4.1",
+        "IGCSE:6.3.1"
       ],
       "art": 124,
       "minutes": 2,
@@ -13554,7 +15011,8 @@
       "description": "A market has buyers and sellers of pounds. Nobody is shopping for trainers or bread. Money itself is being bought and sold.",
       "refs": [
         "CIE:6.4.2",
-        "IB:4.5.1"
+        "IB:4.5.1",
+        "IGCSE:6.3.3"
       ],
       "art": 125,
       "minutes": 2,
@@ -13775,7 +15233,8 @@
       "description": "The pound gets weaker. A British factory celebrates overseas orders, then opens its invoice for imported materials. Why is it suddenly less delighted?",
       "refs": [
         "CIE:6.4.5",
-        "IB:4.5.3"
+        "IB:4.5.3",
+        "IGCSE:6.3.4"
       ],
       "art": 128,
       "minutes": 2,
@@ -13840,7 +15299,57 @@
         "IB": "Explain the concept using a different example of your own."
       },
       "hook": "The pound gets weaker. A British factory celebrates overseas orders, then opens its invoice for imported materials. Why is it suddenly less delighted?",
-      "artFile": "story-art/as-6-4-5.jpg"
+      "artFile": "story-art/as-6-4-5.jpg",
+      "igcseVersion": {
+        "topic": "Effects of exchange rate changes",
+        "summary": {
+          "title": "Effects of exchange rate changes",
+          "context": "",
+          "explanation": "A depreciation makes exports cheaper to foreign buyers and imports more expensive in domestic currency, other things equal. Export sales may increase, but costs of imported inputs and inflation may rise. Appreciation tends to have opposite effects.",
+          "takeaway": "A weaker currency can help exporters while hurting importers.",
+          "followOn": "A weaker pound can make British goods cheaper to foreign buyers, encouraging exports. At the same time imported materials cost more in pounds, raising costs for some domestic producers."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why was the factory unhappy about its new fuel bill?",
+            "body": "Think back to the story.",
+            "options": [
+              "Imported fuel cost more in pounds",
+              "Fuel was free",
+              "The pound became stronger"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Imported fuel cost more in pounds.",
+              "Not quite. Imported fuel cost more in pounds.",
+              "Not quite. Imported fuel cost more in pounds."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "What usually happens to the domestic price of imports when a currency appreciates?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "It must rise",
+              "It falls",
+              "It cannot ever change"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. It falls.",
+              "Correct. It falls.",
+              "Not quite. It falls."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "A weaker currency can help exporters while hurting importers."
+          }
+        ]
+      }
     },
     {
       "id": "as-6-5-1",
@@ -13921,7 +15430,8 @@
       "title": "Four ministers. One problem. Four opposite instincts.",
       "description": "A government wants to reduce a shortfall in its overseas receipts compared with payments. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
       "refs": [
-        "CIE:6.5.2"
+        "CIE:6.5.2",
+        "IGCSE:6.4.4"
       ],
       "art": 130,
       "minutes": 2,
@@ -14951,7 +16461,8 @@
       "description": "A passenger pays for a taxi and gets a brilliant bargain. Two people who never got into the taxi end up paying a price of their own.",
       "refs": [
         "CIE:7.3.5",
-        "IB:2.8.1"
+        "IB:2.8.1",
+        "IGCSE:2.9.1"
       ],
       "art": 144,
       "minutes": 2,
@@ -15024,7 +16535,8 @@
       "title": "The siren everybody wanted but nobody bought",
       "description": "The whole town agrees it needs a flood warning siren. The donation envelope returns empty. Nobody wants to be the person who pays.",
       "refs": [
-        "CIE:7.3.6"
+        "CIE:7.3.6",
+        "IGCSE:2.9.3"
       ],
       "art": 145,
       "minutes": 2,
@@ -15098,7 +16610,8 @@
       "description": "A workshop makes an £8 shirt. On another farm, someone pays £3 for something they didn't ask for. What connects the bills?",
       "refs": [
         "CIE:7.4.1",
-        "IB:2.8.2"
+        "IB:2.8.2",
+        "IGCSE:2.9.2"
       ],
       "art": 146,
       "minutes": 2,
@@ -15163,7 +16676,58 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "A workshop makes an £8 shirt. On another farm, someone pays £3 for something they didn't ask for. What connects the bills?",
-      "artFile": "story-art/a2-7-4-1.jpg"
+      "artFile": "story-art/a2-7-4-1.jpg",
+      "igcseVersion": {
+        "topic": "Private, external and social costs",
+        "summary": {
+          "title": "Private, external and social costs",
+          "context": "",
+          "explanation": "Private costs are paid by the decision-maker. External costs fall on others. Social cost equals private cost plus external cost; social benefit similarly includes private and external benefits.",
+          "takeaway": "Include costs and benefits that fall on third parties.",
+          "followOn": "The workshop spends £8 making the shirt, and downstream farmers bear another £3 in damage. Adding both costs gives £11 for the extra shirt, regardless of whose receipt records them."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "What is the social cost of making the shirt?",
+            "body": "Think back to the story.",
+            "options": [
+              "£11",
+              "£8",
+              "£3"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. £11.",
+              "Not quite. £11.",
+              "Not quite. £11."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "A firm pays £20 to make a product and causes £5 of damage to neighbours. What is social cost?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "£20",
+              "£25",
+              "£5"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. £25.",
+              "Correct. £25.",
+              "Not quite. £25."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Include costs and benefits that fall on third parties."
+          }
+        ],
+        "closingQuestion": "Why did the £8 shirt really cost society £11?"
+      }
     },
     {
       "id": "a2-7-4-2",
@@ -15392,7 +16956,8 @@
       "description": "The concert makes money and the manager celebrates. A nurse across the road is exhausted, and when all the consequences are counted the night may not look so successful.",
       "refs": [
         "CIE:7.4.5",
-        "IB:2.8.6"
+        "IB:2.8.6",
+        "IGCSE:2.9.4"
       ],
       "art": 150,
       "minutes": 2,
@@ -15457,7 +17022,57 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "The concert makes money and the manager celebrates. A nurse across the road is exhausted, and when all the consequences are counted the night may not look so successful.",
-      "artFile": "story-art/a2-7-4-5.jpg"
+      "artFile": "story-art/a2-7-4-5.jpg",
+      "igcseVersion": {
+        "topic": "Consequences of market failure",
+        "summary": {
+          "title": "Consequences of market failure",
+          "context": "",
+          "explanation": "Market failure can lead to too much production of goods with external costs and too little production of goods with external benefits. In this case the event imposes a loss on society despite private profit.",
+          "takeaway": "Private profit does not guarantee a benefit to society.",
+          "followOn": "The final group of tickets provides £500 of benefit but costs society £700 once the effects on outsiders are included. Although the promoter may profit, the extra event creates a £200 net loss."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why was the concert not necessarily good for society?",
+            "body": "Think back to the story.",
+            "options": [
+              "Costs to outsiders exceeded the net private benefit",
+              "No tickets were sold",
+              "The owner did not receive money"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Costs to outsiders exceeded the net private benefit.",
+              "Not quite. Costs to outsiders exceeded the net private benefit.",
+              "Not quite. Costs to outsiders exceeded the net private benefit."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "If factories cause pollution that is not reflected in prices, what can happen?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "Pollution always disappears",
+              "Too much polluting output is produced",
+              "All consumers stop buying"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Too much polluting output is produced.",
+              "Correct. Too much polluting output is produced.",
+              "Not quite. Too much polluting output is produced."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Private profit does not guarantee a benefit to society."
+          }
+        ]
+      }
     },
     {
       "id": "a2-7-4-6",
@@ -15688,7 +17303,8 @@
       "description": "The café shuts for a day. Not a single sandwich is made. Yet a £100 bill still arrives.",
       "refs": [
         "CIE:7.5.2",
-        "IB:2.2.3"
+        "IB:2.2.3",
+        "IGCSE:3.6.1"
       ],
       "art": 154,
       "minutes": 2,
@@ -15753,7 +17369,57 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "The café shuts for a day. Not a single sandwich is made. Yet a £100 bill still arrives.",
-      "artFile": "story-art/a2-7-5-2.jpg"
+      "artFile": "story-art/a2-7-5-2.jpg",
+      "igcseVersion": {
+        "topic": "Costs of production",
+        "summary": {
+          "title": "Costs of production",
+          "context": "",
+          "explanation": "Fixed costs remain unchanged as output varies in the short run; variable costs change with output. Total cost = fixed cost + variable cost. Average fixed, variable and total costs are their totals divided by output.",
+          "takeaway": "Even when output is zero, some costs remain.",
+          "followOn": "The sandwich business still owed £100 in rent even though it made nothing that day. The cost of using the premises did not disappear just because output was zero."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Which is a fixed cost in the story?",
+            "body": "Think back to the story.",
+            "options": [
+              "Rent",
+              "Ingredients for each sandwich",
+              "Packaging for each sandwich"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Rent.",
+              "Not quite. Rent.",
+              "Not quite. Rent."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "Which cost is likely to rise when more sandwiches are produced?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "Daily rent",
+              "Ingredients",
+              "Both must stay the same"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Ingredients.",
+              "Correct. Ingredients.",
+              "Not quite. Ingredients."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Even when output is zero, some costs remain."
+          }
+        ]
+      }
     },
     {
       "id": "a2-7-5-3",
@@ -16054,7 +17720,8 @@
       "title": "The meeting to arrange a meeting",
       "description": "The company is ten thousand times more complicated than it used to be. A simple question now travels through several managers before anyone answers. Could getting bigger make it worse?",
       "refs": [
-        "CIE:7.5.7"
+        "CIE:7.5.7",
+        "IGCSE:3.4.3"
       ],
       "art": 159,
       "minutes": 2,
@@ -16119,7 +17786,57 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "The company is ten thousand times more complicated than it used to be. A simple question now travels through several managers before anyone answers. Could getting bigger make it worse?",
-      "artFile": "story-art/a2-7-5-7.jpg"
+      "artFile": "story-art/a2-7-5-7.jpg",
+      "igcseVersion": {
+        "topic": "Economies and diseconomies of scale",
+        "summary": {
+          "title": "Economies and diseconomies of scale",
+          "context": "",
+          "explanation": "As output grows, average costs may fall through bulk buying, specialisation and better use of machinery (economies of scale). Beyond some point, coordination problems and congestion may raise average costs (diseconomies of scale).",
+          "takeaway": "Getting bigger can reduce or increase unit costs.",
+          "followOn": "A growing firm may have more management layers, slower communication and delivery congestion. These complications can outweigh earlier cost savings and raise the cost per unit."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why did the huge company become more expensive per order?",
+            "body": "Think back to the story.",
+            "options": [
+              "Communication and congestion problems",
+              "It always had lower average costs",
+              "Its name changed"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. Communication and congestion problems.",
+              "Not quite. Communication and congestion problems.",
+              "Not quite. Communication and congestion problems."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "A factory buys materials more cheaply in bulk. What is the likely result?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "Higher average costs necessarily",
+              "Lower average costs",
+              "No change to costs necessarily"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Lower average costs.",
+              "Correct. Lower average costs.",
+              "Not quite. Lower average costs."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Getting bigger can reduce or increase unit costs."
+          }
+        ]
+      }
     },
     {
       "id": "a2-7-5-8",
@@ -16127,7 +17844,8 @@
       "title": "The £9.60 jacket that only earned £6",
       "description": "The tenth jacket sells for £9.60. At the end of the day the till has increased by just £6. Nobody pocketed the difference.",
       "refs": [
-        "CIE:7.5.8"
+        "CIE:7.5.8",
+        "IGCSE:3.6.3"
       ],
       "art": 160,
       "minutes": 2,
@@ -16192,7 +17910,58 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "The tenth jacket sells for £9.60. At the end of the day the till has increased by just £6. Nobody pocketed the difference.",
-      "artFile": "story-art/a2-7-5-8.jpg"
+      "artFile": "story-art/a2-7-5-8.jpg",
+      "igcseVersion": {
+        "topic": "Total and average revenue",
+        "summary": {
+          "title": "Total and average revenue",
+          "context": "",
+          "explanation": "Total revenue is the money received from sales. When every unit sells at the same price, TR = price × quantity and AR = TR ÷ quantity. Revenue is not the same as profit.",
+          "takeaway": "Revenue measures receipts before deducting costs.",
+          "followOn": "Nine jackets brought in £90 and ten brought in £96. The tenth jacket's extra revenue is only £6 because lowering the price also reduced receipts on the earlier nine sales."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "What was total revenue from selling ten jackets?",
+            "body": "Think back to the story.",
+            "options": [
+              "£96",
+              "£9.60",
+              "£6"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. £96.",
+              "Not quite. £96.",
+              "Not quite. £96."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "A stall sells 20 cakes for £2 each. What is its average revenue?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "£40",
+              "£2",
+              "£20"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. £2.",
+              "Correct. £2.",
+              "Not quite. £2."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Revenue measures receipts before deducting costs."
+          }
+        ],
+        "closingQuestion": "How could a £9.60 jacket bring the shop just £6 more in total receipts?"
+      }
     },
     {
       "id": "a2-7-5-9",
@@ -16863,7 +18632,8 @@
       "title": "The pizza chain that bought its own flour",
       "description": "The pizza chain has money to buy a business. Instead of another pizza restaurant, it buys a flour mill. What did owning the ingredient change?",
       "refs": [
-        "CIE:7.7.3"
+        "CIE:7.7.3",
+        "IGCSE:3.4.2"
       ],
       "art": 170,
       "minutes": 2,
@@ -17156,7 +18926,8 @@
       "description": "A new app is losing money. Its bosses celebrate as thousands of users sign up. Why would an investor call this good news?",
       "refs": [
         "CIE:7.8.2",
-        "IB:2.4.10"
+        "IB:2.4.10",
+        "IGCSE:3.6.5"
       ],
       "art": 174,
       "minutes": 2,
@@ -17448,7 +19219,8 @@
       "description": "The town wants clean air. A tax, a subsidy and a rule all sound sensible. But each solution hides a problem of its own.",
       "refs": [
         "CIE:8.1.1",
-        "IB:2.8.9"
+        "IB:2.8.9",
+        "IGCSE:2.10.3"
       ],
       "art": 178,
       "minutes": 2,
@@ -17742,7 +19514,8 @@
       "description": "They have dinner and a roof. Yet they can't afford the things their neighbours take for granted. Are they really poor?",
       "refs": [
         "CIE:8.2.3",
-        "IB:3.4.5"
+        "IB:3.4.5",
+        "IGCSE:5.2.1"
       ],
       "art": 182,
       "minutes": 2,
@@ -18033,7 +19806,8 @@
       "title": "The machine that fired a barista and hired a technician",
       "description": "A café automates its coffee-making. One job disappears and another appears. Did the machine destroy jobs or create them?",
       "refs": [
-        "CIE:8.3.2"
+        "CIE:8.3.2",
+        "IGCSE:3.5.1"
       ],
       "art": 186,
       "minutes": 2,
@@ -18544,7 +20318,8 @@
       "title": "The lighthouse keeper paid more for being lonely",
       "description": "Two jobs require similar ability. One involves lonely nights at sea and bad weather. A much higher salary still doesn't persuade everyone.",
       "refs": [
-        "CIE:8.3.9"
+        "CIE:8.3.9",
+        "IGCSE:3.3.3"
       ],
       "art": 193,
       "minutes": 2,
@@ -19132,7 +20907,8 @@
       "description": "One mayor hands out vouchers. Another sends people to training. Both want the economy to produce more, but they are buying different kinds of future.",
       "refs": [
         "CIE:9.2.4",
-        "IB:3.7.4"
+        "IB:3.7.4",
+        "IGCSE:4.5.5"
       ],
       "art": 201,
       "minutes": 2,
@@ -19714,7 +21490,8 @@
       "title": "The job that was only a ferry ride and five qualifications away",
       "description": "A mechanic wants work. A company wants a mechanic. Housing, relocation and new skills stand between them.",
       "refs": [
-        "CIE:9.3.6"
+        "CIE:9.3.6",
+        "IGCSE:3.3.4"
       ],
       "art": 209,
       "minutes": 2,
@@ -19787,7 +21564,8 @@
       "title": "The mayor who couldn't rescue two jobseekers with one cheque",
       "description": "Two people lose their jobs. One needs customers to come back. The other needs a new skill entirely. Can one policy really rescue both?",
       "refs": [
-        "CIE:9.3.7"
+        "CIE:9.3.7",
+        "IGCSE:4.6.5"
       ],
       "art": 210,
       "minutes": 2,
@@ -19859,7 +21637,8 @@
       "title": "The chicken that couldn't buy a haircut",
       "description": "A farmer offers eggs for a haircut. The barber wants shoes. Everyone has something valuable, yet nobody can complete the deal.",
       "refs": [
-        "CIE:9.4.1"
+        "CIE:9.4.1",
+        "IGCSE:3.1.1"
       ],
       "art": 211,
       "minutes": 2,
@@ -20222,7 +22001,8 @@
       "title": "The price-rise cure that couldn't create electricity",
       "description": "Energy becomes more expensive. The central bank makes borrowing dearer. The original energy shortage doesn't magically disappear.",
       "refs": [
-        "CIE:9.4.6"
+        "CIE:9.4.6",
+        "IGCSE:4.7.5"
       ],
       "art": 216,
       "minutes": 2,
@@ -21836,7 +23616,8 @@
       "description": "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which offers its residents a better life?",
       "refs": [
         "CIE:11.3.3",
-        "IB:4.8.2"
+        "IB:4.8.2",
+        "IGCSE:5.1.1"
       ],
       "art": 238,
       "minutes": 2,
@@ -21982,7 +23763,8 @@
       "title": "The school that became a retirement centre",
       "description": "Classrooms stand empty. Clinics become crowded. Nothing has gone wrong with the school building; the population itself has changed.",
       "refs": [
-        "CIE:11.4.1"
+        "CIE:11.4.1",
+        "IGCSE:5.3.2"
       ],
       "art": 240,
       "minutes": 2,
@@ -22348,7 +24130,8 @@
       "title": "The factory that gave one family a job and cost another a customer",
       "description": "A company with factories in several countries opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
       "refs": [
-        "CIE:11.5.3"
+        "CIE:11.5.3",
+        "IGCSE:6.2.3"
       ],
       "art": 245,
       "minutes": 2,
@@ -22715,7 +24498,8 @@
       "title": "The phone that belonged to no single country",
       "description": "A phone is designed in one place, assembled in another and filled with parts from elsewhere. A tiny disruption thousands of miles away can stop production.",
       "refs": [
-        "CIE:11.6.1"
+        "CIE:11.6.1",
+        "IGCSE:6.2.1"
       ],
       "art": 250,
       "minutes": 2,
@@ -23152,7 +24936,8 @@
       "title": "The three bakers whose loaves added up to a surprise",
       "description": "Three independent bakers have different production plans. A journalist combines their offers at one price, and suddenly an entire market appears on the page.",
       "refs": [
-        "IB:2.2.4"
+        "IB:2.2.4",
+        "IGCSE:2.3.1"
       ],
       "art": 256,
       "minutes": 2,
@@ -24969,7 +26754,8 @@
       "title": "The broadband company that owned both of your choices",
       "description": "A customer calls a rival provider and discovers both brands now belong to one company. The choice she thought she had is no longer what it seems.",
       "refs": [
-        "IB:2.11.16"
+        "IB:2.11.16",
+        "IGCSE:3.7.2"
       ],
       "art": 281,
       "minutes": 2,
@@ -25033,7 +26819,57 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "A customer calls a rival provider and discovers both brands now belong to one company. The choice she thought she had is no longer what it seems.",
-      "artFile": "story-art/ib-2-11-16.jpg"
+      "artFile": "story-art/ib-2-11-16.jpg",
+      "igcseVersion": {
+        "topic": "Monopoly markets",
+        "summary": {
+          "title": "Monopoly markets",
+          "context": "",
+          "explanation": "A monopoly market has a single seller. With little or no competition it may charge higher prices or offer less choice, although a large producer may benefit from economies of scale and invest in innovation.",
+          "takeaway": "Where competition is weak, customers have fewer alternatives.",
+          "followOn": "If one broadband firm gains control of alternatives, customers may have less choice and weaker bargaining power. A regulator may act to prevent potential harm before it appears in higher prices."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "Why were the broadband customers worried?",
+            "body": "Think back to the story.",
+            "options": [
+              "They had fewer independent alternatives",
+              "The firms had many more rivals",
+              "Broadband was no longer possible"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. They had fewer independent alternatives.",
+              "Not quite. They had fewer independent alternatives.",
+              "Not quite. They had fewer independent alternatives."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "A single water supplier can spread the cost of pipes across many customers. What is a possible benefit?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "Guaranteed high prices",
+              "Lower average cost",
+              "No fixed costs"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Lower average cost.",
+              "Correct. Lower average cost.",
+              "Not quite. Lower average cost."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Where competition is weak, customers have fewer alternatives."
+          }
+        ]
+      }
     },
     {
       "id": "ib-3-1-5",
@@ -25986,7 +27822,8 @@
       "title": "The foreign shoe that got £5 dearer at an invisible line",
       "description": "An imported shoe crosses a border. Its production cost hasn't changed, but its domestic price rises. Local factories cheer while customers groan.",
       "refs": [
-        "IB:4.2.1"
+        "IB:4.2.1",
+        "IGCSE:6.2.6"
       ],
       "art": 295,
       "minutes": 2,
@@ -26051,7 +27888,57 @@
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
       "hook": "An imported shoe crosses a border. Its production cost hasn't changed, but its domestic price rises. Local factories cheer while customers groan.",
-      "artFile": "story-art/ib-4-2-1.jpg"
+      "artFile": "story-art/ib-4-2-1.jpg",
+      "igcseVersion": {
+        "topic": "Consequences of trade restrictions",
+        "summary": {
+          "title": "Consequences of trade restrictions",
+          "context": "",
+          "explanation": "A tariff can raise import prices, reduce imports, protect domestic producers and provide tax revenue. Consumers may face higher prices and less choice, and trading partners may retaliate.",
+          "takeaway": "Protection can benefit domestic firms while imposing costs on other groups.",
+          "followOn": "The £5 border charge increased the price of imported and competing domestic shoes in the example. Local producers could expand, but customers paid more and some purchases stopped."
+        },
+        "cards": [
+          {
+            "kind": "predict",
+            "title": "What happens to the price of the imported shoe after a tariff is charged?",
+            "body": "Think back to the story.",
+            "options": [
+              "It may rise",
+              "It must become free",
+              "It always falls"
+            ],
+            "correct": 0,
+            "feedback": [
+              "Correct. It may rise.",
+              "Not quite. It may rise.",
+              "Not quite. It may rise."
+            ]
+          },
+          {
+            "kind": "predict",
+            "title": "Which group may lose when imports become dearer?",
+            "body": "Apply the idea to a new situation.",
+            "options": [
+              "All domestic producers necessarily",
+              "Consumers",
+              "No one"
+            ],
+            "correct": 1,
+            "feedback": [
+              "Not quite. Consumers.",
+              "Correct. Consumers.",
+              "Not quite. Consumers."
+            ]
+          },
+          {
+            "kind": "discuss",
+            "title": "Think deeper",
+            "body": "Explain the result of the story using the concept you have just discovered. Give a different everyday example.",
+            "takeaway": "Protection can benefit domestic firms while imposing costs on other groups."
+          }
+        ]
+      }
     },
     {
       "id": "ib-4-2-2",
@@ -27002,7 +28889,8 @@
       "title": "The family that couldn't afford the thing that would make it richer",
       "description": "A talented teenager needs training to earn more. Paying for the training requires money she cannot earn without it. How does someone escape that trap?",
       "refs": [
-        "IB:4.9.1"
+        "IB:4.9.1",
+        "IGCSE:5.2.2"
       ],
       "art": 309,
       "minutes": 2,
@@ -27794,6 +29682,1612 @@
       },
       "hook": "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic rise in measured production. Which is the better success story?",
       "artFile": "story-art/ib-4-10-9.jpg"
+    },
+    {
+      "id": "igcse-3-2-1",
+      "topic": "Household spending, saving and borrowing",
+      "title": "The pay rise that emptied the shops",
+      "description": "On Friday, the manager of a shopping centre heard excellent news: almost every worker in town had received a pay rise. She ordered extra stock and told her team to prepare for a busy weekend.",
+      "refs": [
+        "IGCSE:3.2.1"
+      ],
+      "art": 320,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "On Friday, the manager of a shopping centre heard excellent news: almost every worker in town had received a pay rise. She ordered extra stock and told her team to prepare for a busy weekend.",
+        "Saturday arrived. The car park was almost empty. At the bank next door, however, the queue stretched into the street.",
+        "Mia had been planning to buy a new phone. Then she heard that her employer might close next year. Her bank was also offering a higher rate on savings. She put her phone back on the shelf and transferred her extra wages into her account.",
+        "Her neighbour was worried too, but had a car loan with rising monthly repayments. He cancelled a restaurant booking. The manager watched another delivery arrive with nowhere to put it."
+      ],
+      "closingQuestion": "How could a town with more money end up buying less?",
+      "summary": {
+        "title": "Household spending, saving and borrowing",
+        "context": "",
+        "explanation": "Households divide income between spending and saving, and may borrow to finance purchases. Income, interest rates, confidence, age and culture influence these choices. A rise in income does not guarantee a rise in consumption.",
+        "takeaway": "Income matters, but so does what people expect tomorrow.",
+        "followOn": "The extra income gave households the ability to buy more, but uncertainty made them want a safety cushion. Higher interest rates also rewarded people for putting money aside and made some loans more expensive. More money came in, yet less went to the shops."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did Mia postpone her phone purchase?",
+          "body": "Think back to the story.",
+          "options": [
+            "She was uncertain about future employment",
+            "Her income fell",
+            "Phones became illegal"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. She was uncertain about future employment.",
+            "Not quite. She was uncertain about future employment.",
+            "Not quite. She was uncertain about future employment."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If interest rates rise, other things equal, what might households do?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Borrow more and save less",
+            "Save more and borrow less",
+            "Always spend all their income"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Save more and borrow less.",
+            "Correct. Save more and borrow less.",
+            "Not quite. Save more and borrow less."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Income matters, but so does what people expect tomorrow."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "On Friday, the manager of a shopping centre heard excellent news: almost every worker in town had received a pay rise. She ordered extra stock and told her team to prepare for a busy weekend.",
+      "artFile": "story-art/igcse-3-2-1.jpg"
+    },
+    {
+      "id": "igcse-3-3-1",
+      "topic": "Choice of occupation",
+      "title": "The student who turned down the bigger salary",
+      "description": "Two job offers arrived for Sam on the same morning. One paid £32,000 per year. The other offered £28,000. His uncle congratulated him on the obvious decision.",
+      "refs": [
+        "IGCSE:3.3.1"
+      ],
+      "art": 321,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two job offers arrived for Sam on the same morning. One paid £32,000 per year. The other offered £28,000. His uncle congratulated him on the obvious decision.",
+        "Sam spent the afternoon travelling to the first office. It took ninety minutes each way, and the manager warned him that weekends were often busy.",
+        "The second job was a ten-minute cycle away. It offered training, predictable hours and work he enjoyed. Both employers seemed equally likely to keep him employed.",
+        "That evening, Sam signed the form for the lower-paid job. His uncle stared at the numbers as if one of them had been printed incorrectly."
+      ],
+      "closingQuestion": "Why would anyone deliberately turn down £4,000 a year?",
+      "summary": {
+        "title": "Choice of occupation",
+        "context": "",
+        "explanation": "Occupation choices depend on wage factors and non-wage factors, such as hours, location, working conditions, job security, training, promotion prospects and job satisfaction.",
+        "takeaway": "The salary is only one part of a job.",
+        "followOn": "That extra £4,000 came with hundreds of extra hours travelling, less time with family and fewer opportunities to learn. Sam valued the benefits of the other job enough to accept a smaller salary."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which is a non-wage factor in Sam's decision?",
+          "body": "Think back to the story.",
+          "options": [
+            "Travel time",
+            "Annual salary",
+            "Bonus payment"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Travel time.",
+            "Not quite. Travel time.",
+            "Not quite. Travel time."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which change could attract more applicants without increasing pay?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Reduce job security",
+            "Offer flexible hours",
+            "Lengthen the commute"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Offer flexible hours.",
+            "Correct. Offer flexible hours.",
+            "Not quite. Offer flexible hours."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "The salary is only one part of a job."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Two job offers arrived for Sam on the same morning. One paid £32,000 per year. The other offered £28,000. His uncle congratulated him on the obvious decision.",
+      "artFile": "story-art/igcse-3-3-1.jpg"
+    },
+    {
+      "id": "igcse-3-4-1",
+      "topic": "Types of firms",
+      "title": "The sandwich with three different addresses",
+      "description": "At lunch, Ava bought a cheese sandwich and a bottle of water. Her friend asked her how many businesses had helped make the sandwich. She pointed to the café.",
+      "refs": [
+        "IGCSE:3.4.1"
+      ],
+      "art": 322,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "At lunch, Ava bought a cheese sandwich and a bottle of water. Her friend asked her how many businesses had helped make the sandwich. She pointed to the café.",
+        "The milk had started its journey on a farm. A dairy had turned it into cheese. A bakery had made the bread. A café had assembled the sandwich and served it to her.",
+        "The farm was a small family business; the dairy was a large company selling to a national supermarket. Across the road, a government-run hospital was also providing services, but not to make a profit for owners.",
+        "Ava noticed that the little café could make a sandwich specially for her, while the big dairy could produce thousands of identical packs much more cheaply."
+      ],
+      "closingQuestion": "Why might a giant company and a tiny café both be exactly the right size?",
+      "summary": {
+        "title": "Types of firms",
+        "context": "",
+        "explanation": "Firms can be classified by sector (primary, secondary and tertiary), ownership (private or public), and size. Larger firms may have lower unit costs; smaller firms may be flexible and offer personal service.",
+        "takeaway": "Different jobs and markets favour different kinds of firm.",
+        "followOn": "The dairy can spread its equipment costs across a huge output; the café can react quickly to individual customers. The farm, dairy and café also perform different kinds of economic activity, from extracting resources to making products to providing services."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which business is in the primary sector?",
+          "body": "Think back to the story.",
+          "options": [
+            "The farm",
+            "The café",
+            "The dairy processing plant"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. The farm.",
+            "Not quite. The farm.",
+            "Not quite. The farm."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "A government-owned bus operator belongs to which ownership sector?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Private sector",
+            "Public sector",
+            "Primary sector"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Public sector.",
+            "Correct. Public sector.",
+            "Not quite. Public sector."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Different jobs and markets favour different kinds of firm."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "At lunch, Ava bought a cheese sandwich and a bottle of water. Her friend asked her how many businesses had helped make the sandwich. She pointed to the café.",
+      "artFile": "story-art/igcse-3-4-1.jpg"
+    },
+    {
+      "id": "igcse-3-5-2",
+      "topic": "Labour-intensive and capital-intensive production",
+      "title": "The laundry that hired nobody",
+      "description": "Two laundries opened on opposite sides of the same street. At one, ten workers washed, dried and ironed clothes. The other employed two people and bought an enormous automated machine.",
+      "refs": [
+        "IGCSE:3.5.2"
+      ],
+      "art": 323,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two laundries opened on opposite sides of the same street. At one, ten workers washed, dried and ironed clothes. The other employed two people and bought an enormous automated machine.",
+        "The machine cost as much as a small house. But once it was running, it could clean hundreds of shirts in an hour. The other laundry could cope easily with delicate fabrics and unusual requests.",
+        "Then electricity prices doubled. The automated laundry faced a much larger power bill. Across town, a shortage of workers pushed up wages, making the ten-person laundry more expensive to run.",
+        "An investor asked which business had made the better decision. Both owners said the other had made a mistake."
+      ],
+      "closingQuestion": "How could two businesses selling the same service both be right?",
+      "summary": {
+        "title": "Labour-intensive and capital-intensive production",
+        "context": "",
+        "explanation": "Labour-intensive production uses relatively more labour; capital-intensive production uses relatively more machinery and equipment. Relative factor costs, available finance, technology and the product influence the choice.",
+        "takeaway": "The best combination depends on costs and what customers need.",
+        "followOn": "Neither method is automatically better. Where wages are high and customers want standard services, machines may repay their cost. Where labour is relatively cheap and customers want individual treatment, people may be the better choice."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which laundry is more capital-intensive?",
+          "body": "Think back to the story.",
+          "options": [
+            "The automated laundry",
+            "The ten-worker laundry",
+            "Both must be identical"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. The automated laundry.",
+            "Not quite. The automated laundry.",
+            "Not quite. The automated laundry."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If wages rise sharply, what may firms choose, other things equal?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "More workers relative to machinery",
+            "More machinery relative to workers",
+            "Stop all production necessarily"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. More machinery relative to workers.",
+            "Correct. More machinery relative to workers.",
+            "Not quite. More machinery relative to workers."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "The best combination depends on costs and what customers need."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Two laundries opened on opposite sides of the same street. At one, ten workers washed, dried and ironed clothes. The other employed two people and bought an enormous automated machine.",
+      "artFile": "story-art/igcse-3-5-2.jpg"
+    },
+    {
+      "id": "igcse-3-5-3",
+      "topic": "Production and productivity",
+      "title": "The factory that did less and won",
+      "description": "On Monday, two biscuit factories published their weekly results. Factory A made 1,000 boxes. Factory B made 800. The owners of Factory A celebrated.",
+      "refs": [
+        "IGCSE:3.5.3"
+      ],
+      "art": 324,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "On Monday, two biscuit factories published their weekly results. Factory A made 1,000 boxes. Factory B made 800. The owners of Factory A celebrated.",
+        "A journalist asked how many hours their staff had worked. Factory A used 100 worker-hours. Factory B needed only 40. Factory A's manager suddenly stopped smiling.",
+        "Factory B had trained its staff and changed the layout of its ovens. Workers no longer spent half the morning carrying trays between rooms. They were not working harder; they were wasting less time.",
+        "Both factories sold each box at the same price and paid workers the same hourly wage. Factory B's owner looked at the numbers and ordered more ovens."
+      ],
+      "closingQuestion": "How did the factory making fewer biscuits beat its rival?",
+      "summary": {
+        "title": "Production and productivity",
+        "context": "",
+        "explanation": "Production is total output. Productivity measures output per unit of input, such as output per worker-hour. Training, investment, better equipment and organisation can raise productivity.",
+        "takeaway": "Making more is not the same as making more efficiently.",
+        "followOn": "Factory A made ten boxes per worker-hour; Factory B made twenty. Factory B produced fewer boxes overall, but created twice as many for each hour of labour. That could give it much lower labour cost per box."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which factory has higher output per worker-hour?",
+          "body": "Think back to the story.",
+          "options": [
+            "Factory B",
+            "Factory A",
+            "Both are equal"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Factory B.",
+            "Not quite. Factory B.",
+            "Not quite. Factory B."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "A firm makes 240 chairs using 60 worker-hours. What is output per worker-hour?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "60 chairs",
+            "4 chairs",
+            "14,400 chairs"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. 4 chairs.",
+            "Correct. 4 chairs.",
+            "Not quite. 4 chairs."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Making more is not the same as making more efficiently."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "On Monday, two biscuit factories published their weekly results. Factory A made 1,000 boxes. Factory B made 800. The owners of Factory A celebrated.",
+      "artFile": "story-art/igcse-3-5-3.jpg"
+    },
+    {
+      "id": "igcse-2-4-3",
+      "topic": "Market disequilibrium",
+      "title": "The stall that had too many drinks and too few drinks",
+      "description": "At the school fair, a lemonade seller made 100 cups and charged £5 per cup. By noon, only twenty had sold. Eighty cups sat in the sun.",
+      "refs": [
+        "IGCSE:2.4.3"
+      ],
+      "art": 325,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "At the school fair, a lemonade seller made 100 cups and charged £5 per cup. By noon, only twenty had sold. Eighty cups sat in the sun.",
+        "The organiser suggested a price of £1. The next morning, the seller brought fifty cups. A queue of 150 customers formed almost immediately, and a hundred walked away disappointed.",
+        "The seller tried £2. At that price, she was willing to make 100 cups and 100 customers wanted to buy them.",
+        "Nobody had to tell her how many drinks to make. Each of her three prices had produced an entirely different problem."
+      ],
+      "closingQuestion": "How could the same stall have too much lemonade one day and too little the next?",
+      "summary": {
+        "title": "Market disequilibrium",
+        "context": "",
+        "explanation": "Disequilibrium occurs when quantity demanded and supplied differ at the current price. Excess supply creates downward price pressure; excess demand creates upward pressure, if prices are free to adjust.",
+        "takeaway": "Both a surplus and a shortage can signal a price that is out of balance.",
+        "followOn": "At £5, the quantity supplied exceeded the quantity demanded. At £1, the quantity demanded exceeded the quantity supplied. At £2, they happened to match, leaving neither unsold cups nor disappointed buyers in this example."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What occurred at £1?",
+          "body": "Think back to the story.",
+          "options": [
+            "Excess demand",
+            "Excess supply",
+            "Equilibrium"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Excess demand.",
+            "Not quite. Excess demand.",
+            "Not quite. Excess demand."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If sellers offer 80 units but buyers want 50, what is the surplus?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "130 units",
+            "30 units",
+            "50 units"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. 30 units.",
+            "Correct. 30 units.",
+            "Not quite. 30 units."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Both a surplus and a shortage can signal a price that is out of balance."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "At the school fair, a lemonade seller made 100 cups and charged £5 per cup. By noon, only twenty had sold. Eighty cups sat in the sun.",
+      "artFile": "story-art/igcse-2-4-3.jpg"
+    },
+    {
+      "id": "igcse-3-1-2",
+      "topic": "Central and commercial banks",
+      "title": "The bank that doesn't have a queue",
+      "description": "Ella put £100 into her bank account and asked where her money went. The cashier explained that banks provide accounts, payments and loans. Ella could still use her account to buy things.",
+      "refs": [
+        "IGCSE:3.1.2"
+      ],
+      "art": 326,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Ella put £100 into her bank account and asked where her money went. The cashier explained that banks provide accounts, payments and loans. Ella could still use her account to buy things.",
+        "On television that evening, another bank was in the news. Nobody could walk into it and open a savings account. Yet its decision could affect the cost of her parents' mortgage.",
+        "The next month, that institution raised its policy interest rate. Ella's commercial bank increased the rate it offered savers and the rate it charged some new borrowers.",
+        "Ella wondered why a bank she had never visited could change the interest paid by the bank on her street."
+      ],
+      "closingQuestion": "How could the bank with no customers like Ella influence her own savings account?",
+      "summary": {
+        "title": "Central and commercial banks",
+        "context": "",
+        "explanation": "Commercial banks accept deposits, offer loans and facilitate payments. Central banks issue currency where applicable, act as a bank to banks and government, and typically conduct monetary policy and support financial stability.",
+        "takeaway": "The two types of bank have different customers and different jobs.",
+        "followOn": "A central bank can influence interest rates and the amount of money and credit in the economy. Commercial banks provide services to households and firms, and their own lending and savings rates may respond to central bank decisions."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which service does Ella use directly?",
+          "body": "Think back to the story.",
+          "options": [
+            "A commercial bank savings account",
+            "Issuing national currency",
+            "Setting the policy interest rate"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. A commercial bank savings account.",
+            "Not quite. A commercial bank savings account.",
+            "Not quite. A commercial bank savings account."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which institution commonly sets the policy interest rate?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Supermarket",
+            "Central bank",
+            "Individual borrower"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Central bank.",
+            "Correct. Central bank.",
+            "Not quite. Central bank."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "The two types of bank have different customers and different jobs."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Ella put £100 into her bank account and asked where her money went. The cashier explained that banks provide accounts, payments and loans. Ella could still use her account to buy things.",
+      "artFile": "story-art/igcse-3-1-2.jpg"
+    },
+    {
+      "id": "igcse-5-1-2",
+      "topic": "Comparing living standards and income distribution",
+      "title": "The millionaire's town with no dentist",
+      "description": "A newspaper announced that a town's average income had doubled. Its mayor expected congratulations. Yet the queue at the free food centre had grown.",
+      "refs": [
+        "IGCSE:5.1.2"
+      ],
+      "art": 327,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A newspaper announced that a town's average income had doubled. Its mayor expected congratulations. Yet the queue at the free food centre had grown.",
+        "A billionaire had moved into the town. His enormous income pushed the average upwards. Most residents had received no pay rise, and rent had become more expensive.",
+        "In the next town, incomes were lower on average, but the local clinic had reopened and almost every child could get to school easily.",
+        "A reporter tried to decide which town was better off. The number on the mayor's poster was suddenly much less helpful."
+      ],
+      "closingQuestion": "How could a town become much richer on average without most people feeling richer?",
+      "summary": {
+        "title": "Comparing living standards and income distribution",
+        "context": "",
+        "explanation": "Comparing living standards requires more than GDP per capita: consider purchasing power, distribution of income, health, education, working conditions and environmental quality. Averages can conceal inequality.",
+        "takeaway": "Ask who receives the extra income and what it can buy.",
+        "followOn": "The billionaire changed the average without changing the income of most households. The costs of living, access to services and the distribution of income can make a big difference to people's actual lives."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did the average income rise?",
+          "body": "Think back to the story.",
+          "options": [
+            "One extremely high income increased the mean",
+            "Every household earned twice as much",
+            "All prices halved"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. One extremely high income increased the mean.",
+            "Not quite. One extremely high income increased the mean.",
+            "Not quite. One extremely high income increased the mean."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which change might raise living standards even if average income is unchanged?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "More pollution",
+            "Better access to healthcare",
+            "Higher prices with the same income"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Better access to healthcare.",
+            "Correct. Better access to healthcare.",
+            "Not quite. Better access to healthcare."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Ask who receives the extra income and what it can buy."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A newspaper announced that a town's average income had doubled. Its mayor expected congratulations. Yet the queue at the free food centre had grown.",
+      "artFile": "story-art/igcse-5-1-2.jpg"
+    },
+    {
+      "id": "igcse-5-3-1",
+      "topic": "Factors affecting population growth",
+      "title": "The village that ran out of children",
+      "description": "A village had a brand-new primary school, but on opening day the headteacher welcomed just twelve children. Twenty years earlier, the old building had been packed.",
+      "refs": [
+        "IGCSE:5.3.1"
+      ],
+      "art": 328,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A village had a brand-new primary school, but on opening day the headteacher welcomed just twelve children. Twenty years earlier, the old building had been packed.",
+        "The village doctor explained that people were living longer, while many young adults had left to find work in the city. Fewer babies were being born.",
+        "Then a factory opened nearby. Families moved in to take the new jobs. Within a few years, the school was asking for another classroom.",
+        "The mayor wondered how a population could change so dramatically without anybody changing the village's borders."
+      ],
+      "closingQuestion": "What made the village empty its school and then fill it again?",
+      "summary": {
+        "title": "Factors affecting population growth",
+        "context": "",
+        "explanation": "Population changes through births, deaths, immigration and emigration. Healthcare, education, income, job opportunities, social norms and government policies can influence these factors.",
+        "takeaway": "Population changes through natural change and migration.",
+        "followOn": "Fewer births and young adults leaving initially reduced the number of children. Later, inward migration brought new families. Longer lives also affected the total and age structure of the population."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Which change directly adds to the village's population?",
+          "body": "Think back to the story.",
+          "options": [
+            "Families moving in",
+            "Families moving out",
+            "More deaths"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Families moving in.",
+            "Not quite. Families moving in.",
+            "Not quite. Families moving in."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If births exceed deaths and net migration is zero, what happens to population?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "It falls",
+            "It grows",
+            "It cannot change"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. It grows.",
+            "Correct. It grows.",
+            "Not quite. It grows."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Population changes through natural change and migration."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A village had a brand-new primary school, but on opening day the headteacher welcomed just twelve children. Twenty years earlier, the old building had been packed.",
+      "artFile": "story-art/igcse-5-3-1.jpg"
+    },
+    {
+      "id": "igcse-5-4-1",
+      "topic": "Differences in economic development",
+      "title": "The two villages that earned the same harvest",
+      "description": "Two villages grew the same amount of fruit. One sold almost all of it to city shops. The other watched a third rot beside the road.",
+      "refs": [
+        "IGCSE:5.4.1"
+      ],
+      "art": 329,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Two villages grew the same amount of fruit. One sold almost all of it to city shops. The other watched a third rot beside the road.",
+        "The first village had a paved road, reliable electricity and a school that trained young people in farming technology. The second had a dirt path that flooded every rainy season.",
+        "The villages started with similar land and climate. But over time, one could save and invest more, send more children to school and pay for better healthcare.",
+        "A visitor looking at the trees could barely tell the villages apart. Looking at the homes and clinics told a completely different story."
+      ],
+      "closingQuestion": "How could two villages with the same harvest end up with such different futures?",
+      "summary": {
+        "title": "Differences in economic development",
+        "context": "",
+        "explanation": "Development differs across countries because of factors including resources, education, health, infrastructure, technology, institutions and access to trade and finance. Differences can affect income, life expectancy and opportunities.",
+        "takeaway": "Development depends on people's opportunities, not just their resources.",
+        "followOn": "Reliable infrastructure and access to education allowed the first village to earn and invest more from its harvest. Those advantages could accumulate over time. The second village faced barriers that made it harder to turn output into improved lives."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What helped the first village sell more fruit?",
+          "body": "Think back to the story.",
+          "options": [
+            "Better transport infrastructure",
+            "Less access to markets",
+            "More fruit rotting"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Better transport infrastructure.",
+            "Not quite. Better transport infrastructure.",
+            "Not quite. Better transport infrastructure."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which investment could improve future development?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Destroying clinics",
+            "Reliable schools and roads",
+            "Preventing trade in all circumstances"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Reliable schools and roads.",
+            "Correct. Reliable schools and roads.",
+            "Not quite. Reliable schools and roads."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Development depends on people's opportunities, not just their resources."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Two villages grew the same amount of fruit. One sold almost all of it to city shops. The other watched a third rot beside the road.",
+      "artFile": "story-art/igcse-5-4-1.jpg"
+    },
+    {
+      "id": "igcse-6-3-2",
+      "topic": "Reasons for buying and selling foreign currencies",
+      "title": "The money that couldn't buy a holiday",
+      "description": "Ben arrived at an airport with £200 and tried to pay for a taxi in another country. The driver shook his head. He wanted local currency, not pounds.",
+      "refs": [
+        "IGCSE:6.3.2"
+      ],
+      "art": 330,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Ben arrived at an airport with £200 and tried to pay for a taxi in another country. The driver shook his head. He wanted local currency, not pounds.",
+        "At the currency counter, Ben exchanged his pounds. Behind him was a business owner buying dollars to pay for imported computer parts. Another customer was selling dollars she had earned by exporting goods.",
+        "At a nearby desk, an investor bought foreign currency to purchase shares abroad. Nobody had bought a souvenir yet, but money was already moving across borders.",
+        "Ben looked at the foreign banknotes in his hand and wondered who wanted the pounds he had handed over."
+      ],
+      "closingQuestion": "Why do people buy another country's money even when they aren't going on holiday?",
+      "summary": {
+        "title": "Reasons for buying and selling foreign currencies",
+        "context": "",
+        "explanation": "Demand and supply of currencies arise from trade, tourism, income payments, transfers, overseas investment and financial transactions. Buying one currency involves selling another.",
+        "takeaway": "International transactions create demand for currencies.",
+        "followOn": "People need foreign money to pay for foreign goods, services, assets or other cross-border payments. Exporters receiving foreign currency may exchange it for domestic money. Banks and dealers match buyers and sellers in currency markets."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did the computer business buy dollars?",
+          "body": "Think back to the story.",
+          "options": [
+            "To pay for imports",
+            "To reduce the amount it imports automatically",
+            "To issue dollars"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. To pay for imports.",
+            "Not quite. To pay for imports.",
+            "Not quite. To pay for imports."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "A tourist visiting Britain from abroad usually creates demand for which currency when exchanging money?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Only their home currency",
+            "Pounds",
+            "No currency"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Pounds.",
+            "Correct. Pounds.",
+            "Not quite. Pounds."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "International transactions create demand for currencies."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Ben arrived at an airport with £200 and tried to pay for a taxi in another country. The driver shook his head. He wanted local currency, not pounds.",
+      "artFile": "story-art/igcse-6-3-2.jpg"
+    },
+    {
+      "id": "igcse-6-2-2",
+      "topic": "Causes and consequences of globalisation",
+      "title": "The phone that travelled further than its owner",
+      "description": "A teenager ordered a phone online. It arrived the next afternoon. She had never left her own country, but the phone had crossed several borders.",
+      "refs": [
+        "IGCSE:6.2.2"
+      ],
+      "art": 331,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A teenager ordered a phone online. It arrived the next afternoon. She had never left her own country, but the phone had crossed several borders.",
+        "Its chips were made in one country, its screen in another and its final assembly in a third. Years ago, coordinating all those factories would have been slow and costly.",
+        "Cheap shipping, faster internet and fewer trade barriers made it easier for firms to organise this chain. Customers gained more choice, and a factory abroad hired new workers.",
+        "Meanwhile, a local parts maker lost orders, and a port strike overseas delayed another delivery. The teenager discovered that even her afternoon delivery depended on people thousands of kilometres away."
+      ],
+      "closingQuestion": "How did one parcel make so many countries depend on each other?",
+      "summary": {
+        "title": "Causes and consequences of globalisation",
+        "context": "",
+        "explanation": "Globalisation is the growing integration of economies through trade, investment, technology and other flows. Improved transport, communications and reduced barriers encourage it; impacts include jobs, choice, competition, interdependence and environmental pressures.",
+        "takeaway": "Connected economies share opportunities and risks.",
+        "followOn": "Businesses can divide production between countries when trade, transport and communication are easier. That can reduce costs, create opportunities and expand choice, but it also exposes workers and firms to competition and disruptions elsewhere."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What made the international production chain easier?",
+          "body": "Think back to the story.",
+          "options": [
+            "Cheaper shipping and faster communication",
+            "Higher transport costs",
+            "No communication between factories"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Cheaper shipping and faster communication.",
+            "Not quite. Cheaper shipping and faster communication.",
+            "Not quite. Cheaper shipping and faster communication."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "What is a possible risk of relying on overseas suppliers?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "All domestic firms always gain",
+            "Disruptions abroad interrupt local production",
+            "Transport becomes unnecessary"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Disruptions abroad interrupt local production.",
+            "Correct. Disruptions abroad interrupt local production.",
+            "Not quite. Disruptions abroad interrupt local production."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Connected economies share opportunities and risks."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A teenager ordered a phone online. It arrived the next afternoon. She had never left her own country, but the phone had crossed several borders.",
+      "artFile": "story-art/igcse-6-2-2.jpg"
+    },
+    {
+      "id": "igcse-2-2-2",
+      "topic": "Movements along a demand curve",
+      "title": "The ice cream that changed its mind without changing flavour",
+      "description": "On Tuesday a kiosk sold ice creams for £4. On Wednesday the owner cut the price to £2. Leo, who usually bought one, decided to buy two.",
+      "refs": [
+        "IGCSE:2.2.2"
+      ],
+      "art": 332,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "On Tuesday a kiosk sold ice creams for £4. On Wednesday the owner cut the price to £2. Leo, who usually bought one, decided to buy two.",
+        "Nothing else had changed. The sun was just as bright, Leo had the same pocket money, and the ice creams were the same size. Other customers also bought more.",
+        "A week later, the owner raised the price back to £4. Leo returned to buying one ice cream. The owner put the two days' numbers on a graph.",
+        "Her assistant asked whether the customers had somehow started liking ice cream more on Wednesday."
+      ],
+      "closingQuestion": "How did the kiosk sell more without making ice cream any more desirable?",
+      "summary": {
+        "title": "Movements along a demand curve",
+        "context": "",
+        "explanation": "A change in a product's own price causes a movement along its demand curve: a lower price normally raises quantity demanded, while a higher price reduces it, ceteris paribus. A change in non-price factors shifts the curve.",
+        "takeaway": "A price change moves you along the curve; it does not shift it.",
+        "followOn": "The lower price made extra ice creams affordable and worthwhile to buyers. With income, tastes and other influences unchanged, customers moved to a different quantity on the same relationship between price and quantity demanded."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did Leo buy two ice creams?",
+          "body": "Think back to the story.",
+          "options": [
+            "The price fell",
+            "His income increased",
+            "His tastes changed"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. The price fell.",
+            "Not quite. The price fell.",
+            "Not quite. The price fell."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If a product's own price rises, all else equal, what normally happens?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "The demand curve necessarily shifts right",
+            "Quantity demanded falls along its curve",
+            "Quantity demanded always rises"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Quantity demanded falls along its curve.",
+            "Correct. Quantity demanded falls along its curve.",
+            "Not quite. Quantity demanded falls along its curve."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "A price change moves you along the curve; it does not shift it."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "On Tuesday a kiosk sold ice creams for £4. On Wednesday the owner cut the price to £2. Leo, who usually bought one, decided to buy two.",
+      "artFile": "story-art/igcse-2-2-2.jpg"
+    },
+    {
+      "id": "igcse-2-3-2",
+      "topic": "Movements along a supply curve",
+      "title": "The farmer who wanted to work on Saturday",
+      "description": "A strawberry farmer planned to pick 100 baskets on Friday. At £2 a basket, hiring extra workers for Saturday would not be worth the cost.",
+      "refs": [
+        "IGCSE:2.3.2"
+      ],
+      "art": 333,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A strawberry farmer planned to pick 100 baskets on Friday. At £2 a basket, hiring extra workers for Saturday would not be worth the cost.",
+        "Then the market offered £4 a basket. The farm had the same land, plants, workers available and technology as yesterday. Suddenly the extra harvesting hours made financial sense.",
+        "The farmer arranged a Saturday shift and brought 160 baskets to market. A neighbour assumed that the farm must have purchased a new field.",
+        "The farmer pointed to the same plants and the same tools. All that had changed was the amount buyers would pay."
+      ],
+      "closingQuestion": "How could the farmer offer more strawberries without owning any more land?",
+      "summary": {
+        "title": "Movements along a supply curve",
+        "context": "",
+        "explanation": "A change in a product's own price causes a movement along its supply curve. A higher price generally increases quantity supplied; a lower price decreases it, ceteris paribus. Non-price changes shift supply.",
+        "takeaway": "A higher price can encourage more output from existing resources.",
+        "followOn": "The higher price made harvesting extra baskets worthwhile even when the additional work was more costly. The farm moved to a larger quantity on its existing price–quantity supplied relationship."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What caused the farmer to offer extra baskets?",
+          "body": "Think back to the story.",
+          "options": [
+            "A higher market price",
+            "More land",
+            "New technology"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. A higher market price.",
+            "Not quite. A higher market price.",
+            "Not quite. A higher market price."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If the price of the good falls, other things equal, what happens?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "The supply curve must shift right",
+            "Quantity supplied usually falls",
+            "Quantity supplied always doubles"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Quantity supplied usually falls.",
+            "Correct. Quantity supplied usually falls.",
+            "Not quite. Quantity supplied usually falls."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "A higher price can encourage more output from existing resources."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A strawberry farmer planned to pick 100 baskets on Friday. At £2 a basket, hiring extra workers for Saturday would not be worth the cost.",
+      "artFile": "story-art/igcse-2-3-2.jpg"
+    },
+    {
+      "id": "igcse-3-3-2",
+      "topic": "Wage determination",
+      "title": "The pay rise that started in a queue",
+      "description": "A factory paid its workers £10 an hour. When a nearby factory opened, experienced workers began applying there. The old factory struggled to fill its shifts.",
+      "refs": [
+        "IGCSE:3.3.2"
+      ],
+      "art": 334,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A factory paid its workers £10 an hour. When a nearby factory opened, experienced workers began applying there. The old factory struggled to fill its shifts.",
+        "The manager offered £12 an hour to attract staff. Even then, the workers asked for more. They formed a union and negotiated together rather than asking separately.",
+        "Meanwhile, a new national minimum wage of £11 meant that businesses could no longer legally pay covered workers less than that amount.",
+        "A reporter asked why the factory's wage had changed even though the workers had not learned any new skills."
+      ],
+      "closingQuestion": "How did workers become more expensive without becoming any more skilled?",
+      "summary": {
+        "title": "Wage determination",
+        "context": "",
+        "explanation": "Wages are influenced by demand and supply of labour, bargaining power including unions, and government policies such as minimum wages. They can change even when an individual's productivity is unchanged.",
+        "takeaway": "Wages are prices influenced by markets, negotiation and rules.",
+        "followOn": "More employers competed for their labour, increasing demand relative to supply. Workers negotiating collectively could also strengthen their bargaining position. A statutory minimum sets a wage floor, although its impact depends on where it is set."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What caused the factory to increase its offer initially?",
+          "body": "Think back to the story.",
+          "options": [
+            "Competition for workers increased",
+            "Every worker had gained a new qualification",
+            "The factory had no workers available anywhere"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Competition for workers increased.",
+            "Not quite. Competition for workers increased.",
+            "Not quite. Competition for workers increased."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "What is a national minimum wage?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "A legal maximum wage",
+            "A legal lower limit on covered workers' pay",
+            "A payment only to firm owners"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. A legal lower limit on covered workers' pay.",
+            "Correct. A legal lower limit on covered workers' pay.",
+            "Not quite. A legal lower limit on covered workers' pay."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Wages are prices influenced by markets, negotiation and rules."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A factory paid its workers £10 an hour. When a nearby factory opened, experienced workers began applying there. The old factory struggled to fill its shifts.",
+      "artFile": "story-art/igcse-3-3-2.jpg"
+    },
+    {
+      "id": "igcse-4-5-4",
+      "topic": "Recession",
+      "title": "The shopping centre that scared itself",
+      "description": "A shopping centre was crowded every Saturday until rumours of factory closures spread through town. Families began postponing large purchases just in case.",
+      "refs": [
+        "IGCSE:4.5.4"
+      ],
+      "art": 335,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A shopping centre was crowded every Saturday until rumours of factory closures spread through town. Families began postponing large purchases just in case.",
+        "Shops noticed falling sales and cancelled orders. Their suppliers cut shifts; some workers lost income. Those workers now had even less to spend.",
+        "At the same time, the town's builders stopped new housing projects, and the council collected less tax. Newspaper photographs showed closed shutters and empty loading bays.",
+        "Nobody had forgotten how to make goods. The machinery was still there. Yet the town was producing less and less."
+      ],
+      "closingQuestion": "Why did the town produce less when it still had all its factories?",
+      "summary": {
+        "title": "Recession",
+        "context": "",
+        "explanation": "A recession involves a decline in economic activity, commonly measured by falling real GDP. Causes may include falling consumption, investment or exports, or adverse supply shocks. Consequences can include unemployment, lower incomes and lower tax receipts.",
+        "takeaway": "Less spending can mean less output and fewer jobs.",
+        "followOn": "Falling confidence reduced spending. Firms then cut production and employment because they could not sell as much. Lost incomes reduced spending further. The process can reinforce itself, even though productive capacity remains available."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What led shops to cancel orders?",
+          "body": "Think back to the story.",
+          "options": [
+            "Falling demand from shoppers",
+            "A sudden increase in customers",
+            "The invention of more factories"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Falling demand from shoppers.",
+            "Not quite. Falling demand from shoppers.",
+            "Not quite. Falling demand from shoppers."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which is a likely consequence of falling real GDP during a recession?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Guaranteed higher tax receipts",
+            "Higher cyclical unemployment",
+            "Guaranteed higher household income"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Higher cyclical unemployment.",
+            "Correct. Higher cyclical unemployment.",
+            "Not quite. Higher cyclical unemployment."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Less spending can mean less output and fewer jobs."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A shopping centre was crowded every Saturday until rumours of factory closures spread through town. Families began postponing large purchases just in case.",
+      "artFile": "story-art/igcse-4-5-4.jpg"
+    },
+    {
+      "id": "igcse-2-1-1",
+      "topic": "How markets allocate resources",
+      "title": "The fruit stall nobody planned",
+      "description": "On the first day of a new school, three fruit sellers set up outside the gate. One brought apples, another oranges and the third mangoes. Nobody had told them what to sell.",
+      "refs": [
+        "IGCSE:2.1.1"
+      ],
+      "art": 336,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "On the first day of a new school, three fruit sellers set up outside the gate. One brought apples, another oranges and the third mangoes. Nobody had told them what to sell.",
+        "The mango seller sold out before lunch, while the orange seller packed up nearly everything. On Tuesday, the orange seller brought fewer oranges and added mangoes to her stall.",
+        "Suppliers noticed that the stalls were offering more money for mangoes. A farmer arranged to deliver additional crates the next week. Students who thought mangoes were too expensive chose apples instead.",
+        "By Friday, the stalls were stocked very differently from Monday, although the teachers had never organised a meeting to decide what should be sold."
+      ],
+      "closingQuestion": "How did the stalls work out what students wanted without anybody giving them instructions?",
+      "summary": {
+        "title": "How markets allocate resources",
+        "context": "",
+        "explanation": "Markets bring buyers and sellers together. Their decisions and prices help determine what is produced, how resources are used and who receives goods. Markets do not necessarily produce a fair or socially desirable outcome.",
+        "takeaway": "Prices and purchases communicate what buyers and sellers want.",
+        "followOn": "Purchases, unsold stocks, profits and changing prices sent messages to sellers and buyers. People adjusted what they offered and bought. Resources shifted towards goods for which demand was greater, without a single central organiser."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did the orange seller add mangoes?",
+          "body": "Think back to the story.",
+          "options": [
+            "Strong sales indicated greater demand for mangoes",
+            "Teachers ordered all stalls to sell mangoes",
+            "Oranges became physically impossible to grow"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Strong sales indicated greater demand for mangoes.",
+            "Not quite. Strong sales indicated greater demand for mangoes.",
+            "Not quite. Strong sales indicated greater demand for mangoes."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "If buyers begin wanting more bicycles, what may producers do?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Always make fewer bicycles",
+            "Use more resources to make bicycles",
+            "Ignore sales completely"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Use more resources to make bicycles.",
+            "Correct. Use more resources to make bicycles.",
+            "Not quite. Use more resources to make bicycles."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Prices and purchases communicate what buyers and sellers want."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "On the first day of a new school, three fruit sellers set up outside the gate. One brought apples, another oranges and the third mangoes. Nobody had told them what to sell.",
+      "artFile": "story-art/igcse-2-1-1.jpg"
+    },
+    {
+      "id": "igcse-2-10-1",
+      "topic": "Mixed economy",
+      "title": "The town with two kinds of shopkeeper",
+      "description": "A new resident walked along the high street and noticed a bakery, a public library and a privately owned bookshop. She bought bread, borrowed a book and caught a bus.",
+      "refs": [
+        "IGCSE:2.10.1"
+      ],
+      "art": 337,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A new resident walked along the high street and noticed a bakery, a public library and a privately owned bookshop. She bought bread, borrowed a book and caught a bus.",
+        "She asked why the library did not sell books at market prices, like the shop. The librarian explained that the town funded it through taxes, so residents could borrow books regardless of their income.",
+        "The bakery decided what cakes to sell by watching what customers bought. Meanwhile, the local council decided whether to repair roads and how to fund public services.",
+        "The resident realised that she had spent the morning depending on both business owners and government decisions."
+      ],
+      "closingQuestion": "Why didn't anyone choose just one way to run the whole town?",
+      "summary": {
+        "title": "Mixed economy",
+        "context": "",
+        "explanation": "A mixed economy combines private-sector market decisions with government involvement. Both markets and the state play a role in allocating resources; the balance differs across countries.",
+        "takeaway": "Markets and government can both decide how resources are used.",
+        "followOn": "Private businesses can respond to customers and seek profit. Government can provide services, regulate activity and redistribute income when market outcomes alone may not meet society's needs. Most real economies combine both methods."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What illustrates government allocation in the story?",
+          "body": "Think back to the story.",
+          "options": [
+            "A tax-funded library",
+            "A customer choosing cake",
+            "A bakery changing its menu"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. A tax-funded library.",
+            "Not quite. A tax-funded library.",
+            "Not quite. A tax-funded library."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "Which best describes a mixed economy?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Only centrally planned production",
+            "Both private enterprise and government involvement",
+            "No government activity at all"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Both private enterprise and government involvement.",
+            "Correct. Both private enterprise and government involvement.",
+            "Not quite. Both private enterprise and government involvement."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Markets and government can both decide how resources are used."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A new resident walked along the high street and noticed a bakery, a public library and a privately owned bookshop. She bought bread, borrowed a book and caught a bus.",
+      "artFile": "story-art/igcse-2-10-1.jpg"
+    },
+    {
+      "id": "igcse-2-10-2",
+      "topic": "Advantages and disadvantages of a mixed economy",
+      "title": "The park that made the shops richer",
+      "description": "A town had a busy shopping street, but very few public spaces. Businesses sold plenty of products, yet nobody wanted to pay for the cost of cleaning a small neglected park.",
+      "refs": [
+        "IGCSE:2.10.2"
+      ],
+      "art": 338,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A town had a busy shopping street, but very few public spaces. Businesses sold plenty of products, yet nobody wanted to pay for the cost of cleaning a small neglected park.",
+        "The council used tax revenue to renovate it. Families began visiting every weekend, and the nearby shops sold more drinks and snacks. Some owners were delighted.",
+        "Others complained that their tax bills had risen and that the council had spent too much on an expensive fountain that barely worked.",
+        "The mayor could see both improvements and waste on the same street, depending on which direction she looked."
+      ],
+      "closingQuestion": "How could the same government decision help businesses and annoy them at the same time?",
+      "summary": {
+        "title": "Advantages and disadvantages of a mixed economy",
+        "context": "",
+        "explanation": "Combining market and state decisions can offer choice, initiative, public services and correction of market failure. However, taxation, regulation, poor information and government inefficiency may create costs. Outcomes depend on policy design.",
+        "takeaway": "Neither markets nor governments make perfect decisions.",
+        "followOn": "The park offered benefits beyond what any one shop could capture, so collective funding made provision possible. Yet taxes reduced some private income and the expensive fountain used resources that could have been spent elsewhere."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What benefit came from the public park?",
+          "body": "Think back to the story.",
+          "options": [
+            "More opportunities for residents and nearby shops",
+            "Every business received the same profit",
+            "Taxes disappeared"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. More opportunities for residents and nearby shops.",
+            "Not quite. More opportunities for residents and nearby shops.",
+            "Not quite. More opportunities for residents and nearby shops."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "What is a possible disadvantage of government involvement?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Private firms cannot exist in any circumstance",
+            "Poor decisions waste resources",
+            "Public services are always free to produce"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Poor decisions waste resources.",
+            "Correct. Poor decisions waste resources.",
+            "Not quite. Poor decisions waste resources."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Neither markets nor governments make perfect decisions."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A town had a busy shopping street, but very few public spaces. Businesses sold plenty of products, yet nobody wanted to pay for the cost of cleaning a small neglected park.",
+      "artFile": "story-art/igcse-2-10-2.jpg"
+    },
+    {
+      "id": "igcse-3-6-2",
+      "topic": "Calculating production costs",
+      "title": "The café that got cheaper by selling more",
+      "description": "A café paid £100 each day for its premises whether it opened or not. Each cup of coffee cost another £2 in ingredients and packaging.",
+      "refs": [
+        "IGCSE:3.6.2"
+      ],
+      "art": 339,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "A café paid £100 each day for its premises whether it opened or not. Each cup of coffee cost another £2 in ingredients and packaging.",
+        "One Monday it sold 20 cups. Its owner wrote down £100 plus £40, then divided the total by 20. The answer was £7 per cup.",
+        "On Tuesday it sold 100 cups. The rent had not changed, and each cup still used £2 of ingredients. Total daily cost had risen to £300, but the owner looked delighted.",
+        "Her assistant asked why she was celebrating a day that cost £160 more than Monday."
+      ],
+      "closingQuestion": "How could the café become cheaper to run per cup even while spending more overall?",
+      "summary": {
+        "title": "Calculating production costs",
+        "context": "",
+        "explanation": "Total cost equals fixed cost plus variable cost. Average total cost is total cost divided by output; average fixed and variable costs are their respective totals divided by output. Fixed costs do not vary with output in the short run.",
+        "takeaway": "Total cost and cost per unit can move in opposite directions.",
+        "followOn": "Monday cost £140 for 20 cups, or £7 each. Tuesday cost £300 for 100 cups, or £3 each. The unchanged £100 fixed cost was spread across more cups, so average fixed cost and average total cost fell."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "What was Tuesday's average total cost?",
+          "body": "Think back to the story.",
+          "options": [
+            "£3",
+            "£300",
+            "£7"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. £3.",
+            "Not quite. £3.",
+            "Not quite. £3."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "A firm has fixed costs of £60 and variable costs of £40 for 20 items. What is ATC?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "£100",
+            "£5",
+            "£2"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. £5.",
+            "Correct. £5.",
+            "Not quite. £5."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Total cost and cost per unit can move in opposite directions."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "A café paid £100 each day for its premises whether it opened or not. Each cup of coffee cost another £2 in ingredients and packaging.",
+      "artFile": "story-art/igcse-3-6-2.jpg"
+    },
+    {
+      "id": "igcse-3-6-4",
+      "topic": "Calculating revenue",
+      "title": "The cupcake stall that sold less and took more money",
+      "description": "At a school fair, a cupcake stall charged £2 and sold 50 cakes by noon. Its cash box held £100 from those sales.",
+      "refs": [
+        "IGCSE:3.6.4"
+      ],
+      "art": 340,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "At a school fair, a cupcake stall charged £2 and sold 50 cakes by noon. Its cash box held £100 from those sales.",
+        "At the next fair, the team charged £3. Only 40 cakes sold. A volunteer saw the leftover cakes and decided the day had been a failure.",
+        "But when the team counted the money, they found £120 in the cash box. The ingredients bill was still waiting to be paid, so nobody yet knew their profit.",
+        "The volunteer looked from the fuller cash box to the leftover cakes. He could not understand why the figures were telling him two different stories."
+      ],
+      "closingQuestion": "How could the stall sell fewer cakes but take more money?",
+      "summary": {
+        "title": "Calculating revenue",
+        "context": "",
+        "explanation": "Total revenue is price multiplied by quantity sold (when all units sell at the same price). Average revenue equals total revenue divided by quantity sold. Revenue is not profit.",
+        "takeaway": "Sales volume and selling price together determine revenue.",
+        "followOn": "Fifty cakes at £2 brought £100. Forty at £3 brought £120. The price per cake rose enough to offset the smaller number sold. This was revenue, not profit, because the costs still had to be deducted."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "How much revenue did the stall receive at the second fair?",
+          "body": "Think back to the story.",
+          "options": [
+            "£120",
+            "£40",
+            "£100"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. £120.",
+            "Not quite. £120.",
+            "Not quite. £120."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "A shop receives £90 from selling 30 items. What is average revenue?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "£30",
+            "£3",
+            "£2,700"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. £3.",
+            "Correct. £3.",
+            "Not quite. £3."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "Sales volume and selling price together determine revenue."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "At a school fair, a cupcake stall charged £2 and sold 50 cakes by noon. Its cash box held £100 from those sales.",
+      "artFile": "story-art/igcse-3-6-4.jpg"
+    },
+    {
+      "id": "igcse-3-7-1",
+      "topic": "Competitive markets",
+      "title": "The café that couldn't raise its price",
+      "description": "Three cafés opened on the same street. One sold coffee for £3. Its owner raised the price to £5 because she felt her cups were worth more.",
+      "refs": [
+        "IGCSE:3.7.1"
+      ],
+      "art": 341,
+      "minutes": 3,
+      "context": "Original hypothetical scenario • illustrative figures",
+      "narrative": [
+        "Three cafés opened on the same street. One sold coffee for £3. Its owner raised the price to £5 because she felt her cups were worth more.",
+        "Customers looked at the menus and walked ten metres to the next shop. The first café's tables emptied. Its manager soon lowered the price, improved the coffee and offered faster service.",
+        "The customers enjoyed the choice, but the café owners complained that it was difficult to earn high profits. One owner even considered closing.",
+        "A tourist wondered why the same street felt like excellent news for customers and terrible news for some shop owners."
+      ],
+      "closingQuestion": "Why did having more cafés change what each café could charge?",
+      "summary": {
+        "title": "Competitive markets",
+        "context": "",
+        "explanation": "Competitive markets have many firms competing for customers. Competition can encourage lower prices, quality improvements, innovation and choice, although some businesses may struggle or exit.",
+        "takeaway": "The ability to switch gives customers bargaining power.",
+        "followOn": "Customers had alternatives and could switch easily. The cafés had to consider rivals' prices, quality and service. This can reward efficient businesses and give customers choice, while putting pressure on firms' profits."
+      },
+      "cards": [
+        {
+          "kind": "predict",
+          "title": "Why did customers leave the first café?",
+          "body": "Think back to the story.",
+          "options": [
+            "They had nearby alternatives",
+            "All coffee disappeared",
+            "They had no choice"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. They had nearby alternatives.",
+            "Not quite. They had nearby alternatives.",
+            "Not quite. They had nearby alternatives."
+          ]
+        },
+        {
+          "kind": "predict",
+          "title": "What may increased competition encourage firms to do?",
+          "body": "Apply the idea to the example.",
+          "options": [
+            "Ignore customers completely",
+            "Improve quality or reduce prices",
+            "Always raise prices without losing sales"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Not quite. Improve quality or reduce prices.",
+            "Correct. Improve quality or reduce prices.",
+            "Not quite. Improve quality or reduce prices."
+          ]
+        },
+        {
+          "kind": "discuss",
+          "title": "Explain your reasoning",
+          "body": "Explain the answer to the story’s question in your own words. Can you think of another example where the same reasoning applies?",
+          "takeaway": "The ability to switch gives customers bargaining power."
+        }
+      ],
+      "prompts": {
+        "CIE": "Explain the concept using your own example.",
+        "IB": "Explain the concept using your own example.",
+        "IGCSE": "Explain the idea using another everyday example, and give a reason why it matters."
+      },
+      "hook": "Three cafés opened on the same street. One sold coffee for £3. Its owner raised the price to £5 because she felt her cups were worth more.",
+      "artFile": "story-art/igcse-3-7-1.jpg"
     }
   ],
   "aliases": {
@@ -27938,7 +31432,43 @@
     "IB:4.7": "ib-4-7-1",
     "IB:4.8": "a2-11-3-2",
     "IB:4.9": "ib-4-9-1",
-    "IB:4.10": "a2-11-5-2"
+    "IB:4.10": "a2-11-5-2",
+    "IGCSE:1.1": "as-1-1-1",
+    "IGCSE:1.2": "as-1-3-3",
+    "IGCSE:1.3": "as-1-1-3",
+    "IGCSE:1.4": "as-1-5-1",
+    "IGCSE:2.1": "igcse-2-1-1",
+    "IGCSE:2.2": "as-2-1-2",
+    "IGCSE:2.3": "ib-2-2-4",
+    "IGCSE:2.4": "as-2-4-4",
+    "IGCSE:2.5": "as-2-4-2",
+    "IGCSE:2.6": "as-2-2-4",
+    "IGCSE:2.7": "as-2-3-1",
+    "IGCSE:2.8": "as-1-4-1",
+    "IGCSE:2.9": "a2-7-3-5",
+    "IGCSE:2.10": "igcse-2-10-1",
+    "IGCSE:3.1": "a2-9-4-1",
+    "IGCSE:3.2": "igcse-3-2-1",
+    "IGCSE:3.3": "igcse-3-3-1",
+    "IGCSE:3.4": "igcse-3-4-1",
+    "IGCSE:3.5": "a2-8-3-2",
+    "IGCSE:3.6": "a2-7-5-2",
+    "IGCSE:3.7": "igcse-3-7-1",
+    "IGCSE:4.1": "as-5-1-1",
+    "IGCSE:4.2": "as-5-2-2",
+    "IGCSE:4.3": "as-5-3-1",
+    "IGCSE:4.4": "as-5-4-1",
+    "IGCSE:4.5": "as-4-4-1",
+    "IGCSE:4.6": "as-4-5-1",
+    "IGCSE:4.7": "as-4-6-1",
+    "IGCSE:5.1": "a2-11-3-3",
+    "IGCSE:5.2": "a2-8-2-3",
+    "IGCSE:5.3": "igcse-5-3-1",
+    "IGCSE:5.4": "igcse-5-4-1",
+    "IGCSE:6.1": "as-6-1-1",
+    "IGCSE:6.2": "a2-11-6-1",
+    "IGCSE:6.3": "as-6-4-1",
+    "IGCSE:6.4": "as-6-3-1"
   },
-  "scope": "Cambridge official numbered AS and A2 objectives (2026–2028); Bounomics teaching-level subdivisions of all 31 IB Economics topics (guide first assessment 2022). IB three-part codes are local identifiers, not official IB numbering."
+  "scope": "Cambridge official numbered AS and A2 objectives (2026–2028); Bounomics teaching-level subdivisions of all 31 IB Economics topics (guide first assessment 2022). IB three-part codes are local identifiers, not official IB numbering. Cambridge IGCSE Economics 0455 official numbered objectives, 2027–2029."
 }

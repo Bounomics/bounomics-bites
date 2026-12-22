@@ -26,3 +26,12 @@ Run node test-logic.cjs to test all story stages, scoring, direct links and old 
 - IB Economics guide (first assessment 2022, mirrored copy): https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf
 - Illustrations: original AI-generated editorial artwork.
 - Nunito: SIL Open Font License (included).
+
+## Cambridge IGCSE Economics 0455 (2027–2029)
+
+The Cambridge IGCSE tab adds all 113 numbered subsection objectives across six syllabus areas. Each IGCSE subsection has its own distinct Bite; 22 new original stories and illustrations complement 91 selected existing Bites. Selected shared stories include IGCSE-level explanations and practice without changing the original AS/A2/IB versions.
+
+- Browse IGCSE: `https://bounomics.github.io/bounomics-bites/?course=IGCSE`
+- Embed an exact subsection: `https://bounomics.github.io/bounomics-bites/?embed=1&unit=IGCSE:3.2.1`
+- Parent-topic aliases resolve to the first mapped subsection.
+- See `embed-links.csv` for all subsection links and the official [0455 2027–2029 syllabus](https://www.cambridgeinternational.org/Images/718148-2027-2029-syllabus.pdf).

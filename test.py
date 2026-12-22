@@ -1,54 +1,48 @@
+"""Real-browser smoke test. Run with python test.py (requires Playwright/Chromium)."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json, os
 p=Path(__file__).parent.resolve()
 d=json.loads((p/'content.json').read_text())
-assert len(d['stories'])==58
+assert len(d['stories'])==342
+assert len(d['syllabus'])==572
 assert len({(r['course'],r['code']) for r in d['syllabus']})==len(d['syllabus'])
-assert len([r for r in d['syllabus'] if r['course']=='CIE'])==53
-assert len([r for r in d['syllabus'] if r['course']=='IB'])==31
-for s in d['stories']:
- assert len(s['cards'])==6
- for c in s['cards']:
-  if c['kind']=='predict': assert 0<=c['correct']<len(c['options'])==len(c['feedback'])
- for r in s['refs']: assert any(x['course']+':'+x['code']==r and x['bite']==s['id'] for x in d['syllabus'])
+assert len([r for r in d['syllabus'] if r['course']=='IGCSE'])==113
 with sync_playwright() as w:
- browser=w.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),args=['--no-sandbox'])
+ browser=w.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':1200,'height':850})
- errors=[];page.on('pageerror',lambda error: errors.append(str(error)))
- page.goto((p/'index.html').as_uri());page.wait_for_selector('.tile')
- assert page.locator('.tile').count()>08
- page.screenshot(path=str(p.parent/'library-preview.png'))
- page.get_by_role('button',name='A2',exact=True).click()
- assert page.locator('.tile').count()>0
- page.get_by_role('button',name='IB SL',exact=True).click()
- assert page.locator('.tile').count()>0
- page.locator('#search').fill('impossible to find')
- assert page.locator('.tile').count()==1
- page.locator('#search').fill('')
- for s in d['stories']:
-  page.goto((p/'index.html').as_uri()+'?embed=1&bite='+s['id'])
-  assert page.locator('h1').inner_text()==s['title']
-  for i,c in enumerate(s['cards']):
-   if c['kind']=='predict':
-    assert page.locator('#next').is_disabled()
-    page.locator('[data-answer="'+str(c['correct'])+'"]').click()
-    assert page.locator('.feedback').is_visible()
-   if i==0 and s['id']=='scarcity':page.screenshot(path=str(p.parent/'reader-preview.png'))
-   page.locator('#next').click()
-  assert '2 of 2' in page.locator('.completion').inner_text()
-  page.locator('#review').click()
-  assert page.locator('h1').inner_text()==s['title']
- page.goto((p/'index.html').as_uri()+'?embed=1&unit=IB:4.6')
- assert 'British promise' in page.locator('h1').inner_text()
+ errors=[]; page.on('pageerror',lambda error:errors.append(str(error)))
+ base=(p/'index.html').as_uri()
+ page.goto(base+'?course=IGCSE')
+ assert page.locator('.tile').count()==113
+ assert page.get_by_role('button',name='Cambridge IGCSE').get_attribute('aria-pressed')=='true'
+ page.locator('#search').fill('3.2.1')
+ assert page.locator('.tile').count()>=1
+ page.goto(base+'?embed=1&unit=IGCSE:3.2.1')
+ assert page.locator('h1').inner_text()=='The pay rise that emptied the shops'
+ assert page.locator('.art img').evaluate('(i)=>i.complete && i.naturalWidth>0')
+ assert page.locator('#guessAnswer').is_hidden()
+ page.locator('#guessReveal').click()
+ assert page.locator('#guessAnswer').is_visible()
+ page.locator('#revealConcept').click()
+ assert page.locator('#storyResolution').is_visible()
+ assert page.locator('h1').inner_text()=='Household spending, saving and borrowing'
+ page.locator('#beginPractice').click()
+ assert page.locator('[data-answer]').count()==3
+ page.locator('[data-answer="0"]').click()
+ assert page.locator('.feedback').is_visible()
  page.set_viewport_size({'width':375,'height':800})
- page.screenshot(path=str(p.parent/'mobile-preview.png'))
+ page.goto(base+'?embed=1&unit=IGCSE:2.6.2')
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
- page.locator('#next').click();page.locator('#next').click()
+ page.locator('#revealConcept').click()
+ assert page.locator('h1').inner_text()=='Calculating PED'
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
- page.screenshot(path=str(p.parent/'mobile-question.png'))
- page.goto((p.parent/'Bounomics_Bites_Preview.html').as_uri())
- assert page.locator('.tile').count()>0
+ page.locator('#beginPractice').click()
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.goto(base+'?embed=1&unit=CIE:1.1.1')
+ assert "billionaire" in page.locator('h1').inner_text()
+ page.goto(base+'?embed=1&unit=IB:4.6')
+ assert page.locator('h1').is_visible()
  assert not errors,errors
  browser.close()
-print('All validation and browser checks passed:',len(d['syllabus']),'syllabus entries')
+print('Desktop/mobile browser and existing embed checks passed.')

@@ -17,9 +17,11 @@ function runtime(query=''){
 }
 const {run,root}=runtime();
 assert(root.html.includes('Economics, one story at a time.'));
-assert.strictEqual(run('DATA.stories.length'),320);
-assert.strictEqual(run('DATA.syllabus.length'),459);
-assert.strictEqual(run('DATA.syllabus.filter(m=>m.bite).length'),459);
+assert.strictEqual(run('DATA.stories.length'),342);
+assert.strictEqual(run('DATA.syllabus.length'),572);
+assert.strictEqual(run('DATA.syllabus.filter(m=>m.bite).length'),572);
+run('state.course="IGCSE";renderLibrary()');assert(root.html.includes('113 available'));assert(root.html.includes('Cambridge IGCSE'));assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IGCSE").length'),113);
+let igcse=runtime('?embed=1&unit=IGCSE:3.2.1');assert.strictEqual(igcse.run('state.course'),'IGCSE');assert.strictEqual(igcse.run('state.story.id'),'igcse-3-2-1');
 run('state.course="A2";renderLibrary()');assert(!root.html.includes('No completed Bites'));
 run('state.course="SL";renderLibrary()');assert(!root.html.includes('No completed Bites'));
 for(let id of run('DATA.stories.map(s=>s.id)')){
@@ -105,4 +107,23 @@ audioTest.root.querySelector('#audio').onclick();assert(audioTest.run('state.pau
 audioTest.root.querySelector('#audio').onclick();assert(!audioTest.run('state.paused'));
 audioTest.root.querySelector('#beginPractice').onclick();assert(!audioTest.run('state.playing'));
 assert.strictEqual(audioTest.run('state.stage'),'practice');
-console.log('Logic checks passed for 320 stories, 459 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, narrated answer continuity, question gating and scoring.');
+console.log('Logic checks passed for 342 stories, 572 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, narrated answer continuity, question gating and scoring.');
+for(const row of run('DATA.syllabus.filter(m=>m.course==="IGCSE")')){
+ const t=runtime('?embed=1&unit=IGCSE:'+row.code);
+ assert.strictEqual(t.run('state.course'),'IGCSE');assert.strictEqual(t.run('state.story.id'),row.bite);
+ const s=JSON.parse(t.run('JSON.stringify(state.story)'));
+ const norm=v=>String(v).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ for(const passage of [s.title,s.description,s.hook,s.closingQuestion,...s.narrative])assert(!(' '+norm(passage)+' ').includes(' '+norm(s.summary.title)+' '),'Premature IGCSE label '+row.code);
+ assert(s.closingQuestion.endsWith('?'));assert(s.cards.filter(c=>c.kind==='predict').length===2);
+ assert(fs.existsSync(__dirname+'/'+s.artFile));
+ t.root.querySelector('#revealConcept').onclick();
+ assert(t.root.html.includes('storyResolution'));assert(t.root.html.includes('conceptSummary'));
+}
+assert.strictEqual(run('new Set(DATA.syllabus.filter(m=>m.course==="IGCSE").map(m=>m.bite)).size'),113);
+const ped=runtime('?embed=1&unit=IGCSE:2.6.2');assert.strictEqual(ped.run('state.story.summary.title'),'Calculating PED');
+const old=runtime('?embed=1&unit=CIE:2.2.2');assert.notStrictEqual(old.run('state.story.summary.title'),'Calculating PED');
+const content=JSON.parse(read('content.json')), manifest=JSON.parse(read('artwork-manifest.json'));
+assert.strictEqual(manifest.length,342);
+assert.strictEqual(new Set(manifest.map(m=>m.sha256)).size,342);
+for(const a of manifest)assert.strictEqual(require('crypto').createHash('sha256').update(fs.readFileSync(__dirname+'/'+a.file)).digest('hex'),a.sha256);
+console.log('IGCSE: all 113 unique subsection links, course state, story reveal, artwork hashes and specialised PED version passed.');

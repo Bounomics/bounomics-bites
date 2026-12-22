@@ -2558,5 +2558,181 @@
     "sha256": "d85fc34d67c9047094aa17b459ca33806eccd1aff691efdcfa68232ebf1e2614",
     "width": 310,
     "height": 310
+  },
+  {
+    "id": "igcse-3-2-1",
+    "title": "The pay rise that emptied the shops",
+    "file": "story-art/igcse-3-2-1.jpg",
+    "sha256": "9005f63be6db56fc758f643543243897aaafbb7a7ac097a0dddf79d4d76c68b5",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "igcse-3-3-1",
+    "title": "The student who turned down the bigger salary",
+    "file": "story-art/igcse-3-3-1.jpg",
+    "sha256": "1cb4a37f1bba4258c816a1880965f09b266b0e065391c9b70e9383169ab4ed43",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "igcse-3-4-1",
+    "title": "The sandwich with three different addresses",
+    "file": "story-art/igcse-3-4-1.jpg",
+    "sha256": "9d947afa1cc3ee0f18625a8fc8a38ab34af2888cc9658118005dabbf4e4b32a3",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "igcse-3-5-2",
+    "title": "The laundry that hired nobody",
+    "file": "story-art/igcse-3-5-2.jpg",
+    "sha256": "dbf09a5d5b3f8b4b5ee28f8a6a8100483b63f9d0ebfc94d9ecc89610f503b3dc",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "igcse-3-5-3",
+    "title": "The factory that did less and won",
+    "file": "story-art/igcse-3-5-3.jpg",
+    "sha256": "4f4f907b67862d1274748bb680802119c005ab96fb34bc04b8ae3afc18118a6f",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "igcse-2-4-3",
+    "title": "The stall that had too many drinks and too few drinks",
+    "file": "story-art/igcse-2-4-3.jpg",
+    "sha256": "12be3aba2ecab4f8f2fcf10b3a8b25da15d95fbc34948d213f36678dc72756f4",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "igcse-3-1-2",
+    "title": "The bank that doesn't have a queue",
+    "file": "story-art/igcse-3-1-2.jpg",
+    "sha256": "361672b3d086d20ee6d6ee8117947c689bcb2ae44b5aacbad49feee868dfc7ef",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "igcse-5-1-2",
+    "title": "The millionaire's town with no dentist",
+    "file": "story-art/igcse-5-1-2.jpg",
+    "sha256": "0bab193c67cd4a1af63c3d70996b82fc6c1bb83f683f57be0b0e9a07d1d483b9",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "igcse-5-3-1",
+    "title": "The village that ran out of children",
+    "file": "story-art/igcse-5-3-1.jpg",
+    "sha256": "4d8a51308c872111f335059bb71fa31a77fd51160ff4eaf64bcbc5812c1f70bd",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "igcse-5-4-1",
+    "title": "The two villages that earned the same harvest",
+    "file": "story-art/igcse-5-4-1.jpg",
+    "sha256": "8603221e40f3463f9e94ff237505437804b6aeeac1087da45b11ca0fc07c7a51",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "igcse-6-3-2",
+    "title": "The money that couldn't buy a holiday",
+    "file": "story-art/igcse-6-3-2.jpg",
+    "sha256": "d5b869951c1c0806fe99861d5d02bbaa01f121feaa41c8bc830df35c97ad762d",
+    "width": 309,
+    "height": 309
+  },
+  {
+    "id": "igcse-6-2-2",
+    "title": "The phone that travelled further than its owner",
+    "file": "story-art/igcse-6-2-2.jpg",
+    "sha256": "c2b657afa5bbc9d2c8215b9f69f62eb2d186a2a0cd8ca1890702b0f0524aeaaf",
+    "width": 310,
+    "height": 309
+  },
+  {
+    "id": "igcse-2-2-2",
+    "title": "The ice cream that changed its mind without changing flavour",
+    "file": "story-art/igcse-2-2-2.jpg",
+    "sha256": "530fbf3155d80289b66e9ddcd4b12a659d190b2fdf3f9a3b3df810ddb9817b0d",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "igcse-2-3-2",
+    "title": "The farmer who wanted to work on Saturday",
+    "file": "story-art/igcse-2-3-2.jpg",
+    "sha256": "0c277ddabe1c6a89d1314309317d03edaad6c20ae11263f69e8d21822a9279db",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "igcse-3-3-2",
+    "title": "The pay rise that started in a queue",
+    "file": "story-art/igcse-3-3-2.jpg",
+    "sha256": "dd241bb0303d86bbbf05a8116c07a7bf869bdc0d37fb377b067a9283fe11bd3c",
+    "width": 309,
+    "height": 310
+  },
+  {
+    "id": "igcse-4-5-4",
+    "title": "The shopping centre that scared itself",
+    "file": "story-art/igcse-4-5-4.jpg",
+    "sha256": "75c5ae185b6d11b2c47a9c564bab055018341d5fcdc13e1626d07902b2833f03",
+    "width": 310,
+    "height": 310
+  },
+  {
+    "id": "igcse-2-1-1",
+    "title": "The fruit stall nobody planned",
+    "file": "story-art/igcse-2-1-1.jpg",
+    "sha256": "242df59f4f17cb0a69b4be7605dad7b5564074ae7943b52a688e7d330a903d20",
+    "width": 508,
+    "height": 508
+  },
+  {
+    "id": "igcse-2-10-1",
+    "title": "The town with two kinds of shopkeeper",
+    "file": "story-art/igcse-2-10-1.jpg",
+    "sha256": "3809981c0d3f7e2e839ced6333130a0c3e86eeda1eeafb9ed2250d05522ff6ef",
+    "width": 508,
+    "height": 508
+  },
+  {
+    "id": "igcse-2-10-2",
+    "title": "The park that made the shops richer",
+    "file": "story-art/igcse-2-10-2.jpg",
+    "sha256": "68d774974a7da744117b236365c4c87917afbd1b49e7694a3e2372b2c51d7418",
+    "width": 508,
+    "height": 508
+  },
+  {
+    "id": "igcse-3-6-2",
+    "title": "The café that got cheaper by selling more",
+    "file": "story-art/igcse-3-6-2.jpg",
+    "sha256": "b72e631c1ae2b149f001a71ff2875ba9001e15da6d86854ef794033ad03a82ce",
+    "width": 508,
+    "height": 508
+  },
+  {
+    "id": "igcse-3-6-4",
+    "title": "The cupcake stall that sold less and took more money",
+    "file": "story-art/igcse-3-6-4.jpg",
+    "sha256": "a4081973217036e477dcfbb854aa6ad9bcc477238dcf24e1a65dd21ead2f2ead",
+    "width": 508,
+    "height": 508
+  },
+  {
+    "id": "igcse-3-7-1",
+    "title": "The café that couldn't raise its price",
+    "file": "story-art/igcse-3-7-1.jpg",
+    "sha256": "9456af4bf8278a12b94af3aeb37304c977a1896e065d65cb51461e5b14d81f9d",
+    "width": 508,
+    "height": 508
   }
 ]
