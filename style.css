@@ -62,3 +62,42 @@ footer{padding:18px 30px;border-top:1px solid var(--line);display:flex;gap:15px;
 .photo-art .photo-cell{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;aspect-ratio:1;overflow:hidden}
 @supports(width:100cqw){.photo-art .photo-cell{width:max(100cqw,100cqh);height:max(100cqw,100cqh)}}
 .photo-art .photo-cell img{position:absolute;max-width:none;object-fit:fill;display:block}
+
+/* Bounomics scene reader: white editorial layout and distinct teal controls. */
+.scene-reader{width:100%;max-width:1240px;margin:auto}
+.scene-reader .reader-top{margin:0 0 18px;padding-bottom:10px}
+.scene-header{display:flex;flex-direction:column;gap:6px;margin:0 0 20px}
+.scene-header .kicker{margin:0;font-size:11px}
+.scene-title{font-size:clamp(24px,3vw,38px);line-height:1.18;overflow-wrap:anywhere}
+.scene-progress{display:flex;gap:6px;margin:0 0 28px}
+.scene-progress>span{height:6px;background:white;border:1px solid var(--line);border-radius:5px;flex:1}
+.scene-progress>span.done{background:var(--accent);border-color:var(--accent);opacity:.45}
+.scene-progress>span.current{background:var(--accent);border-color:var(--accent)}
+.scene-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,40%);gap:clamp(20px,4vw,54px);align-items:center}
+.scene-copy{min-width:0;display:flex;align-items:center}
+.scene-copy .narrative p{font-size:clamp(21px,2.5vw,34px);font-weight:400;line-height:1.5;margin:0 0 16px}
+.scene-copy .narrative p:last-child{margin-bottom:0}
+.scene-copy .narrative .closing-question{font-size:clamp(19px,2vw,26px);font-weight:800;padding-top:18px;margin-top:20px}
+.scene-cover{min-width:0}
+.scene-cover .art{aspect-ratio:4/3;max-height:480px;border-radius:14px}
+.scene-content{min-height:180px;touch-action:pan-y}
+.scene-footer{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.scene-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.scene-nav button{min-height:44px}
+.scene-nav .primary{background:var(--accent);color:white}
+.scene-audio{margin:14px 0 0;max-width:650px}
+.scene-audio .audio-head .quiet{min-height:35px}
+.scene-summary{max-width:900px}
+.scene-summary h1{font-size:clamp(30px,4vw,48px)}
+.scene-reader .concept-guess{max-width:900px}
+@media(max-width:700px){
+ .scene-layout{grid-template-columns:1fr;gap:20px}
+ .scene-copy .narrative p{font-size:clamp(20px,5vw,25px);line-height:1.55}
+ .scene-cover .art{aspect-ratio:16/10;max-height:340px}
+ .scene-progress{margin-bottom:20px}
+ .scene-nav .primary{flex:1}
+ .scene-audio .audio-head{gap:8px;flex-wrap:wrap}
+ .scene-audio .audio-head>div{min-width:110px}
+ .scene-audio .audio-head .quiet{padding:6px 9px}
+ .scene-footer{margin-top:20px}
+}

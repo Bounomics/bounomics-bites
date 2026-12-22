@@ -39,7 +39,20 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
   assert(!(' '+norm(passage)+' ').includes(topic),'Premature concept label: '+story.id+' '+passage);
  }
 
- assert(!root.html.includes('conceptSummary'));assert(!root.html.includes('beginPractice'));assert(root.html.includes('revealConcept'));
+ assert(!root.html.includes('conceptSummary'));assert(!root.html.includes('beginPractice'));
+ const count=run('storyScenes(state.story).length');
+ assert(count>=3&&count<=6);
+ assert.strictEqual(run('storyScenes(state.story).flatMap(s=>s.paragraphs).join("\\n")'),story.narrative.join('\n'));
+ assert(root.html.includes('Scene 1 of '+count));
+ assert(!root.html.includes('guessReveal'));assert(!root.html.includes('revealConcept'));
+ for(let i=1;i<count;i++){
+  root.querySelector('#nextScene').onclick();
+  assert.strictEqual(run('state.sceneIndex'),i);
+  assert(root.html.includes('Scene '+(i+1)+' of '+count));
+  assert(!root.html.includes('conceptSummary'));
+ }
+ assert(root.html.includes('revealConcept'));
+ root.querySelector('#prevScene').onclick();assert.strictEqual(run('state.sceneIndex'),count-2);root.querySelector('#nextScene').onclick();
  assert(run('state.story.closingQuestion.endsWith("?")'));assert(root.html.includes('id="closingQuestion"'));assert(root.html.indexOf('closingQuestion')<root.html.indexOf('revealConcept'));assert(run('narrativeParts(state.story).at(-1)===state.story.closingQuestion'));
  assert(!run('narrativeParts(state.story).join(" ").includes(state.story.summary.explanation)'));
  assert(root.html.includes('<img src='));
@@ -56,7 +69,7 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
  assert.strictEqual(guessAnswer.textContent,'');
  assert.strictEqual(guessButton.textContent,'Reveal answer');
  assert(!root.html.includes('data-answer='));
- assert(run('narrativeParts(state.story).length>=3'));
+ assert(run('narrativeParts(state.story).length>=2'));
  root.querySelector('#revealConcept').onclick();
  assert.strictEqual(run('state.stage'),'summary');
  assert(root.html.includes('storyResolution'));
@@ -96,7 +109,12 @@ state.rate=0.8;`);
 audioTest.root.querySelector('#audio').onclick();
 assert(audioTest.run('state.playing'));
 assert(audioTest.run('window.spoken.at(-1).text.includes("billionaire")'));
-const prior=audioTest.run('window.spoken.length');
+// Finish the first narration: it must advance automatically to the next scene.
+ audioTest.run('for(let i=0;state.sceneIndex===0&&i<30;i++)window.spoken.at(-1).onend()');
+ assert.strictEqual(audioTest.run('state.sceneIndex'),1);
+ audioTest.run('for(let i=0;state.playing&&i<100;i++)window.spoken.at(-1).onend()');
+ assert(audioTest.run('!state.playing && state.stage==="story" && state.sceneIndex===storyScenes(state.story).length-1'));
+ const prior=audioTest.run('window.spoken.length');
 audioTest.root.querySelector('#revealConcept').onclick();
 assert.strictEqual(audioTest.run('window.spoken.length'),prior+1);
 assert(audioTest.run('state.playing && state.stage==="summary"'));
@@ -116,6 +134,7 @@ for(const row of run('DATA.syllabus.filter(m=>m.course==="IGCSE")')){
  for(const passage of [s.title,s.description,s.hook,s.closingQuestion,...s.narrative])assert(!(' '+norm(passage)+' ').includes(' '+norm(s.summary.title)+' '),'Premature IGCSE label '+row.code);
  assert(s.closingQuestion.endsWith('?'));assert(s.cards.filter(c=>c.kind==='predict').length===2);
  assert(fs.existsSync(__dirname+'/'+s.artFile));
+ while(t.run('state.sceneIndex<storyScenes(state.story).length-1'))t.root.querySelector('#nextScene').onclick();
  t.root.querySelector('#revealConcept').onclick();
  assert(t.root.html.includes('storyResolution'));assert(t.root.html.includes('conceptSummary'));
 }
@@ -172,7 +191,9 @@ assert.strictEqual(new Set(content.stories.map(s=>s.narrative.join('\n'))).size,
 for(const s of content.stories)if(s.igcseVersion?.narrative)assert(s.igcseVersion.narrative.some(p=>p.includes('“')));
 const employment=runtime('?embed=1&unit=CIE:6.2.3-focus-protect-jobs');
 assert.strictEqual(employment.run('state.story.id'),'focus-protect-jobs');
-assert(employment.root.html.includes('Dave')&&employment.root.html.includes('Martin')&&employment.root.html.includes('ten apprentices'));
+assert(employment.root.html.includes('Dave')&&employment.root.html.includes('Martin'));
+while(employment.run('state.sceneIndex<storyScenes(state.story).length-1'))employment.root.querySelector('#nextScene').onclick();
+assert(employment.root.html.includes('ten apprentices'));
 assert(!employment.root.html.includes('Protecting domestic employment'));
 employment.root.querySelector('#revealConcept').onclick();
 assert(employment.root.html.includes('Protecting domestic employment'));
