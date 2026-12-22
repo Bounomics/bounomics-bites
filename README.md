@@ -42,3 +42,6 @@ Each Bite now displays a unique, AI-generated realistic photograph. The new comp
 
 ## Focused concept Bites
 This expansion adds 32 original photographic stories and 129 supplementary teaching mappings (374 distinct Bites, 701 links overall). Existing 572 subsection links remain unchanged. The extra rows are marked **Focus** and follow their original subsection in syllabus order. Their `-focus-` URL suffixes are local Bounomics identifiers, not official syllabus codes. Related existing stories (for example tariffs, quotas, export subsidies, administrative barriers and externality types) are reused across qualifications rather than duplicated. Search by concept or the original syllabus code to find them. Each focus row has an independent embed URL in `embed-links.csv`.
+
+## Conversational storytime update
+All 374 narratives now include individually written dialogue; 66 selected stories have more extensive scene-by-scene rewrites, including the IGCSE originals, focused concept Bites and key unit examples. The remaining stories keep the established factual scenario behind their new conversational openings. The original 701 links, story IDs, illustrations, practice cards and narration/reveal behaviour remain in place. The employment-protection example's title was corrected to match its actual steel and washing-machine factory scenario.

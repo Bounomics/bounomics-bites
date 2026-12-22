@@ -165,3 +165,15 @@ for(const tile of photoManifest.tiles){
  assert(t.root.html.includes('left:'+(-tile.column*100)+'%;top:'+(-tile.row*100)+'%'));
 }
 console.log('All 374 Bites reference unique photographic tiles; all 24 image assets are integrity-checked.');
+
+// Each story uses an individually written conversational narrative.
+assert.strictEqual(content.stories.filter(s=>s.narrative.some(p=>p.includes('“'))).length,374);
+assert.strictEqual(new Set(content.stories.map(s=>s.narrative.join('\n'))).size,374);
+for(const s of content.stories)if(s.igcseVersion?.narrative)assert(s.igcseVersion.narrative.some(p=>p.includes('“')));
+const employment=runtime('?embed=1&unit=CIE:6.2.3-focus-protect-jobs');
+assert.strictEqual(employment.run('state.story.id'),'focus-protect-jobs');
+assert(employment.root.html.includes('Dave')&&employment.root.html.includes('Martin')&&employment.root.html.includes('ten apprentices'));
+assert(!employment.root.html.includes('Protecting domestic employment'));
+employment.root.querySelector('#revealConcept').onclick();
+assert(employment.root.html.includes('Protecting domestic employment'));
+console.log('All conversational narratives and the safeguarding employment example passed.');
