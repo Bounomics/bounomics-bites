@@ -1,5 +1,5 @@
 {
-  "version": "all-subsections-strong-hooks-2",
+  "version": "all-subsections-no-spoilers-1",
   "sources": {
     "cambridge": "https://www.cambridgeinternational.org/Images/697423-2026-2028-syllabus.pdf",
     "ib": "https://thecuriouseconomist.com/wp-content/uploads/2022/11/Economics-guide-first-assessment-2022.pdf"
@@ -4363,7 +4363,7 @@
         "He offers to hire a helicopter, but all three events take place at midday. His daughter points at the clock.",
         "His assistant offers to move the stadium match. The billionaire laughs: that would inconvenience fifty thousand spectators. On the table are three tickets, three invitations and one very ordinary clock."
       ],
-      "closingQuestion": "So, can even a billionaire suffer from scarcity?",
+      "closingQuestion": "So, what was the one thing the billionaire could never buy, however much he offered?",
       "summary": {
         "title": "Scarcity",
         "context": "",
@@ -5740,7 +5740,7 @@
         "A shop also hands out complimentary bottled water, although workers and materials were needed to produce it. A zero price does not always mean no sacrifice was made.",
         "The walker offers his friend a free bottle of water. The shopkeeper reminds him that the café paid for the bottle, the delivery and the workers who filled it."
       ],
-      "closingQuestion": "So, why were some things with no price tag still economic goods?",
+      "closingQuestion": "So, why do some things with no price tag still require resources to provide?",
       "summary": {
         "title": "Free and economic goods",
         "context": "",
@@ -6816,7 +6816,7 @@
       "id": "as-2-2-5",
       "topic": "PED on a straight-line curve",
       "title": "Ten empty cinema seats aren't always ten empty seats",
-      "description": "A cinema's demand curve is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
+      "description": "A cinema's graph of ticket purchases against prices is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
       "refs": [
         "CIE:2.2.5",
         "IB:2.5.5"
@@ -6825,13 +6825,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A cinema's demand curve is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
-        "At the expensive end of a cinema's straight-line demand schedule, a price cut from £10 to £9 increases sales from 10 to 20 tickets.",
+        "A cinema's graph of ticket purchases against prices is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
+        "At the expensive end of a cinema's straight-line price and ticket table, a price cut from £10 to £9 increases sales from 10 to 20 tickets.",
         "At the cheap end, a cut from £2 to £1 increases sales from 90 to 100.",
         "Ten extra customers appear each time.",
         "The manager traces a ruler along the straight line and sees the same absolute slope throughout. Yet the expensive seats were a much larger share of the initial sales."
       ],
-      "closingQuestion": "So, why was the first price cut so much more elastic even though the slope was unchanged?",
+      "closingQuestion": "So, why did the first price cut produce a much larger percentage response even though the slope was unchanged?",
       "summary": {
         "title": "PED on a straight-line curve",
         "context": "",
@@ -6882,7 +6882,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "A cinema's demand curve is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
+      "hook": "A cinema's graph of ticket purchases against prices is perfectly straight. Yet two equally sized price cuts have wildly different percentage effects.",
       "artFile": "story-art/as-2-2-5.jpg"
     },
     {
@@ -7049,7 +7049,7 @@
         "Tea and biscuits are often purchased together. She is considering a coffee price rise, a gift-box expansion and a biscuit promotion.",
         "She briefs the staff before making any decision. The plan for one product depends on how buyers react to that product's price, while the gift-box forecast depends on something quite different."
       ],
-      "closingQuestion": "So, how could three elasticity estimates save the café from expensive mistakes?",
+      "closingQuestion": "So, how could measuring three different customer reactions save the café from expensive mistakes?",
       "summary": {
         "title": "Business decisions using elasticities",
         "context": "",
@@ -7995,7 +7995,7 @@
         "Prices and quantities change by different amounts. Two growers discover that the size of the losses and gains from trading depends on more than the size of the frost.",
         "A trader compares the two markets on a pair of diagrams. Although the weather was equally bad, the buyers' willingness to switch products and producers' responses differed."
       ],
-      "closingQuestion": "So, why could one shortage change surplus differently in two markets?",
+      "closingQuestion": "So, why did the same frost change the gains from trading differently in the two markets?",
       "summary": {
         "title": "Elasticity and changes in surplus",
         "context": "",
@@ -8343,7 +8343,7 @@
     {
       "id": "as-3-2-2",
       "topic": "Subsidy incidence",
-      "title": "The bus fare that swallowed a subsidy",
+      "title": "The bus fare that swallowed a pound",
       "description": "The government gives money to make bus travel cheaper. The fare falls by less than promised. Has part of the money vanished?",
       "refs": [
         "CIE:3.2.2",
@@ -8355,11 +8355,11 @@
       "narrative": [
         "The government gives money to make bus travel cheaper. The fare falls by less than promised. Has part of the money vanished?",
         "A council pays a bus operator £1 for every ticket sold.",
-        "The fare falls from £4 to £3.40, but the operator receives £4.40 including the subsidy.",
+        "The fare falls from £4 to £3.40, but the operator receives £4.40 including the council's payment.",
         "More passengers travel. A passenger asks why the fare did not fall by the entire pound.",
         "A passenger asks to see the operator's new fare notice. A councillor adds the government payment to the customer's fare so everyone can follow where the full pound went."
       ],
-      "closingQuestion": "So, where did the rest of the subsidy go?",
+      "closingQuestion": "So, where did the rest of the council's pound go?",
       "summary": {
         "title": "Subsidy incidence",
         "context": "",
@@ -8795,7 +8795,7 @@
         "In the other a few earn much more and many much less. A statistician compares the distribution instead of reporting a single average.",
         "A mayor compares newspapers from both towns. The average-income headline is identical, but interviews with residents reveal very different distributions of earnings."
       ],
-      "closingQuestion": "So, why did two towns with the same average income need very different inequality measures?",
+      "closingQuestion": "So, why wasn't an average salary enough to tell us how differently the two towns' residents lived?",
       "summary": {
         "title": "Measuring inequality",
         "context": "",
@@ -8941,7 +8941,7 @@
         "One proposal raises take-home pay, another helps those without work, and another gives access to healthcare.",
         "At the meeting one parent needs help paying rent while another needs affordable healthcare. A third is employed but earns very little. The proposals affect each household differently."
       ],
-      "closingQuestion": "So, why did the city need more than one way to narrow inequality?",
+      "closingQuestion": "So, why did the city need more than one way to close the gap between richer and poorer families?",
       "summary": {
         "title": "Redistribution policies",
         "context": "",
@@ -9145,7 +9145,7 @@
       "id": "as-4-1-3",
       "topic": "Market and basic prices",
       "title": "The £120 purchase that wasn't worth £120",
-      "description": "A customer hands over £120. The statistician records £100 at basic prices. Nobody has stolen the missing £20.",
+      "description": "A customer hands over £120. The statistician records £100 before including the product tax. Nobody has stolen the missing £20.",
       "refs": [
         "CIE:4.1.3"
       ],
@@ -9153,13 +9153,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A customer hands over £120. The statistician records £100 at basic prices. Nobody has stolen the missing £20.",
+        "A customer hands over £120. The statistician records £100 before including the product tax. Nobody has stolen the missing £20.",
         "A manufacturer sells an item for £120 including £20 of product tax, with no subsidy.",
         "It receives £100 before other costs.",
         "The national accountant wants to distinguish the market price paid by the buyer from the amount attributable to production.",
         "The buyer leaves with the product and a receipt showing the full amount paid. The accountant then asks how much of that price is a tax rather than income attributable to the producer."
       ],
-      "closingQuestion": "So, why did a £120 purchase count as £100 at basic prices in this example?",
+      "closingQuestion": "So, why did a £120 purchase count as just £100 to the statistician?",
       "summary": {
         "title": "Market and basic prices",
         "context": "",
@@ -9210,7 +9210,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "A customer hands over £120. The statistician records £100 at basic prices. Nobody has stolen the missing £20.",
+      "hook": "A customer hands over £120. The statistician records £100 before including the product tax. Nobody has stolen the missing £20.",
       "artFile": "story-art/as-4-1-3.jpg"
     },
     {
@@ -9228,7 +9228,7 @@
         "The factory produces a million pounds of output. At the same time, its machines are wearing out. How much has really been added?",
         "A factory produces £1 million of added value each year.",
         "Its equipment loses £100,000 in value through depreciation.",
-        "A manager celebrates the full million, but the accountant says £900,000 is the net figure. The two numbers measure different things.",
+        "A manager celebrates the full million, but the accountant says £900,000 is what remains after accounting for the wear and tear. The two numbers measure different things.",
         "A technician shows the manager a worn component that needs replacement. The new output is useful, but part of the resources generated will be needed simply to maintain the factory's equipment."
       ],
       "closingQuestion": "So, why did a million pounds of output leave only £900,000 after accounting for worn-out capital?",
@@ -9444,11 +9444,11 @@
       "narrative": [
         "The factory workers show the manager a warehouse full of unsold goods. Nothing is broken. That is precisely why he is worried.",
         "Businesses produce goods expecting customers to spend their usual amounts.",
-        "Households instead save more, while investment and other injections remain unchanged.",
-        "Firms notice unwanted inventories and reduce production. In a later period injections match leakages, so planned expenditure matches output.",
+        "Households instead save more, while business investment and other additions to spending remain unchanged.",
+        "Firms notice unwanted inventories and reduce production. In a later period additions to spending match money withdrawn from it, so planned expenditure matches output.",
         "A shop owner realises that customers' changing plans are not automatically matched by new investment spending. Her production plans for the next month are revised downward."
       ],
-      "closingQuestion": "So, why did the pile of unsold goods indicate the circular flow was out of balance?",
+      "closingQuestion": "So, why did a pile of unsold goods tell the manager that the economy's spending and production no longer matched?",
       "summary": {
         "title": "Circular flow equilibrium",
         "context": "",
@@ -9592,7 +9592,7 @@
         "The accountant separates the different categories of expenditure to estimate total demand for domestic output.",
         "At the weekly meeting the manager sorts each invoice into a folder. Domestic household orders differ from purchases of business machinery and orders from overseas."
       ],
-      "closingQuestion": "So, why did the factory's four kinds of customer help explain aggregate demand?",
+      "closingQuestion": "So, how did four different sources of spending keep the factory alive?",
       "summary": {
         "title": "Components of AD",
         "context": "",
@@ -9810,7 +9810,7 @@
         "Firms respond to higher expected sales. A graph of total planned expenditure now looks different even though today's price level has not changed.",
         "The store manager checks whether he has actually cut the price of anything. He has not, yet customers across the town are ordering more from many different firms."
       ],
-      "closingQuestion": "So, why did the town's entire AD curve move when prices had barely changed?",
+      "closingQuestion": "So, why were people buying more at every possible price level when the price tags had barely changed?",
       "summary": {
         "title": "AD shifts",
         "context": "",
@@ -10101,7 +10101,7 @@
         "The first change mainly affects current costs; the second can change the economy's capacity as well.",
         "The delivery costs settle after repairs, but the rail link remains in use for years. The economist distinguishes a temporary disruption from a lasting improvement in what firms can produce."
       ],
-      "closingQuestion": "So, why might the storm and the railway shift different aggregate supply curves?",
+      "closingQuestion": "So, why might the storm change today's production while the railway changes what can be produced in the future?",
       "summary": {
         "title": "Shifts in SRAS and LRAS",
         "context": "",
@@ -10168,7 +10168,7 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "Two diagrams show output changing. They may look almost identical, but one represents movement along a curve and the other an entirely different event.",
-        "In one case the general price level falls and households buy more on the existing AD curve.",
+        "In one case the general price level falls and households buy more on the existing spending curve.",
         "In another confidence improves, so spending increases at every price level.",
         "A factory's cost increase likewise changes output offered at the same price level rather than changing the price level itself.",
         "A student puts the two curves on the same board. She checks whether the graph's axes changed or whether an influence not shown on the axes caused the difference."
@@ -10244,7 +10244,7 @@
         "A country's retailers see more planned spending than firms are currently supplying.",
         "Some raise prices.",
         "Elsewhere unwanted stock prompts firms to reduce production. Economists model the point where desired aggregate expenditure and planned aggregate output are consistent.",
-        "An economist uses the simplified diagram to locate the crossing point. She reminds the newspaper reporter that an economy can have equilibrium even while some resources remain unemployed."
+        "An economist uses the simplified diagram to locate the crossing point. She reminds the newspaper reporter that spending and production can match even while some resources remain unemployed."
       ],
       "closingQuestion": "So, how can a whole economy find a level of prices and output at which spending and production match?",
       "summary": {
@@ -10447,7 +10447,7 @@
     {
       "id": "as-4-4-2",
       "topic": "Measuring growth",
-      "title": "The smaller country that won the growth race",
+      "title": "The smaller country that won the race",
       "description": "One country adds more pounds of output. Another adds fewer pounds and claims it grew faster. Both may be right.",
       "refs": [
         "CIE:4.4.2",
@@ -10458,12 +10458,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "One country adds more pounds of output. Another adds fewer pounds and claims it grew faster. Both may be right.",
-        "A country reports real GDP of 100 billion units last year and 104 billion this year.",
-        "Its newspaper writes that output increased by four billion and asks what percentage growth that represents.",
+        "A country reports total production measured at unchanged prices of 100 billion units last year and 104 billion this year.",
+        "Its newspaper writes that output increased by four billion and asks what percentage increase that represents.",
         "A smaller country's output grows by two billion from a base of twenty.",
         "At the press conference the countries' representatives compare percentages. The smaller country started from a much lower base, so simply comparing extra billions can be misleading."
       ],
-      "closingQuestion": "So, why could the smaller country's two-billion gain represent faster growth?",
+      "closingQuestion": "So, why could an extra two billion represent a bigger percentage increase than an extra four billion?",
       "summary": {
         "title": "Measuring growth",
         "context": "",
@@ -10531,12 +10531,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "The newspaper announces a huge rise in the value of production. Shoppers stare at higher prices and ask how much richer anyone actually became.",
-        "A country's nominal GDP rises by 8%.",
+        "A country's total value of production at today's prices rises by 8%.",
         "Its general output price index also rises by 8%.",
         "The finance minister celebrates a larger monetary total until a statistician points out that, in this simplified example, the same general quantity of output was produced.",
         "A journalist compares the values of a representative set of output at both years' prices. Once price changes are allowed for, the impressive headline number looks very different."
       ],
-      "closingQuestion": "So, why did the country's impressive cash figures not prove real growth?",
+      "closingQuestion": "So, why didn't the country's impressive cash figures prove that it had produced more?",
       "summary": {
         "title": "Nominal and real GDP growth",
         "context": "",
@@ -10738,8 +10738,8 @@
     {
       "id": "as-4-5-1",
       "topic": "Meaning of unemployment",
-      "title": "The unemployed person who wasn't unemployed",
-      "description": "Three neighbours have no paid job. The official unemployment figures count just one of them. Is the statistician cheating?",
+      "title": "Three people without jobs. Only one makes the list.",
+      "description": "Three neighbours have no paid job. The official jobseeker figures count just one of them. Is the statistician cheating?",
       "refs": [
         "CIE:4.5.1"
       ],
@@ -10747,13 +10747,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Three neighbours have no paid job. The official unemployment figures count just one of them. Is the statistician cheating?",
+        "Three neighbours have no paid job. The official jobseeker figures count just one of them. Is the statistician cheating?",
         "Three neighbours have no paid jobs.",
         "One is actively applying for vacancies and can start next week. Another is retired and does not want work.",
         "A third is studying full time and not looking for employment. The statistics office does not classify all three in the same way.",
         "The local newspaper initially counts anyone not receiving a payslip. The employment adviser asks which people are actually available for work and seeking a job."
       ],
-      "closingQuestion": "So, why wasn't every neighbour without a job counted as unemployed?",
+      "closingQuestion": "So, why did the statistics office count only one neighbour when all three had no paid job?",
       "summary": {
         "title": "Meaning of unemployment",
         "context": "",
@@ -10804,14 +10804,14 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "Three neighbours have no paid job. The official unemployment figures count just one of them. Is the statistician cheating?",
+      "hook": "Three neighbours have no paid job. The official jobseeker figures count just one of them. Is the statistician cheating?",
       "artFile": "story-art/as-4-5-1.jpg"
     },
     {
       "id": "as-4-5-2",
       "topic": "Measuring unemployment",
       "title": "The jobless people who disappeared from the statistics",
-      "description": "The headline says fewer people are unemployed. A job centre says some stopped looking. How can both be true?",
+      "description": "The headline says fewer people are out of work and looking. A job centre says some stopped looking. How can both be true?",
       "refs": [
         "CIE:4.5.2",
         "IB:3.3.4"
@@ -10820,13 +10820,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The headline says fewer people are unemployed. A job centre says some stopped looking. How can both be true?",
-        "A town reports 600 unemployed people in a labour force of 10,000.",
+        "The headline says fewer people are out of work and looking. A job centre says some stopped looking. How can both be true?",
+        "A town reports 600 available jobseekers in a labour force of 10,000.",
         "A discouraged worker has stopped applying and is no longer counted under an active-search measure.",
-        "Some jobseekers do not claim unemployment benefits. Different methods therefore generate different figures.",
+        "Some jobseekers do not claim jobseekers' benefits. Different methods therefore generate different figures.",
         "A reporter compares the survey results with benefit-office records. Both can be useful without necessarily recording exactly the same group of people."
       ],
-      "closingQuestion": "So, why did the official unemployment list miss some people who wanted work?",
+      "closingQuestion": "So, why might the official figures miss people who would like to work?",
       "summary": {
         "title": "Measuring unemployment",
         "context": "",
@@ -10877,7 +10877,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "The headline says fewer people are unemployed. A job centre says some stopped looking. How can both be true?",
+      "hook": "The headline says fewer people are out of work and looking. A job centre says some stopped looking. How can both be true?",
       "artFile": "story-art/as-4-5-2.jpg"
     },
     {
@@ -10968,7 +10968,7 @@
         "A factory closes. Across town a café loses customers, and the tax office loses revenue. Why does losing one job reach so many strangers?",
         "A factory closes.",
         "Workers lose wages and spend less at local shops. The government receives less income tax and may spend more on benefits.",
-        "Some families experience reduced living standards, and skills risk deteriorating if unemployment lasts. Products that could have been made remain unproduced.",
+        "Some families experience reduced living standards, and skills risk deteriorating if they remain out of work. Products that could have been made remain unproduced.",
         "The café owner notices a familiar lunch table is suddenly empty each weekday. She calls her suppliers to reduce next week's deliveries, spreading the effects beyond the factory gates."
       ],
       "closingQuestion": "So, why did the factory's closure hurt the café, the government and the wider economy?",
@@ -11028,8 +11028,8 @@
     {
       "id": "as-4-6-1",
       "topic": "Inflation, deflation and disinflation",
-      "title": "Inflation fell. Why did my shopping get dearer?",
-      "description": "The news is good: inflation is down. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
+      "title": "The good news that made your shopping dearer",
+      "description": "The news is good: prices are rising more slowly. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
       "refs": [
         "CIE:4.6.1",
         "IB:3.3.8"
@@ -11038,13 +11038,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The news is good: inflation is down. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
+        "The news is good: prices are rising more slowly. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
         "A supermarket basket costs £100, then £110, then £115.50.",
-        "A headline reports inflation has fallen, and a shopper expects prices to return to £100.",
+        "A headline reports the rate of price increases has fallen, and a shopper expects prices to return to £100.",
         "Across another town the general basket actually becomes cheaper. The journalist must distinguish changes in price levels from changes in their rate.",
         "The shopper compares the price of her basket over all three years. The rate of increase is clearly smaller in the last year, even though she is paying more than before."
       ],
-      "closingQuestion": "So, why were prices still rising when inflation had fallen?",
+      "closingQuestion": "So, why did your shopping bill keep rising even after the newspaper announced that price rises had slowed?",
       "summary": {
         "title": "Inflation, deflation and disinflation",
         "context": "",
@@ -11095,14 +11095,14 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "The news is good: inflation is down. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
+      "hook": "The news is good: prices are rising more slowly. You visit the supermarket and the bill is higher. Has somebody got the numbers wrong?",
       "artFile": "story-art/as-4-6-1.jpg"
     },
     {
       "id": "as-4-6-2",
       "topic": "CPI and measurement difficulties",
       "title": "The shopping basket nobody actually bought",
-      "description": "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose inflation rate is it?",
+      "description": "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose rate of price increases is it?",
       "refs": [
         "CIE:4.6.2",
         "IB:3.3.9"
@@ -11111,7 +11111,7 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose inflation rate is it?",
+        "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose rate of price increases is it?",
         "A statistics office prices a representative basket of food, transport and other items.",
         "Rent and food receive different weights based on typical household expenditure.",
         "A pensioner and a teenager complain that their personal shopping baskets do not match the average. Some products also change quality over time.",
@@ -11168,7 +11168,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose inflation rate is it?",
+      "hook": "The official shopping basket tells everyone how much prices rose. Nobody in your class buys precisely that basket. So whose rate of price increases is it?",
       "artFile": "story-art/as-4-6-2.jpg"
     },
     {
@@ -11246,7 +11246,7 @@
     {
       "id": "as-4-6-4",
       "topic": "Demand-pull and cost-push inflation",
-      "title": "Same inflation. Different culprit.",
+      "title": "Same price rises. Different culprit.",
       "description": "Two countries report exactly the same price rise. One is buying too much; the other is struggling to produce enough. Should they take the same medicine?",
       "refs": [
         "CIE:4.6.4",
@@ -11259,8 +11259,8 @@
         "Two countries report exactly the same price rise. One is buying too much; the other is struggling to produce enough. Should they take the same medicine?",
         "In one town spending booms and businesses struggle to meet orders.",
         "In another, energy and raw material costs soar, so firms raise prices even as customers buy less.",
-        "Both report inflation, but the circumstances of output and employment differ.",
-        "The editors compare interviews with employers. One reports unusually crowded shops; the other reports rising electricity bills and squeezed businesses. The same inflation headline hides different economic events."
+        "Both report widespread price rises, but the circumstances of output and employment differ.",
+        "The editors compare interviews with employers. One reports unusually crowded shops; the other reports rising electricity bills and squeezed businesses. The same headline about higher prices hides different economic events."
       ],
       "closingQuestion": "So, why could two identical price rises have very different causes?",
       "summary": {
@@ -11335,7 +11335,7 @@
         "Exporters worry that their goods may become less competitive if domestic prices rise faster than foreign prices.",
         "At a community meeting the saver and borrower describe contrasting experiences. The exporter adds another concern: overseas buyers compare domestic prices with the prices of foreign competitors."
       ],
-      "closingQuestion": "So, why did the same inflation rate affect people in very different ways?",
+      "closingQuestion": "So, why did the same rise in prices affect the saver, borrower and shop owner so differently?",
       "summary": {
         "title": "Consequences of inflation",
         "context": "",
@@ -11609,8 +11609,8 @@
     {
       "id": "as-5-2-3",
       "topic": "National debt",
-      "title": "The debt that refused to disappear",
-      "description": "The government finally balances its budget. A reporter announces the debt is gone. The finance minister points at a huge pile of old IOUs.",
+      "title": "The pile of IOUs that refused to disappear",
+      "description": "The government finally balances its budget. A reporter announces the government's old borrowing is gone. The finance minister points at a huge pile of old IOUs.",
       "refs": [
         "CIE:5.2.3",
         "IB:3.3.15"
@@ -11619,10 +11619,10 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The government finally balances its budget. A reporter announces the debt is gone. The finance minister points at a huge pile of old IOUs.",
+        "The government finally balances its budget. A reporter announces the government's old borrowing is gone. The finance minister points at a huge pile of old IOUs.",
         "A treasury borrows money in several years to finance deficits.",
         "Even in a later year when the budget balances, old loans have not automatically vanished.",
-        "Interest must still be paid and some existing debt refinanced. The annual budget and outstanding obligations are separate numbers.",
+        "Interest must still be paid and some existing loans replaced with new borrowing. The annual budget and outstanding obligations are separate numbers.",
         "The treasury sets aside money for interest costs. A balanced current year's budget does not erase all the financial decisions made by earlier governments."
       ],
       "closingQuestion": "So, why did a balanced budget not make the government's pile of IOUs disappear?",
@@ -11676,13 +11676,13 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "The government finally balances its budget. A reporter announces the debt is gone. The finance minister points at a huge pile of old IOUs.",
+      "hook": "The government finally balances its budget. A reporter announces the government's old borrowing is gone. The finance minister points at a huge pile of old IOUs.",
       "artFile": "story-art/as-5-2-3.jpg"
     },
     {
       "id": "as-5-2-4",
       "topic": "Taxation",
-      "title": "The tax you never saw on your payslip",
+      "title": "The government charge you never saw on your payslip",
       "description": "A worker sees a tax deduction on payday. A coffee drinker pays a different tax without ever seeing a payslip. Who bears the burden?",
       "refs": [
         "CIE:5.2.4"
@@ -11697,7 +11697,7 @@
         "The treasury wants students to compare direct and indirect taxes, average tax burdens, and the tax charged on additional income.",
         "The workers compare total tax as a share of their incomes. The coffee shop's receipt contains an altogether different charge, unrelated to their individual payslips."
       ],
-      "closingQuestion": "So, why might a coffee tax and a higher earner's payslip tell different stories about taxation?",
+      "closingQuestion": "So, why did a coffee receipt and a worker's payslip reveal different ways of collecting money for the government?",
       "summary": {
         "title": "Taxation",
         "context": "",
@@ -12056,7 +12056,7 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "A business needs a loan. Its bank changes the conditions even though a single interest rate is not the only thing that matters.",
-        "A central bank changes its policy rate, considers actions affecting the money supply, and introduces a rule limiting certain kinds of bank credit.",
+        "A central bank changes its policy rate, considers actions affecting the amount of spendable money, and introduces a rule limiting certain kinds of bank credit.",
         "A business looking for finance notices that not every change is simply a higher advertised mortgage rate.",
         "A bank manager compares the new conditions with the previous week. The lending rate is only one part of deciding how much and on what terms the bank can offer credit."
       ],
@@ -12493,7 +12493,7 @@
       "narrative": [
         "Factories produce more goods, but customers don't have to fight over scarce supplies. The town has found a different route to growth.",
         "A town trains technicians and improves transport, allowing firms to make more at lower cost.",
-        "With the same level of aggregate demand, real output can rise and the price level may be lower than it otherwise would be.",
+        "With the same level of overall spending, real output can rise and the price level may be lower than it otherwise would be.",
         "Additional capacity also gives future demand room to expand.",
         "An economist compares the town before and after the improvements. More output is feasible, and firms have room to meet orders without the previous bottlenecks."
       ],
@@ -12640,7 +12640,7 @@
         "Two islands trade dinner ingredients. Afterwards, both can enjoy combinations of food that neither could have produced alone.",
         "One island specialises in fish because it sacrifices relatively little fruit; the other grows fruit because it sacrifices relatively little fish.",
         "They exchange at a rate acceptable to both.",
-        "Both may consume combinations outside their own production possibility curves, despite having no extra workers.",
+        "Both may consume combinations outside their own normal limits of production, despite having no extra workers.",
         "The islands' traders negotiate a price at which neither has to sacrifice more than producing the good domestically. The families compare the new combinations of food available to them."
       ],
       "closingQuestion": "So, how did trading allow both islands to enjoy dinner plates they could not produce alone?",
@@ -13147,10 +13147,10 @@
         "The newspaper reports a £20 billion deficit in goods trade. The accountant says that isn't the entire story. What else crossed the border?",
         "A country exports goods worth £80bn and imports £100bn.",
         "It has a services surplus of £15bn, net primary income of £3bn and net secondary income of −£2bn.",
-        "A headline claims its current account deficit is £20bn, using only the goods figures.",
+        "A headline claims its overall shortfall in international receipts is £20bn, using only the goods figures.",
         "At the press conference the reporter checks each column rather than relying on the most prominent number. The services and income entries alter the overall total."
       ],
-      "closingQuestion": "So, why was the headline's £20 billion deficit not the full current account balance?",
+      "closingQuestion": "So, why did the newspaper's missing £20 billion tell only part of the international payments story?",
       "summary": {
         "title": "Calculating current account balances",
         "context": "",
@@ -13220,7 +13220,7 @@
         "The country's shops fill with overseas products. Its factories sell abroad too, but not nearly fast enough. Someone has to finance the gap.",
         "Household incomes rise and residents buy more imported goods.",
         "At the same time domestic producers face overseas competitors with lower costs.",
-        "Export growth is disappointing, while payments of investment income to foreign owners increase. The current account shifts further into deficit.",
+        "Export growth is disappointing, while payments of investment income to foreign owners increase. The gap between the country's overseas receipts and payments widens.",
         "The minister interviews retailers and exporters. Shoppers are delighted with foreign products, but exporters are increasingly worried about their relative prices and quality."
       ],
       "closingQuestion": "So, why did the country's appetite for overseas products grow faster than its receipts from abroad?",
@@ -13291,12 +13291,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "Two countries buy more from abroad than they earn there. One borrows to invest, one may simply be covering today's purchases. Which should worry you?",
-        "A country imports more than it earns from its current account transactions and finances the difference through borrowing and investment inflows.",
+        "A country spends more on goods, services and income payments abroad than it receives from overseas and finances the difference through borrowing and investment inflows.",
         "It acquires useful machinery but may face future debt repayments and profit outflows.",
         "Another deficit could reflect weak competitiveness and lost domestic jobs.",
         "The finance adviser asks what future export earnings the new machinery might generate. A borrowed pound used productively may create future income, whereas repeated borrowing for spending has different implications."
       ],
-      "closingQuestion": "So, why might the same current account deficit be either an opportunity or a warning?",
+      "closingQuestion": "So, why might spending more abroad than a country earns there be either an opportunity or a warning?",
       "summary": {
         "title": "Consequences of imbalances",
         "context": "",
@@ -13717,7 +13717,7 @@
       "id": "as-6-5-1",
       "topic": "Current account stability",
       "title": "Two identical deficits. Only one is frightening.",
-      "description": "Two countries report the same current account deficit. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
+      "description": "Two countries report the same gap between overseas receipts and payments. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
       "refs": [
         "CIE:6.5.1"
       ],
@@ -13725,13 +13725,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Two countries report the same current account deficit. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
-        "Two countries run current account deficits of the same size.",
+        "Two countries report the same gap between overseas receipts and payments. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
+        "Two countries run equally large gaps between overseas receipts and payments.",
         "One imports machinery that will expand production and finances it through long-term investment.",
         "Another borrows repeatedly to cover uncompetitive industries and consumption. A minister asks whether balancing the account immediately should be the only goal.",
         "The finance minister compares debt repayments, sources of financing and future productive capacity. The identical deficit figures do not tell him whether the two countries face identical risks."
       ],
-      "closingQuestion": "So, why might one current account deficit be sustainable and the other worrying?",
+      "closingQuestion": "So, why was one country's gap between international receipts and payments more worrying than the other's?",
       "summary": {
         "title": "Current account stability",
         "context": "",
@@ -13782,14 +13782,14 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "Two countries report the same current account deficit. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
+      "hook": "Two countries report the same gap between overseas receipts and payments. Their borrowing, investment and ability to pay it back look very different. Which is in trouble?",
       "artFile": "story-art/as-6-5-1.jpg"
     },
     {
       "id": "as-6-5-2",
       "topic": "Policies to adjust the current account",
       "title": "Four ministers. One problem. Four opposite instincts.",
-      "description": "A government wants to reduce a current account deficit. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
+      "description": "A government wants to reduce a shortfall in its overseas receipts compared with payments. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
       "refs": [
         "CIE:6.5.2"
       ],
@@ -13797,9 +13797,9 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A government wants to reduce a current account deficit. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
+        "A government wants to reduce a shortfall in its overseas receipts compared with payments. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
         "A country has a persistent deficit.",
-        "One minister proposes higher taxes to reduce import spending; another proposes tighter monetary policy, a third training and infrastructure to improve competitiveness, and a fourth import restrictions.",
+        "One minister proposes higher taxes to reduce import spending; another proposes higher interest rates, a third training and infrastructure to improve competitiveness, and a fourth import restrictions.",
         "The finance committee examines how each affects imports, exports and other objectives.",
         "Each minister sketches a different chain of effects. Some proposals act through spending in the near term; others seek to improve competitiveness or change relative prices and quantities."
       ],
@@ -13854,7 +13854,7 @@
         "CIE": "Explain the concept using a different example of your own. Identify what is held constant where relevant.",
         "IB": "Explain the concept using a different example of your own."
       },
-      "hook": "A government wants to reduce a current account deficit. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
+      "hook": "A government wants to reduce a shortfall in its overseas receipts compared with payments. Four ministers propose cutting spending, changing trade, changing borrowing or improving productivity. Which one will work?",
       "artFile": "story-art/as-6-5-2.jpg"
     },
     {
@@ -14513,7 +14513,7 @@
       "id": "a2-7-3-1",
       "topic": "Productive and allocative efficiency",
       "title": "The perfect factory making exactly the wrong thing",
-      "description": "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is it efficient?",
+      "description": "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is that really a good use of resources?",
       "refs": [
         "CIE:7.3.1"
       ],
@@ -14521,13 +14521,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is it efficient?",
+        "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is that really a good use of resources?",
         "A factory produces umbrellas at the lowest possible cost.",
         "During a long dry season its warehouse fills while local customers desperately need water bottles.",
         "The manager is proud of the production statistics.",
         "The foreman proudly displays a chart showing the cost of each umbrella falling. Outside, a queue of customers asks when the water bottles will arrive. The two groups seem to be measuring entirely different versions of success."
       ],
-      "closingQuestion": "Why can an efficient factory produce the wrong things?",
+      "closingQuestion": "So, why wasn't the factory's ability to make umbrellas cheaply enough to prove it was using resources wisely?",
       "summary": {
         "title": "Productive and allocative efficiency",
         "context": "",
@@ -14578,7 +14578,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is it efficient?",
+      "hook": "The factory has the lowest possible cost of production. Its warehouse is full and its customers desperately want a different product. Is that really a good use of resources?",
       "artFile": "story-art/a2-7-3-1.jpg"
     },
     {
@@ -14672,7 +14672,7 @@
         "The teacher asks whether there is any other rearrangement that makes someone better off without hurting anyone else.",
         "The two pupils compare their lunchboxes after the exchange. Neither feels cheated; nobody outside the pair has lost anything. The teacher challenges the rest of the class to find a further trade with the same happy ending."
       ],
-      "closingQuestion": "Why was the original lunch allocation not Pareto efficient?",
+      "closingQuestion": "Why could the original lunch arrangement be improved without making anyone worse off?",
       "summary": {
         "title": "Pareto optimality",
         "context": "",
@@ -15254,7 +15254,7 @@
         "The nightclub opens anyway.",
         "The club owner celebrates another profitable evening. A nurse who lives across the road arrives at work exhausted. By morning the two gains and costs still have not appeared together in a single account."
       ],
-      "closingQuestion": "Why did a profitable night reduce total welfare?",
+      "closingQuestion": "Why could a concert that made money for its owner leave everyone taken together worse off?",
       "summary": {
         "title": "Externalities and welfare loss",
         "context": "",
@@ -16037,7 +16037,7 @@
       "id": "a2-7-5-9",
       "topic": "Normal, subnormal and supernormal profit",
       "title": "The baker who earned zero and refused to quit",
-      "description": "The accountant reports zero economic profit. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
+      "description": "The accountant reports nothing left after counting every cost, including what the baker could have earned elsewhere. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
       "refs": [
         "CIE:7.5.9",
         "IB:2.11.4"
@@ -16046,13 +16046,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The accountant reports zero economic profit. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
+        "The accountant reports nothing left after counting every cost, including what the baker could have earned elsewhere. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
         "A bakery covers ingredients, wages, rent and the owner's opportunity cost of running it rather than taking another job.",
-        "Its economist reports zero economic profit.",
+        "Its economist reports nothing left after counting every cost, including what the baker could have earned elsewhere.",
         "The owner happily opens tomorrow.",
         "His friend sees the zero on the spreadsheet and suggests looking for a job. The baker explains that the spreadsheet already deducts what he could have earned in that job. He has not worked for nothing after all."
       ],
-      "closingQuestion": "Why did zero economic profit not close the bakery?",
+      "closingQuestion": "Why did the baker keep his shop open when the spreadsheet showed nothing left over?",
       "summary": {
         "title": "Normal, subnormal and supernormal profit",
         "context": "",
@@ -16103,14 +16103,14 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The accountant reports zero economic profit. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
+      "hook": "The accountant reports nothing left after counting every cost, including what the baker could have earned elsewhere. The baker smiles and opens the shop the next morning. Why didn't he look for another job?",
       "artFile": "story-art/a2-7-5-9.jpg"
     },
     {
       "id": "a2-7-5-10",
       "topic": "Calculating economic profit",
       "title": "The £400 day that left just £150",
-      "description": "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full economic costs. Where did the rest go?",
+      "description": "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full costs, including what her time could have earned elsewhere. Where did the rest go?",
       "refs": [
         "CIE:7.5.10",
         "IB:2.11.3"
@@ -16119,13 +16119,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full economic costs. Where did the rest go?",
+        "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full costs, including what her time could have earned elsewhere. Where did the rest go?",
         "A stall sells 100 cups at £4 each.",
-        "Average total economic cost is £2.50 per cup.",
+        "Average total cost, including forgone earnings, is £2.50 per cup.",
         "Its owner separates the day's revenue from expenses and her own opportunity cost.",
         "At closing time customers see £400 in sales and assume the stallholder has made a fortune. She opens the notebook where she records the full economic cost of each cup, including what her time could have earned elsewhere."
       ],
-      "closingQuestion": "Why is the stall's supernormal profit £150?",
+      "closingQuestion": "Why did £400 in sales leave the stallholder with just £150 after every cost was counted?",
       "summary": {
         "title": "Calculating economic profit",
         "context": "",
@@ -16176,7 +16176,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full economic costs. Where did the rest go?",
+      "hook": "The market stall takes £400 in sales. The owner says she actually earned just £150 over her full costs, including what her time could have earned elsewhere. Where did the rest go?",
       "artFile": "story-art/a2-7-5-10.jpg"
     },
     {
@@ -17425,7 +17425,7 @@
         "Every pupil receives the same pair of glasses.",
         "Some see perfectly; others still cannot read the board.",
         "A teacher suggests giving different prescriptions according to need.",
-        "A pupil who already sees clearly takes off the new glasses immediately. One with a strong prescription cannot see at all. The teacher asks everyone to imagine equality in the outcome rather than merely in what was distributed."
+        "A pupil who already sees clearly takes off the new glasses immediately. One with a strong prescription cannot see at all. The teacher asks everyone to imagine everyone being able to see clearly, rather than everyone receiving identical glasses."
       ],
       "closingQuestion": "Why was equal treatment not necessarily fair?",
       "summary": {
@@ -17998,12 +17998,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "The restaurant considers hiring another waiter. He serves extra meals and creates extra revenue. How much should the owner be willing to pay?",
-        "An extra waiter serves 20 more meals, each adding £4 marginal revenue.",
+        "An extra waiter serves 20 more meals, each adding £4 of additional revenue.",
         "Paying the waiter £60 increases profit before other changes.",
         "At £100 the same hire would lose money.",
         "The owner watches the extra waiter carry plates during a busy evening. At closing time she compares what the additional meals added to revenue with what the shift cost. The other waiters' contribution is unchanged."
       ],
-      "closingQuestion": "Why is the waiter worth £80 at the margin?",
+      "closingQuestion": "Why was the extra waiter worth £80 to his boss?",
       "summary": {
         "title": "Marginal revenue product",
         "context": "",
@@ -18291,7 +18291,7 @@
         "A union bargains for a wage floor.",
         "The island's ferry runs only once a week and moving away is expensive. Workers cannot easily find another employer. The company has a choice about wage offers that a small firm in a large competitive city would not have."
       ],
-      "closingQuestion": "Why might an imperfect labour market hire fewer people at lower pay?",
+      "closingQuestion": "Why might one powerful employer pay less and hire fewer people than several competing employers?",
       "summary": {
         "title": "Imperfect labour markets",
         "context": "",
@@ -18434,7 +18434,7 @@
         "His agent calls the difference a reward for scarce talent.",
         "A former teammate offers the player a job paying sixty thousand pounds. He would be happy to accept it if he lost his current position. His agent knows the current contract must be compared with that opportunity."
       ],
-      "closingQuestion": "Why is £40,000 economic rent?",
+      "closingQuestion": "Why did the footballer receive £40,000 more than he would have accepted?",
       "summary": {
         "title": "Transfer earnings and economic rent",
         "context": "",
@@ -18580,7 +18580,7 @@
         "The city's overall expenditure weakens.",
         "The mayor points proudly at the road project. A retailer points at empty tills and an exporter at cancelled orders. Each is observing a part of total spending, and the parts do not all move together."
       ],
-      "closingQuestion": "Why did higher government spending not guarantee higher AD?",
+      "closingQuestion": "Why didn't an extra road guarantee greater overall spending in the economy?",
       "summary": {
         "title": "Aggregate demand components",
         "context": "",
@@ -18648,11 +18648,11 @@
       "narrative": [
         "Factories use only part of their capacity, yet production and spending are in balance. Nobody is changing output, but thousands are still looking for work.",
         "Firms produce just enough to match expected spending.",
-        "Inventories stop changing, but machines stand idle and jobseekers remain unemployed.",
+        "Inventories stop changing, but machines stand idle and jobseekers remain without work.",
         "Nobody individually sees a reason to produce more.",
         "A foreman checks warehouse stock and sees that it is steady. The employment office still has a queue outside. The economy has reached a position that can persist, although many people would prefer it to change."
       ],
-      "closingQuestion": "Why can equilibrium coexist with unemployment?",
+      "closingQuestion": "Why did production and spending settle at the same level while people still struggled to find jobs?",
       "summary": {
         "title": "Equilibrium and full employment income",
         "context": "",
@@ -18797,7 +18797,7 @@
         "Both compare current use with sustainable capacity.",
         "The first manager gives staff time off; the second asks everyone to work overtime and struggles with delays. A photograph of open rooms in one hotel and overflow in the other illustrates two very different pressures."
       ],
-      "closingQuestion": "Why are their output gaps opposite?",
+      "closingQuestion": "Why did one hotel have unused rooms and the other have more customers than it could accommodate?",
       "summary": {
         "title": "Output gaps",
         "context": "",
@@ -18928,7 +18928,7 @@
       "id": "a2-9-2-4",
       "topic": "Growth policies",
       "title": "The mayor who had to choose between spending today and producing tomorrow",
-      "description": "One mayor hands out vouchers. Another sends people to training. Both want growth, but they are buying different kinds of future.",
+      "description": "One mayor hands out vouchers. Another sends people to training. Both want the economy to produce more, but they are buying different kinds of future.",
       "refs": [
         "CIE:9.2.4",
         "IB:3.7.4"
@@ -18937,12 +18937,12 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "One mayor hands out vouchers. Another sends people to training. Both want growth, but they are buying different kinds of future.",
+        "One mayor hands out vouchers. Another sends people to training. Both want the economy to produce more, but they are buying different kinds of future.",
         "A mayor issues shopping vouchers during a recession, while another invests in transport and skills.",
         "Vouchers boost spending quickly; training takes longer but improves workers' productive capacity.",
         "The vouchers reach shop tills almost immediately. At the training centre the first students have barely opened their notebooks. Two years later employers are recruiting skilled workers the town could not provide before."
       ],
-      "closingQuestion": "Why can the two policies promote different forms of growth?",
+      "closingQuestion": "Why might spending more today and improving tomorrow's productive capacity have different effects?",
       "summary": {
         "title": "Growth policies",
         "context": "",
@@ -18993,7 +18993,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "One mayor hands out vouchers. Another sends people to training. Both want growth, but they are buying different kinds of future.",
+      "hook": "One mayor hands out vouchers. Another sends people to training. Both want the economy to produce more, but they are buying different kinds of future.",
       "artFile": "story-art/a2-9-2-4.jpg"
     },
     {
@@ -19014,7 +19014,7 @@
         "Another region grows more slowly but spreads opportunities widely.",
         "A reporter follows the profits to the owners' accounts, then visits a neighbourhood where unemployment remains high. In the slower-growing region, apprenticeships and access to childcare have opened jobs for people formerly excluded."
       ],
-      "closingQuestion": "Why might slower growth be more inclusive?",
+      "closingQuestion": "Why might a smaller rise in output benefit more of the city's residents?",
       "summary": {
         "title": "Inclusive growth",
         "context": "",
@@ -19143,7 +19143,7 @@
     {
       "id": "a2-9-3-1",
       "topic": "Full employment",
-      "title": "The city with full employment and five unemployed people",
+      "title": "The city with plenty of jobs and five people still looking",
       "description": "The mayor claims everyone who wants work can find it fairly quickly. A newspaper spots people at the employment centre. Has the mayor been caught lying?",
       "refs": [
         "CIE:9.3.1"
@@ -19154,10 +19154,10 @@
       "narrative": [
         "The mayor claims everyone who wants work can find it fairly quickly. A newspaper spots people at the employment centre. Has the mayor been caught lying?",
         "Everyone who wants work at prevailing conditions can find a job fairly quickly, yet some residents are temporarily searching for new positions.",
-        "The mayor announces full employment, confusing a reporter.",
+        "The mayor announces that work is readily available, confusing a reporter.",
         "A reporter checks the job centre and sees several people waiting. The staff explain that one starts work on Monday and another has interviews this week. The existence of a queue alone does not prove a shortage of jobs."
       ],
-      "closingQuestion": "Why can full employment coexist with some unemployment?",
+      "closingQuestion": "Why could the mayor claim that jobs were readily available while people were still searching for them?",
       "summary": {
         "title": "Full employment",
         "context": "",
@@ -19228,7 +19228,7 @@
         "When demand recovers some have lost skills or contacts and employers hesitate to hire them.",
         "Former workers apply again when the factory reopens. Some certifications are out of date; others have moved away or lost confidence. A temporary downturn has left consequences that remain even after the original shock has passed."
       ],
-      "closingQuestion": "Why did unemployment persist after the recovery?",
+      "closingQuestion": "Why did some former workers remain without jobs even after orders returned?",
       "summary": {
         "title": "Equilibrium, disequilibrium unemployment and hysteresis",
         "context": "",
@@ -19285,7 +19285,7 @@
     {
       "id": "a2-9-3-3",
       "topic": "Voluntary and involuntary unemployment",
-      "title": "Same unemployment. Different choice.",
+      "title": "Same situation. Different choice.",
       "description": "Two neighbours have no job. One could start tomorrow; the other has tried desperately to find work. The same status masks a crucial difference.",
       "refs": [
         "CIE:9.3.3"
@@ -19300,7 +19300,7 @@
         "Their neighbour assumes their situations are identical.",
         "The two residents meet over tea. One shows a vacancy he could take tomorrow; the other has sent dozens of applications without an offer. Their shared status hides a crucial difference in available choices."
       ],
-      "closingQuestion": "Why are these two unemployment experiences different?",
+      "closingQuestion": "Why were two people without work in such different situations?",
       "summary": {
         "title": "Voluntary and involuntary unemployment",
         "context": "",
@@ -19358,7 +19358,7 @@
       "id": "a2-9-3-4",
       "topic": "Natural rate of unemployment",
       "title": "The jobs board that never became empty",
-      "description": "An economy is booming. Employers advertise jobs everywhere, yet people remain unemployed. Why can't further demand solve every mismatch?",
+      "description": "An economy is booming. Employers advertise jobs everywhere, yet people remain without jobs. Why can't further demand solve every mismatch?",
       "refs": [
         "CIE:9.3.4",
         "IB:3.3.6"
@@ -19367,13 +19367,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "An economy is booming. Employers advertise jobs everywhere, yet people remain unemployed. Why can't further demand solve every mismatch?",
-        "A growing economy has vacancies and low unemployment.",
+        "An economy is booming. Employers advertise jobs everywhere, yet people remain without jobs. Why can't further demand solve every mismatch?",
+        "A growing economy has vacancies and few people unable to find work.",
         "Some workers still change jobs; others lack the skills for available roles.",
         "Pushing demand further produces persistent price pressures rather than everyone finding work.",
-        "A recruiter lists several technical jobs and the unemployed workers list their skills. The two lists still do not match. A stronger demand for goods may raise the recruiter's wage offer without suddenly supplying the missing qualifications."
+        "A recruiter lists several technical jobs and the jobseekers list their skills. The two lists still do not match. A stronger demand for goods may raise the recruiter's wage offer without suddenly supplying the missing qualifications."
       ],
-      "closingQuestion": "Why might unemployment remain even in a strong economy?",
+      "closingQuestion": "Why might people still be looking for jobs even when businesses are booming?",
       "summary": {
         "title": "Natural rate of unemployment",
         "context": "",
@@ -19424,14 +19424,14 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "An economy is booming. Employers advertise jobs everywhere, yet people remain unemployed. Why can't further demand solve every mismatch?",
+      "hook": "An economy is booming. Employers advertise jobs everywhere, yet people remain without jobs. Why can't further demand solve every mismatch?",
       "artFile": "story-art/a2-9-3-4.jpg"
     },
     {
       "id": "a2-9-3-5",
       "topic": "Employment patterns and trends",
-      "title": "The town where unemployment fell and fewer people worked",
-      "description": "The mayor has good news: unemployment is down. The statistician has bad news: employment is down as well. How can both statements be true?",
+      "title": "The town with fewer jobseekers and fewer workers",
+      "description": "The mayor has good news: fewer people are recorded as looking for work. The statistician has bad news: fewer people actually have jobs. How can both statements be true?",
       "refs": [
         "CIE:9.3.5"
       ],
@@ -19439,13 +19439,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The mayor has good news: unemployment is down. The statistician has bad news: employment is down as well. How can both statements be true?",
-        "A town reports falling unemployment after discouraged people stop searching.",
+        "The mayor has good news: fewer people are recorded as looking for work. The statistician has bad news: fewer people actually have jobs. How can both statements be true?",
+        "A town reports fewer recorded jobseekers after discouraged people stop searching.",
         "At the same time part-time work increases and the employment rate falls.",
         "The headline sounds much better than the underlying picture.",
         "The mayor celebrates the headline in the newspaper. The statistician returns with a second chart showing fewer people actually employed. A third chart shows more residents have stopped job hunting; the good news now looks less simple."
       ],
-      "closingQuestion": "Why might falling unemployment not mean a stronger labour market?",
+      "closingQuestion": "Why might fewer people looking for jobs be misleading if fewer people are working too?",
       "summary": {
         "title": "Employment patterns and trends",
         "context": "",
@@ -19496,7 +19496,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The mayor has good news: unemployment is down. The statistician has bad news: employment is down as well. How can both statements be true?",
+      "hook": "The mayor has good news: fewer people are recorded as looking for work. The statistician has bad news: fewer people actually have jobs. How can both statements be true?",
       "artFile": "story-art/a2-9-3-5.jpg"
     },
     {
@@ -19574,7 +19574,7 @@
     {
       "id": "a2-9-3-7",
       "topic": "Unemployment policies",
-      "title": "The mayor who couldn't fix two kinds of unemployment with one cheque",
+      "title": "The mayor who couldn't rescue two jobseekers with one cheque",
       "description": "Two people lose their jobs. One needs customers to come back. The other needs a new skill entirely. Can one policy really rescue both?",
       "refs": [
         "CIE:9.3.7"
@@ -19584,9 +19584,9 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "Two people lose their jobs. One needs customers to come back. The other needs a new skill entirely. Can one policy really rescue both?",
-        "Some residents are unemployed because customers cut spending; others lost jobs when factories automated.",
+        "Some residents have lost their jobs because customers cut spending; others lost jobs when factories automated.",
         "The mayor proposes stimulus and retraining, though both take time.",
-        "The mayor meets an unemployed shop worker and a former machine operator. The first expects to return when spending revives; the second needs a whole new set of skills. Giving them identical advice ignores their circumstances."
+        "The mayor meets a former shop worker and a former machine operator. The first expects to return when spending revives; the second needs a whole new set of skills. Giving them identical advice ignores their circumstances."
       ],
       "closingQuestion": "Why does the town need more than one remedy?",
       "summary": {
@@ -19732,7 +19732,7 @@
         "Her friend insists only cash can count as money.",
         "The student looks at her banking app after lunch and sees the balance fall. The café's account rises. No one has handled a banknote, yet both have settled a genuine purchase with spendable funds."
       ],
-      "closingQuestion": "Why can a bank balance be part of money supply?",
+      "closingQuestion": "Why did the student's bank balance belong in the count of spendable funds?",
       "summary": {
         "title": "Money supply",
         "context": "",
@@ -20003,7 +20003,7 @@
     {
       "id": "a2-9-4-6",
       "topic": "Anti-inflation policies",
-      "title": "The inflation cure that couldn't create electricity",
+      "title": "The price-rise cure that couldn't create electricity",
       "description": "Energy becomes more expensive. The central bank makes borrowing dearer. The original energy shortage doesn't magically disappear.",
       "refs": [
         "CIE:9.4.6"
@@ -20018,7 +20018,7 @@
         "The government considers targeted supply measures.",
         "The diner who pays more for a meal blames the restaurant. The owner shows the higher energy bill; fewer customers would not make the electricity cheaper. Policymakers face the awkward difference between restraining expenditure and removing the original shortage."
       ],
-      "closingQuestion": "Why might the standard inflation remedy have side effects?",
+      "closingQuestion": "Why might making borrowing dearer fail to solve the original energy problem?",
       "summary": {
         "title": "Anti-inflation policies",
         "context": "",
@@ -20147,8 +20147,8 @@
     {
       "id": "a2-9-4-8",
       "topic": "Interest rate determination",
-      "title": "One interest rate. Two economists. Two markets.",
-      "description": "Two economists explain the same interest rate using completely different diagrams. Both may be describing something useful.",
+      "title": "One borrowing cost. Two economists. Two markets.",
+      "description": "Two economists explain the same cost of borrowing using completely different diagrams. Both may be describing something useful.",
       "refs": [
         "CIE:9.4.8"
       ],
@@ -20156,10 +20156,10 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Two economists explain the same interest rate using completely different diagrams. Both may be describing something useful.",
+        "Two economists explain the same cost of borrowing using completely different diagrams. Both may be describing something useful.",
         "One economist draws saving and investment flows determining the loan rate.",
         "Another draws money demand and money supply.",
-        "Both discuss interest rates but emphasise different markets.",
+        "Both discuss the price of borrowing but emphasise different markets.",
         "Both economists agree borrowing has a price, but one points to households saving and firms investing. The other points to the public's desire to hold liquid money. Their two charts tell related but distinct stories."
       ],
       "closingQuestion": "Why do the economists draw different diagrams?",
@@ -20213,7 +20213,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "Two economists explain the same interest rate using completely different diagrams. Both may be describing something useful.",
+      "hook": "Two economists explain the same cost of borrowing using completely different diagrams. Both may be describing something useful.",
       "artFile": "story-art/a2-9-4-8.jpg"
     },
     {
@@ -20378,7 +20378,7 @@
         "If imports become dearer, costs could rise further.",
         "The exporter hires every available worker and offers higher overtime wages. Domestic customers find themselves competing for goods with overseas buyers. The central bank watches demand, currency prices and imported costs rather than celebrating one statistic alone."
       ],
-      "closingQuestion": "Why might stronger external demand contribute to inflation?",
+      "closingQuestion": "Why might a surge in overseas orders push up prices at home?",
       "summary": {
         "title": "Balance of payments and inflation",
         "context": "",
@@ -20435,7 +20435,7 @@
     {
       "id": "a2-10-2-3",
       "topic": "Growth and inflation",
-      "title": "The restaurant that grew until growth became expensive",
+      "title": "The restaurant that became too busy for its own good",
       "description": "At first extra customers fill empty tables. Later every seat and kitchen station is occupied. The next booking causes a very different response.",
       "refs": [
         "CIE:10.2.3"
@@ -20449,7 +20449,7 @@
         "Once the restaurant reaches capacity, further customer demand produces waiting lists and higher menu prices.",
         "Early in the year the manager welcomes every booking with unchanged prices. Later there are no spare cooks, tables or oven slots. An additional booking now means working harder or charging more rather than simply using idle space."
       ],
-      "closingQuestion": "Why did growth become more inflationary near capacity?",
+      "closingQuestion": "Why did additional customers eventually cause prices to rise rather than more meals to be served?",
       "summary": {
         "title": "Growth and inflation",
         "context": "",
@@ -20519,9 +20519,9 @@
         "A country grows quickly and households buy more imported phones and cars.",
         "Its exporters have not increased sales.",
         "Later new factories improve export competitiveness.",
-        "The port becomes busier as new imported goods arrive. The finance minister notices that export shipments have scarcely changed. In a later year investment in better machines may alter the picture, but the immediate growth has a different effect."
+        "The port becomes busier as new imported goods arrive. The finance minister notices that export shipments have scarcely changed. In a later year investment in better machines may alter the picture, but the immediate expansion has a different effect."
       ],
-      "closingQuestion": "Why might the boom initially worsen the current account?",
+      "closingQuestion": "Why might a boom initially cause the country to spend more abroad than it earns?",
       "summary": {
         "title": "Growth and external balance",
         "context": "",
@@ -20579,7 +20579,7 @@
       "id": "a2-10-2-5",
       "topic": "Inflation and unemployment",
       "title": "The jobs boom that couldn't keep its promise",
-      "description": "Firms hire. Prices rise. Workers catch up with the inflation and negotiate again. The original improvement in employment may not last.",
+      "description": "Firms hire. Prices rise. Workers notice the higher cost of living and negotiate again. The original improvement in employment may not last.",
       "refs": [
         "CIE:10.2.5",
         "IB:3.3.16"
@@ -20588,13 +20588,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Firms hire. Prices rise. Workers catch up with the inflation and negotiate again. The original improvement in employment may not last.",
+        "Firms hire. Prices rise. Workers notice the higher cost of living and negotiate again. The original improvement in employment may not last.",
         "Demand rises and firms hire, but wages and prices start rising too.",
-        "Workers eventually expect inflation and ask for higher wages.",
+        "Workers eventually expect prices to keep rising and ask for higher wages.",
         "Policymakers find the initial employment gain fades.",
-        "Workers initially welcome job offers and higher pay. When they discover food and rent are rising too, they negotiate again. What initially seemed like a stable bargain between inflation and jobs begins to change."
+        "Workers initially welcome job offers and higher pay. When they discover food and rent are rising too, they negotiate again. What initially seemed like a stable bargain between higher prices and more jobs begins to change."
       ],
-      "closingQuestion": "Why might the inflation–unemployment trade-off not last?",
+      "closingQuestion": "Why might the apparent bargain between more jobs and higher prices not last?",
       "summary": {
         "title": "Inflation and unemployment",
         "context": "",
@@ -20645,7 +20645,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "Firms hire. Prices rise. Workers catch up with the inflation and negotiate again. The original improvement in employment may not last.",
+      "hook": "Firms hire. Prices rise. Workers notice the higher cost of living and negotiate again. The original improvement in employment may not last.",
       "artFile": "story-art/a2-10-2-5.jpg"
     },
     {
@@ -20958,7 +20958,7 @@
         "Imports become dearer but exporters need time to expand.",
         "A retailer finds imported cars cost more, while a factory hopes to win new overseas buyers. The minister watches how quickly customers substitute and whether exporters can expand. The effect depends on more than the initial price change."
       ],
-      "closingQuestion": "Why might several policies affect the balance of payments differently?",
+      "closingQuestion": "Why might several policies affect international receipts and payments through different channels?",
       "summary": {
         "title": "Policies and external balance",
         "context": "",
@@ -21098,8 +21098,8 @@
       "narrative": [
         "A currency rises against the dollar and falls against trading partners. A holidaymaker cheers. An exporter looks decidedly less cheerful.",
         "A country's currency rises against the dollar but falls against its main trading partners.",
-        "The newspaper headline announces appreciation, while exporters report a different experience.",
-        "Domestic inflation also exceeds foreign inflation.",
+        "The newspaper headline announces that the currency has gained value, while exporters report a different experience.",
+        "Prices at home are also rising faster than prices abroad.",
         "A holidaymaker celebrates when dollars become cheaper. A manufacturer who sells mostly to neighbours notices its products are still expensive abroad. A single currency pair told one true story, but it did not tell the whole story."
       ],
       "closingQuestion": "Why can a currency be stronger by one measure and weaker by another?",
@@ -21160,7 +21160,7 @@
       "id": "a2-11-2-2",
       "topic": "Fixed and managed exchange rates",
       "title": "The central bank selling dollars to keep a promise",
-      "description": "People want foreign currency. A central bank has promised an official exchange rate, so it sells its own reserves. What happens when the promise becomes expensive?",
+      "description": "People want foreign currency. A central bank has promised a particular conversion price, so it sells its own reserves. What happens when the promise becomes expensive?",
       "refs": [
         "CIE:11.2.2",
         "IB:4.5.4"
@@ -21169,8 +21169,8 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "People want foreign currency. A central bank has promised an official exchange rate, so it sells its own reserves. What happens when the promise becomes expensive?",
-        "A government promises a fixed currency rate.",
+        "People want foreign currency. A central bank has promised a particular conversion price, so it sells its own reserves. What happens when the promise becomes expensive?",
+        "A government promises to keep its currency's conversion price unchanged.",
         "Demand for foreign currency surges, so the central bank sells reserves and buys domestic currency.",
         "Another country intervenes occasionally without a permanent target.",
         "A currency dealer sees the central bank enter the market again. Each sale of dollars uses a portion of the bank's reserves. The promise on the official rate board becomes harder to keep if the selling pressure continues."
@@ -21226,7 +21226,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "People want foreign currency. A central bank has promised an official exchange rate, so it sells its own reserves. What happens when the promise becomes expensive?",
+      "hook": "People want foreign currency. A central bank has promised a particular conversion price, so it sells its own reserves. What happens when the promise becomes expensive?",
       "artFile": "story-art/a2-11-2-2.jpg"
     },
     {
@@ -21247,7 +21247,7 @@
         "Travellers discover foreign holidays cost more even before the market moves.",
         "A traveller who bought currency yesterday shows the receipt to her friend. The central bank's new official sign changes the conversion price today. The decision came from authorities, rather than a freely changing market quotation."
       ],
-      "closingQuestion": "Why is this a devaluation rather than depreciation?",
+      "closingQuestion": "Why was the overnight change different from one caused by ordinary currency trading?",
       "summary": {
         "title": "Revaluation and devaluation",
         "context": "",
@@ -21305,7 +21305,7 @@
       "id": "a2-11-2-4",
       "topic": "Exchange rate systems compared",
       "title": "The same currency panic that hit two islands differently",
-      "description": "Investors sell both currencies. In one island the exchange rate falls. In the other, central bank reserves disappear instead.",
+      "description": "Investors sell both currencies. In one island the currency buys less overseas. In the other, central bank reserves disappear instead.",
       "refs": [
         "CIE:11.2.4",
         "IB:4.5.5"
@@ -21314,10 +21314,10 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Investors sell both currencies. In one island the exchange rate falls. In the other, central bank reserves disappear instead.",
+        "Investors sell both currencies. In one island the currency buys less overseas. In the other, central bank reserves disappear instead.",
         "Investors suddenly sell both island currencies.",
-        "Under a float one falls immediately; the other central bank sells reserves to defend a fixed rate.",
-        "A managed currency falls partly after intervention.",
+        "Where the price is left to buyers and sellers one falls immediately; the other central bank sells reserves to defend the promised conversion price.",
+        "In a third country officials intervene but let the currency lose some value.",
         "In one island the exchange board changes rapidly. In the other, the central bank's reserve balance falls instead. Both face identical initial pressure, but their arrangements determine where the immediate adjustment appears."
       ],
       "closingQuestion": "Why did one shock generate three responses?",
@@ -21371,7 +21371,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "Investors sell both currencies. In one island the exchange rate falls. In the other, central bank reserves disappear instead.",
+      "hook": "Investors sell both currencies. In one island the currency buys less overseas. In the other, central bank reserves disappear instead.",
       "artFile": "story-art/a2-11-2-4.jpg"
     },
     {
@@ -21451,7 +21451,7 @@
       "id": "a2-11-3-1",
       "topic": "Development classifications",
       "title": "Same income. Different futures.",
-      "description": "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are they equally developed?",
+      "description": "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are their residents equally well off?",
       "refs": [
         "CIE:11.3.1",
         "IB:4.7.3"
@@ -21460,10 +21460,10 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are they equally developed?",
+        "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are their residents equally well off?",
         "Two economies have similar average incomes.",
         "One has better schooling, health and infrastructure; the other depends heavily on a single commodity and faces high deprivation.",
-        "The same income statistics appear in two reports, but photos of hospitals, schools and roads look nothing alike. A development economist refuses to rank the countries using a single number without investigating these other conditions."
+        "The same income statistics appear in two reports, but photos of hospitals, schools and roads look nothing alike. An economist refuses to rank the countries using a single number without investigating these other conditions."
       ],
       "closingQuestion": "Why might the countries be classified differently?",
       "summary": {
@@ -21516,7 +21516,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are they equally developed?",
+      "hook": "Two countries have very similar incomes. One has healthy educated citizens and better infrastructure. The other struggles with deprivation. Are their residents equally well off?",
       "artFile": "story-art/a2-11-3-1.jpg"
     },
     {
@@ -21595,7 +21595,7 @@
       "id": "a2-11-3-3",
       "topic": "Development and living-standard indicators",
       "title": "The rich town with the shorter life",
-      "description": "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which is more developed?",
+      "description": "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which offers its residents a better life?",
       "refs": [
         "CIE:11.3.3",
         "IB:4.8.2"
@@ -21604,12 +21604,12 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which is more developed?",
+        "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which offers its residents a better life?",
         "A wealthy mining town has high income per person but poor health and schooling.",
         "A less affluent town invests in clinics and schools, reporting longer lives and better literacy.",
         "The mining town's residents have more cash on average yet spend hours reaching a doctor. In the neighbouring town children arrive at well-equipped schools. The researcher begins to wonder what the headline income number leaves out."
       ],
-      "closingQuestion": "Why might the lower-income town rank higher on development?",
+      "closingQuestion": "Why might the poorer town offer a better life?",
       "summary": {
         "title": "Development and living-standard indicators",
         "context": "",
@@ -21660,7 +21660,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which is more developed?",
+      "hook": "The mining town earns more money. Across the river, residents of the poorer town tend to live longer and have better schooling. Which offers its residents a better life?",
       "artFile": "story-art/a2-11-3-3.jpg"
     },
     {
@@ -21682,7 +21682,7 @@
         "Meanwhile pollution and unequal gains complicate what residents experience.",
         "The mayor celebrates a larger economy while an ordinary family struggles with crowded services. The economist divides output by the growing population. The national figure and per-person figure tell remarkably different stories about the same year."
       ],
-      "closingQuestion": "Why might 5% growth not improve average living standards?",
+      "closingQuestion": "Why might producing 5% more not make the average resident better off?",
       "summary": {
         "title": "Comparing growth and living standards",
         "context": "",
@@ -22101,7 +22101,7 @@
       "id": "a2-11-5-3",
       "topic": "Multinational companies",
       "title": "The factory that gave one family a job and cost another a customer",
-      "description": "A multinational opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
+      "description": "A company with factories in several countries opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
       "refs": [
         "CIE:11.5.3"
       ],
@@ -22109,12 +22109,12 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A multinational opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
-        "A multinational opens a factory, trains workers and pays suppliers.",
+        "A company with factories in several countries opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
+        "A company with factories in several countries opens a factory, trains workers and pays suppliers.",
         "Some profits leave the country and local competitors struggle; officials negotiate environmental and labour safeguards.",
         "A local worker shows her first payslip and a new training certificate. A small competing workshop reports fewer customers, while the ministry records profits remitted abroad. The factory opening created highly different experiences for several stakeholders."
       ],
-      "closingQuestion": "Why can the same multinational create benefits and costs?",
+      "closingQuestion": "Why did the company's new overseas factory create winners and losers?",
       "summary": {
         "title": "Multinational companies",
         "context": "",
@@ -22165,7 +22165,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "A multinational opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
+      "hook": "A company with factories in several countries opens locally. Workers gain skills and income. Some local firms struggle, and part of the profits leave the country. Who really gained?",
       "artFile": "story-art/a2-11-5-3.jpg"
     },
     {
@@ -22333,7 +22333,7 @@
         "Citizens debate the adjustment costs.",
         "The minister sees reserves dwindling while ships carrying essential goods still need paying. Emergency financing can buy time, but the conditions may require difficult decisions. Citizens want to know how the country will regain stability."
       ],
-      "closingQuestion": "Why might it seek IMF assistance?",
+      "closingQuestion": "Which international institution might provide emergency financial support to the country?",
       "summary": {
         "title": "International Monetary Fund",
         "context": "",
@@ -22405,7 +22405,7 @@
         "The benefits accrue over many years rather than solving an immediate currency crisis.",
         "Engineers present maps of remote villages, and health workers explain how clean water could improve attendance at school. The loan proposal is about improvements across many years, not simply paying the next invoice for foreign goods."
       ],
-      "closingQuestion": "Why might the World Bank be involved?",
+      "closingQuestion": "Which international institution might help fund a project whose benefits arrive over many years?",
       "summary": {
         "title": "World Bank",
         "context": "",
@@ -22549,7 +22549,7 @@
         "Later they adopt a common external tariff, then allow labour and capital to move freely, and eventually share a currency and wider policies.",
         "At first trucks pass the border without tariffs. Years later workers can cross more readily and customers eventually see the same currency on both sides. What the neighbours agree to share becomes progressively more substantial."
       ],
-      "closingQuestion": "Why are these agreements different levels of integration?",
+      "closingQuestion": "Why did the border disappear one rule at a time rather than all at once?",
       "summary": {
         "title": "Economic integration",
         "context": "",
@@ -22975,11 +22975,11 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "A buyer pays £20. A seller receives £20. Both gain something beyond the money that changes hands. Add up those invisible gains and the figure reaches £1,000.",
-        "A linear demand curve starts at £30, supply starts at £10, and equilibrium is £20 at 100 umbrellas.",
+        "A linear demand curve starts at £30, supply starts at £10, and buyers and sellers agree on £20 and 100 umbrellas.",
         "Buyers and sellers each gain a triangle of value above or below the price.",
         "A buyer at the front of the queue would have paid thirty pounds; one farther back is delighted just to pay twenty. A seller who could have supplied cheaply also benefits. Those small gains add up across the market."
       ],
-      "closingQuestion": "Why did the market generate £1,000 of combined surplus?",
+      "closingQuestion": "How did the umbrella market create £1,000 of combined gains for buyers and sellers?",
       "summary": {
         "title": "Calculating community surplus",
         "context": "",
@@ -23680,7 +23680,7 @@
     {
       "id": "ib-2-7-7",
       "topic": "Indirect tax and welfare calculations",
-      "title": "The £2 tax that made money and destroyed trade",
+      "title": "The £2 charge that made money and destroyed trade",
       "description": "The council collects £160 after adding a small tax. There is also a £20 loss that never enters its bank account. Where did that value go?",
       "refs": [
         "IB:2.7.7"
@@ -23690,12 +23690,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "The council collects £160 after adding a small tax. There is also a £20 loss that never enters its bank account. Where did that value go?",
-        "A tax of £2 per unit reduces equilibrium quantity from 100 to 80.",
+        "A tax of £2 per unit reduces the number of units actually traded from 100 to 80.",
         "Buyers pay £1.50 more, sellers receive £0.50 less.",
         "A council calculates its receipts and foregone trades.",
         "The till receipt shows a higher price, though not the whole levy. The supplier finds less money in its own account. Twenty transactions that used to please both buyers and sellers no longer take place, leaving a third effect besides government revenue."
       ],
-      "closingQuestion": "Why did a £2 tax raise £160 but reduce surplus?",
+      "closingQuestion": "Why did the charge raise £160 for the council but also destroy £20 worth of mutually beneficial trades?",
       "summary": {
         "title": "Indirect tax and welfare calculations",
         "context": "",
@@ -23980,10 +23980,10 @@
         "One factory cuts emissions and finds that doing so leaves it with something valuable to sell. A dirtier neighbour wants to buy it. How can less pollution earn money?",
         "Two factories have emissions permits.",
         "One can cut emissions cheaply, so it sells spare permits to the second.",
-        "A carbon tax would instead make each tonne emitted carry a charge.",
+        "A different policy would instead make each tonne emitted carry a charge.",
         "The cleaner factory's engineer calculates an investment in filters and discovers that the unused permit could fetch a good price. The other factory faces a much more costly upgrade. The cap remains the same while the location of reductions changes."
       ],
-      "closingQuestion": "Why did the cleaner factory earn money from unused permits?",
+      "closingQuestion": "Why could using less of its permitted pollution allowance earn the cleaner factory money?",
       "summary": {
         "title": "Carbon taxes and tradable permits",
         "context": "",
@@ -24828,7 +24828,7 @@
     {
       "id": "ib-3-1-7",
       "topic": "GDP and economic well-being",
-      "title": "The storm that made GDP rise",
+      "title": "The storm that made the economy look richer",
       "description": "A storm destroys homes. Builders repair them, and measured output rises. Has the disaster made the town richer?",
       "refs": [
         "IB:3.1.7"
@@ -24839,11 +24839,11 @@
       "narrative": [
         "A storm destroys homes. Builders repair them, and measured output rises. Has the disaster made the town richer?",
         "A storm damages a town's houses.",
-        "Repair work contributes to measured GDP, but residents lose homes, time and savings.",
+        "Repair work contributes to officially measured production, but residents lose homes, time and savings.",
         "Volunteers help without receiving wages.",
         "A resident calls the construction company and pays a bill to restore what was there before. Her neighbour spends the weekend helping for nothing. One activity appears clearly in measured output while the unpaid hours are largely absent."
       ],
-      "closingQuestion": "Why can more measured production coexist with lower well-being?",
+      "closingQuestion": "Why could the town record more production while its residents were worse off?",
       "summary": {
         "title": "GDP and economic well-being",
         "context": "",
@@ -24983,7 +24983,7 @@
         "One adviser believes wages and prices will adjust. Another fears weak demand could keep the shop empty for years. What should the government do while they argue?",
         "In a recession employers cut hiring.",
         "One adviser expects flexible wages and prices to restore output; another says weak confidence and sticky wages may keep demand low for years without intervention.",
-        "The shop has shelves of unsold goods and unemployed staff waiting outside. Lowering wages may reduce workers' spending further, the Keynesian adviser says. The other argues that flexible prices and improved competitiveness will eventually help restore employment."
+        "The shop has shelves of unsold goods and unemployed staff waiting outside. Lowering wages may reduce workers' spending further, the second adviser says. The other argues that flexible prices and improved competitiveness will eventually help restore employment."
       ],
       "closingQuestion": "Why do the advisers disagree about waiting?",
       "summary": {
@@ -25057,7 +25057,7 @@
         "A newsreader taking a simple average says inflation is zero.",
         "The household looks at its receipts and sees that essentials dominate the shopping basket. A cheap cinema ticket cannot offset a dearer weekly food shop pound for pound. The newsreader has given two unequal spending categories equal importance."
       ],
-      "closingQuestion": "Why did the household still face 6% inflation in its basket?",
+      "closingQuestion": "Why did the household's usual basket still cost 6% more?",
       "summary": {
         "title": "Weighted price index",
         "context": "",
@@ -25269,7 +25269,7 @@
         "Two families have identical cash incomes. One has affordable healthcare and housing. The other struggles to meet essential needs. Does an income figure tell the whole story?",
         "Two families earn equal amounts.",
         "One has free healthcare and cheap housing; the other pays large medical bills and has unreliable water access.",
-        "A cash-only poverty line treats them alike.",
+        "A threshold based only on cash income treats them alike.",
         "At the same income, one family can pay for a school trip while the other spends its spare cash on essential treatment. The researcher asks about water, education and healthcare before judging which lives face greater deprivation."
       ],
       "closingQuestion": "Why might the income measure miss serious deprivation?",
@@ -25344,7 +25344,7 @@
         "Other families can finance education with ease.",
         "A shop owner is looking for trained apprentices at the same moment the student gives up her course. She could have filled the vacancy a year later, but the distance and cost have already closed that possibility."
       ],
-      "closingQuestion": "Why might inequality reduce the economy's future output?",
+      "closingQuestion": "Why might the student's unequal opportunities reduce what the economy can produce in the future?",
       "summary": {
         "title": "Effects of inequality and poverty",
         "context": "",
@@ -25401,8 +25401,8 @@
     {
       "id": "ib-3-4-10",
       "topic": "Tax and average tax rate",
-      "title": "The 20% tax that wasn't 20%",
-      "description": "A worker earns £30,000 and pays a marginal tax rate of 20%. But the proportion of her entire salary she pays is considerably smaller.",
+      "title": "The 20% charge that wasn't 20%",
+      "description": "A worker earns £30,000 and pays 20% of the last part of her salary to the government. But the proportion of her entire salary she pays is considerably smaller.",
       "refs": [
         "IB:3.4.10"
       ],
@@ -25410,13 +25410,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A worker earns £30,000 and pays a marginal tax rate of 20%. But the proportion of her entire salary she pays is considerably smaller.",
+        "A worker earns £30,000 and pays 20% of the last part of her salary to the government. But the proportion of her entire salary she pays is considerably smaller.",
         "A worker earns £30,000.",
         "The first £10,000 is tax-free, the next £20,000 taxed at 20%.",
         "A colleague claims her entire salary is taxed at 20%.",
         "The worker opens her payslip and sees that different parts of her income face different tax rates. She separates the untaxed ten thousand from the taxable remainder before comparing the whole bill with her full salary."
       ],
-      "closingQuestion": "Why is her average rate only 13.3%?",
+      "closingQuestion": "Why did she pay only 13.3% of her whole salary to the government?",
       "summary": {
         "title": "Tax and average tax rate",
         "context": "",
@@ -25467,7 +25467,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "A worker earns £30,000 and pays a marginal tax rate of 20%. But the proportion of her entire salary she pays is considerably smaller.",
+      "hook": "A worker earns £30,000 and pays 20% of the last part of her salary to the government. But the proportion of her entire salary she pays is considerably smaller.",
       "artFile": "story-art/ib-3-4-10.jpg"
     },
     {
@@ -25628,10 +25628,10 @@
         "A payment reaches a household. Parts are saved, taxed and spent overseas. The remaining money creates another payment, then another. How much income can the first £100 create?",
         "A household receives £100 extra income and saves £10, pays £20 tax and imports £10.",
         "Only £60 returns to domestic expenditure.",
-        "Similar leakages recur in each round.",
+        "Similar amounts leave the stream of domestic spending in each round.",
         "The next recipient receives sixty pounds rather than the full hundred. That recipient also saves, pays tax and imports part of the amount, leaving a smaller new round of domestic spending. Eventually those rounds dwindle almost to nothing."
       ],
-      "closingQuestion": "Why might a £100 injection raise income by £250?",
+      "closingQuestion": "Why could an extra £100 of spending eventually generate £250 of income?",
       "summary": {
         "title": "Multiplier with leakages",
         "context": "",
@@ -25699,9 +25699,9 @@
       "narrative": [
         "An imported shoe crosses a border. Its production cost hasn't changed, but its domestic price rises. Local factories cheer while customers groan.",
         "Imported shoes cost £20.",
-        "A £5 tariff raises the domestic price in a small-country market.",
+        "A £5 border charge raises the domestic price in a small-country market.",
         "Local producers expand, consumers buy fewer, and customs collects revenue on imports.",
-        "A customer returns a pair of imported shoes to the shelf after reading the new price. A domestic shoe maker schedules another shift, while a customs official records each remaining imported pair. The same tariff produces three different consequences."
+        "A customer returns a pair of imported shoes to the shelf after reading the new price. A domestic shoe maker schedules another shift, while a customs official records each remaining imported pair. The same border charge produces three different consequences."
       ],
       "closingQuestion": "Why did local factories cheer while shoppers complained?",
       "summary": {
@@ -25842,7 +25842,7 @@
       "narrative": [
         "The government pays exporters to sell abroad. Foreign sales rise and taxpayers pay. Domestic customers discover their local products can become dearer.",
         "A government pays producers for each unit exported.",
-        "Producers increase exports and divert output from domestic customers, while taxpayers fund the subsidy.",
+        "Producers increase exports and divert output from domestic customers, while taxpayers fund the payment.",
         "In a small-country model, the domestic price rises.",
         "The exporter displays photographs of new foreign customers and celebrates higher sales. A local buyer discovers that the best goods have been sent abroad, while the finance ministry must find money to pay for every qualifying shipment."
       ],
@@ -25904,7 +25904,7 @@
       "id": "ib-4-2-4",
       "topic": "Non-tariff barriers",
       "title": "The jar of jam that couldn't pass a border without a new label",
-      "description": "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected an actual tariff.",
+      "description": "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected a customs charge.",
       "refs": [
         "IB:4.2.4"
       ],
@@ -25912,12 +25912,12 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected an actual tariff.",
+        "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected a customs charge.",
         "Imported jam meets safety standards abroad, but a new rule requires extra local labelling and repeated tests.",
         "Small suppliers find compliance costly; consumers see fewer imported brands.",
         "The jam producer has to redesign the labels for a small market that might not repay the cost. It leaves the order unfilled. Shoppers see no tax on jars, yet several varieties quietly disappear from the supermarket."
       ],
-      "closingQuestion": "Why can a rule restrict trade without a tariff?",
+      "closingQuestion": "Why could a border rule restrict trade even when nobody collected a customs charge?",
       "summary": {
         "title": "Non-tariff barriers",
         "context": "",
@@ -25968,13 +25968,13 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected an actual tariff.",
+      "hook": "The jam is safe and has a willing customer. A rule makes it expensive to enter the market. Nobody collected a customs charge.",
       "artFile": "story-art/ib-4-2-4.jpg"
     },
     {
       "id": "ib-4-2-5",
       "topic": "Calculating tariff welfare",
-      "title": "The £3 tariff that created £120 and destroyed £30",
+      "title": "The £3 border charge that created £120 and destroyed £30",
       "description": "The government collects money from the remaining imported units. Some trades stop happening altogether. The missing gains aren't recorded as government spending.",
       "refs": [
         "IB:4.2.5"
@@ -25984,12 +25984,12 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "The government collects money from the remaining imported units. Some trades stop happening altogether. The missing gains aren't recorded as government spending.",
-        "After a £3 tariff, imports fall from 60 units to 40.",
+        "After a £3 border charge, imports fall from 60 units to 40.",
         "Domestic output rises by 10 and consumption falls by 10.",
-        "The trade ministry calculates tariff revenue and the two welfare triangles.",
+        "The trade ministry calculates revenue from the charge and the two triangles showing lost gains from trade.",
         "The ministry counts forty remaining import certificates instead of the previous sixty. It also marks the new domestic output and lost purchases on its diagram. Revenue and lost mutually beneficial trade must be calculated separately."
       ],
-      "closingQuestion": "Why does the tariff yield £120 revenue and £30 welfare loss?",
+      "closingQuestion": "Why did the border charge raise £120 for the government but destroy £30 of gains from trading?",
       "summary": {
         "title": "Calculating tariff welfare",
         "context": "",
@@ -26202,7 +26202,7 @@
         "A customs union opens new doors for the firm. It also changes which foreign inputs are cheapest after tariffs. Who gained from that switch?",
         "A country joins a customs union.",
         "A manufacturer reaches new customers and benefits from scale, but imports a dearer partner input instead of a cheaper outsider because of the common tariff.",
-        "A small factory receives an order from a new partner without paying an internal tariff. On the same day its supplies change to a higher-cost source favoured by the bloc. Integration opens one door and changes the price at another."
+        "A small factory receives an order from a new partner without paying an internal tariff. On the same day its supplies change to a higher-cost source favoured by the bloc. Closer trading ties open one door and changes the price at another."
       ],
       "closingQuestion": "Why might access to a larger market come with a hidden cost?",
       "summary": {
@@ -26405,7 +26405,7 @@
       "id": "ib-4-6-2",
       "topic": "Balance of payments accounting",
       "title": "The country that bought £100 more than it sold and somehow paid for it",
-      "description": "A country spends £100 more abroad than it receives through its current account. Imagine the accountant insisting another transaction must cover the gap.",
+      "description": "A country spends £100 more abroad than it receives from overseas sales, services and income. Imagine the accountant insisting another transaction must cover the gap.",
       "refs": [
         "IB:4.6.2"
       ],
@@ -26413,8 +26413,8 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A country spends £100 more abroad than it receives through its current account. Imagine the accountant insisting another transaction must cover the gap.",
-        "A country has a £100 current account deficit.",
+        "A country spends £100 more abroad than it receives from overseas sales, services and income. Imagine the accountant insisting another transaction must cover the gap.",
+        "A country spends £100 more on goods, services and income payments abroad than it receives.",
         "Assume no capital account balance or statistical discrepancy.",
         "Foreign investors acquire net domestic financial claims that finance the gap.",
         "A shop imports more than the country's exporters earn. The gap is not paid for by wishful thinking: an overseas party takes a claim on domestic assets or liabilities. In the international accounts there is another side to the transaction."
@@ -26470,13 +26470,13 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "A country spends £100 more abroad than it receives through its current account. Imagine the accountant insisting another transaction must cover the gap.",
+      "hook": "A country spends £100 more abroad than it receives from overseas sales, services and income. Imagine the accountant insisting another transaction must cover the gap.",
       "artFile": "story-art/ib-4-6-2.jpg"
     },
     {
       "id": "ib-4-6-5",
       "topic": "Persistent current account surplus",
-      "title": "The surplus that might not deserve a celebration",
+      "title": "The export success that might not deserve a celebration",
       "description": "A country keeps selling more overseas than it buys. Its foreign assets grow, but its own shops remain quiet. Should the finance minister always be pleased?",
       "refs": [
         "IB:4.6.5"
@@ -26486,11 +26486,11 @@
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
         "A country keeps selling more overseas than it buys. Its foreign assets grow, but its own shops remain quiet. Should the finance minister always be pleased?",
-        "A country records repeated current account surpluses and accumulates foreign assets.",
+        "A country repeatedly earns more from overseas goods, services and income transactions than it pays and accumulates foreign assets.",
         "Its exporters thrive, but domestic consumption remains weak and trading partners complain about imbalances.",
         "Foreign buyers keep placing orders, and the country's foreign asset holdings rise. At home some shops struggle because household spending remains restrained. The same strong external figure can look very different from inside the domestic economy."
       ],
-      "closingQuestion": "Why can a surplus be both a strength and a warning?",
+      "closingQuestion": "Why could years of selling more abroad than the country buys be both a strength and a warning?",
       "summary": {
         "title": "Persistent current account surplus",
         "context": "",
@@ -26559,9 +26559,9 @@
         "A mine increases national output. Children nearby still share old textbooks and lack basic services. Where did the extra wealth go?",
         "A new mine raises national output and exports.",
         "Profits accrue mainly to overseas owners while schools lack teachers and nearby villagers have poor water access.",
-        "A photograph of the new mine appears on the government's growth report. The village teacher looks at the report while pupils share textbooks and carry water from a distant source. Production has increased; access to opportunities has not necessarily followed."
+        "A photograph of the new mine appears on the government's report on the country's production. The village teacher looks at the report while pupils share textbooks and carry water from a distant source. Production has increased; access to opportunities has not necessarily followed."
       ],
-      "closingQuestion": "Why did more output not automatically mean development?",
+      "closingQuestion": "Why didn't producing more gold automatically improve education or living standards?",
       "summary": {
         "title": "Growth versus economic development",
         "context": "",
@@ -26619,7 +26619,7 @@
       "id": "ib-4-7-2",
       "topic": "Sustainable development and SDGs",
       "title": "The power station that passed one exam and failed another",
-      "description": "A project delivers electricity and growth. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
+      "description": "A project delivers electricity and increases production. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
       "refs": [
         "IB:4.7.2"
       ],
@@ -26627,13 +26627,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A project delivers electricity and growth. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
+        "A project delivers electricity and increases production. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
         "A region builds cheap power generation.",
         "Output grows, but air pollution harms health and emissions increase.",
         "Another project expands renewable generation while improving access.",
         "Two officials each announce a success: cheaper electricity and lower emissions. A third asks who actually gained access, and whether future communities will face higher costs. Their project must be judged across a much broader set of aims."
       ],
-      "closingQuestion": "Why should development be judged using more than electricity output?",
+      "closingQuestion": "Why should the power station be judged on more than the electricity it produces?",
       "summary": {
         "title": "Sustainable development and SDGs",
         "context": "",
@@ -26684,7 +26684,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "A project delivers electricity and growth. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
+      "hook": "A project delivers electricity and increases production. It also creates pollution and costs future generations may bear. Which result belongs on its report card?",
       "artFile": "story-art/ib-4-7-2.jpg"
     },
     {
@@ -26705,7 +26705,7 @@
         "Its children risk facing the same constraints.",
         "The family's teenager wants to train for a better job. To pay for it she would need a saving that her current wages never allow her to build. The very investment that might increase income is blocked by low income."
       ],
-      "closingQuestion": "Why can poverty persist across generations?",
+      "closingQuestion": "Why could a lack of money today keep the family from earning more tomorrow?",
       "summary": {
         "title": "Poverty cycle",
         "context": "",
@@ -27407,7 +27407,7 @@
       "id": "ib-4-10-9",
       "topic": "Evaluating development strategies and SDG progress",
       "title": "The project that won on one scoreboard and lost on another",
-      "description": "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic GDP rise. Which is the better success story?",
+      "description": "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic rise in measured production. Which is the better success story?",
       "refs": [
         "IB:4.10.9"
       ],
@@ -27415,13 +27415,13 @@
       "minutes": 2,
       "context": "Original hypothetical scenario • illustrative figures",
       "narrative": [
-        "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic GDP rise. Which is the better success story?",
+        "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic rise in measured production. Which is the better success story?",
         "A new road creates jobs and raises incomes, but damages a wetland.",
-        "Another project improves girls' school attendance without much immediate GDP growth.",
-        "A researcher compares both against several development goals.",
+        "Another project improves girls' school attendance without much immediate increase in measured production.",
+        "A researcher compares both against several targets for improving people's lives.",
         "The research team compares income, school attendance and environmental quality rather than celebrating a single indicator. One project looks wonderful on a jobs chart and disappointing on a conservation chart. The final recommendation depends on weighing both."
       ],
-      "closingQuestion": "Why should a development strategy have more than one success measure?",
+      "closingQuestion": "Why should a project be judged by more than a single measure of success?",
       "summary": {
         "title": "Evaluating development strategies and SDG progress",
         "context": "",
@@ -27472,7 +27472,7 @@
         "CIE": "Explain the mechanism in this scenario. Identify a relevant assumption, and examine what happens if it changes.",
         "IB": "Link your reasoning to a key concept such as choice, efficiency, equity, sustainability or interdependence. Consider another stakeholder or assumption."
       },
-      "hook": "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic GDP rise. Which is the better success story?",
+      "hook": "A road creates jobs and destroys a wetland. A different project improves schooling without a dramatic rise in measured production. Which is the better success story?",
       "artFile": "story-art/ib-4-10-9.jpg"
     }
   ],

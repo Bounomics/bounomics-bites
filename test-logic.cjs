@@ -26,6 +26,13 @@ for(let id of run('DATA.stories.map(s=>s.id)')){
  run('start('+JSON.stringify(id)+')');
  assert.strictEqual(run('state.stage'),'story');
  assert(run('state.story.narrative.length>=2'));
+ const story=JSON.parse(run('JSON.stringify(state.story)'));
+ const norm=v=>String(v).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ const topic=' '+norm(story.summary.title)+' ';
+ for(const passage of [story.title,story.description,story.hook,story.closingQuestion,...story.narrative]){
+  assert(!(' '+norm(passage)+' ').includes(topic),'Premature concept label: '+story.id+' '+passage);
+ }
+
  assert(!root.html.includes('conceptSummary'));assert(!root.html.includes('beginPractice'));assert(root.html.includes('revealConcept'));
  assert(run('state.story.closingQuestion.endsWith("?")'));assert(root.html.includes('id="closingQuestion"'));assert(root.html.indexOf('closingQuestion')<root.html.indexOf('revealConcept'));assert(run('narrativeParts(state.story).at(-1)===state.story.closingQuestion'));
  assert(!run('narrativeParts(state.story).join(" ").includes(state.story.summary.explanation)'));
@@ -70,4 +77,4 @@ assert.strictEqual(run('DATA.syllabus.filter(m=>m.level==="A2").length'),122);
 assert.strictEqual(run('DATA.syllabus.filter(m=>m.course==="IB").length'),206);
 for(let [alias,id] of Object.entries(run('DATA.aliases'))){let t=runtime('?embed=1&'+(alias.includes(':')?'unit':'bite')+'='+alias);assert.strictEqual(t.run('state.story.id'),id);}
 let subsection=runtime('?embed=1&unit=CIE:6.4.5');assert.strictEqual(subsection.run('state.story.id'),'as-6-4-5');
-console.log('Logic checks passed for 320 stories, 459 subsection mappings, legacy aliases, optional concept recall, question gating and scoring.');
+console.log('Logic checks passed for 320 stories, 459 subsection mappings, legacy aliases, optional concept recall, spoiler-free story labels, question gating and scoring.');

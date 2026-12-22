@@ -54,7 +54,7 @@ CIE,AS,3.1,3.1.1,Public good non-provision,The streetlight nobody ordered,https:
 CIE,AS,3.1,3.1.2,Merit and demerit intervention,The town that ignored doctors and bought sweets,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.1.2
 CIE,AS,3.1,3.1.3,Reasons for price controls,The government that wanted one price lower and another higher,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.1.3
 CIE,AS,3.2,3.2.1,Specific indirect taxes,Who stole the extra pound?,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.1
-CIE,AS,3.2,3.2.2,Subsidy incidence,The bus fare that swallowed a subsidy,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.2
+CIE,AS,3.2,3.2.2,Subsidy incidence,The bus fare that swallowed a pound,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.2
 CIE,AS,3.2,3.2.3,Direct provision,The swimming lesson that could make a town better but not a firm richer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.3
 CIE,AS,3.2,3.2.4,Maximum and minimum prices,The cheap flat that nobody could find,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.4
 CIE,AS,3.2,3.2.5,Buffer stocks,The warehouse that bought summer and sold winter,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:3.2.5
@@ -83,24 +83,24 @@ CIE,AS,4.3,4.3.10,AD/AS shifts and movements,The graph that lied by looking the 
 CIE,AS,4.3,4.3.11,AD/AS equilibrium,The warehouse versus the queue,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.3.11
 CIE,AS,4.3,4.3.12,Effects of AD and AS shifts,Two booms. One price problem.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.3.12
 CIE,AS,4.4,4.4.1,Meaning of growth,The bakery that got bigger without getting richer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.1
-CIE,AS,4.4,4.4.2,Measuring growth,The smaller country that won the growth race,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.2
+CIE,AS,4.4,4.4.2,Measuring growth,The smaller country that won the race,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.2
 CIE,AS,4.4,4.4.3,Nominal and real GDP growth,The country that got richer on paper,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.3
 CIE,AS,4.4,4.4.4,Causes of growth,The carpenter who built tomorrow,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.4
 CIE,AS,4.4,4.4.5,Consequences of growth,The village that grew and complained,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.4.5
-CIE,AS,4.5,4.5.1,Meaning of unemployment,The unemployed person who wasn't unemployed,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.5.1
+CIE,AS,4.5,4.5.1,Meaning of unemployment,Three people without jobs. Only one makes the list.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.5.1
 CIE,AS,4.5,4.5.2,Measuring unemployment,The jobless people who disappeared from the statistics,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.5.2
 CIE,AS,4.5,4.5.3,Types and causes of unemployment,Five jobless people. Five different problems.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.5.3
 CIE,AS,4.5,4.5.4,Consequences of unemployment,The empty café table that cost the government money,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.5.4
-CIE,AS,4.6,4.6.1,"Inflation, deflation and disinflation",Inflation fell. Why did my shopping get dearer?,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.1
+CIE,AS,4.6,4.6.1,"Inflation, deflation and disinflation",The good news that made your shopping dearer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.1
 CIE,AS,4.6,4.6.2,CPI and measurement difficulties,The shopping basket nobody actually bought,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.2
 CIE,AS,4.6,4.6.3,Nominal and real values,The pay rise that made someone poorer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.3
-CIE,AS,4.6,4.6.4,Demand-pull and cost-push inflation,Same inflation. Different culprit.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.4
+CIE,AS,4.6,4.6.4,Demand-pull and cost-push inflation,Same price rises. Different culprit.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.4
 CIE,AS,4.6,4.6.5,Consequences of inflation,The price rise that helped the person in debt,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:4.6.5
 CIE,AS,5.1,5.1.1,Macroeconomic objectives,Three promises that might not fit together,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.1.1
 CIE,AS,5.2,5.2.1,Government budgets,The government with a shopping list bigger than a city,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.1
 CIE,AS,5.2,5.2.2,Budget deficits and surpluses,The missing £10 billion,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.2
-CIE,AS,5.2,5.2.3,National debt,The debt that refused to disappear,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.3
-CIE,AS,5.2,5.2.4,Taxation,The tax you never saw on your payslip,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.4
+CIE,AS,5.2,5.2.3,National debt,The pile of IOUs that refused to disappear,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.3
+CIE,AS,5.2,5.2.4,Taxation,The government charge you never saw on your payslip,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.4
 CIE,AS,5.2,5.2.5,Government expenditure,The two invoices that weren't the same,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.5
 CIE,AS,5.2,5.2.6,Expansionary and contractionary fiscal policy,Two governments. Opposite pedals.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.6
 CIE,AS,5.2,5.2.7,Fiscal policy and AD/AS,The road that spent more than its own price,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:5.2.7
@@ -203,25 +203,25 @@ CIE,A2,9.2,9.2.3,Business cycle,The town that kept changing its mind,https://bou
 CIE,A2,9.2,9.2.4,Growth policies,The mayor who had to choose between spending today and producing tomorrow,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.2.4
 CIE,A2,9.2,9.2.5,Inclusive growth,The rich city that left its workers behind,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.2.5
 CIE,A2,9.2,9.2.6,Sustainable growth,The village that sold its future for one good year,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.2.6
-CIE,A2,9.3,9.3.1,Full employment,The city with full employment and five unemployed people,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.1
+CIE,A2,9.3,9.3.1,Full employment,The city with plenty of jobs and five people still looking,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.1
 CIE,A2,9.3,9.3.2,"Equilibrium, disequilibrium unemployment and hysteresis",The recession that ended but didn't leave,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.2
-CIE,A2,9.3,9.3.3,Voluntary and involuntary unemployment,Same unemployment. Different choice.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.3
+CIE,A2,9.3,9.3.3,Voluntary and involuntary unemployment,Same situation. Different choice.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.3
 CIE,A2,9.3,9.3.4,Natural rate of unemployment,The jobs board that never became empty,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.4
-CIE,A2,9.3,9.3.5,Employment patterns and trends,The town where unemployment fell and fewer people worked,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.5
+CIE,A2,9.3,9.3.5,Employment patterns and trends,The town with fewer jobseekers and fewer workers,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.5
 CIE,A2,9.3,9.3.6,Labour mobility,The job that was only a ferry ride and five qualifications away,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.6
-CIE,A2,9.3,9.3.7,Unemployment policies,The mayor who couldn't fix two kinds of unemployment with one cheque,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.7
+CIE,A2,9.3,9.3.7,Unemployment policies,The mayor who couldn't rescue two jobseekers with one cheque,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.3.7
 CIE,A2,9.4,9.4.1,Money functions and characteristics,The chicken that couldn't buy a haircut,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.1
 CIE,A2,9.4,9.4.2,Money supply,The £50 that never touched a wallet,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.2
 CIE,A2,9.4,9.4.3,Quantity theory of money,The village that doubled its money and doubled its prices,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.3
 CIE,A2,9.4,9.4.4,Commercial bank functions,The bank that created money without printing it,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.4
 CIE,A2,9.4,9.4.5,Money supply in an open economy,The dollars that changed a domestic bank account,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.5
-CIE,A2,9.4,9.4.6,Anti-inflation policies,The inflation cure that couldn't create electricity,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.6
+CIE,A2,9.4,9.4.6,Anti-inflation policies,The price-rise cure that couldn't create electricity,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.6
 CIE,A2,9.4,9.4.7,Liquidity preference,The saver who chose to earn no interest,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.7
-CIE,A2,9.4,9.4.8,Interest rate determination,One interest rate. Two economists. Two markets.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.8
+CIE,A2,9.4,9.4.8,Interest rate determination,One borrowing cost. Two economists. Two markets.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:9.4.8
 CIE,A2,10.1,10.1.1,Macroeconomic objectives,The minister who could never make all six clocks behave,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.1.1
 CIE,A2,10.2,10.2.1,Internal and external value of money,The pound that lost value twice,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.1
 CIE,A2,10.2,10.2.2,Balance of payments and inflation,The export boom that raised prices at home,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.2
-CIE,A2,10.2,10.2.3,Growth and inflation,The restaurant that grew until growth became expensive,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.3
+CIE,A2,10.2,10.2.3,Growth and inflation,The restaurant that became too busy for its own good,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.3
 CIE,A2,10.2,10.2.4,Growth and external balance,The boom that filled ships in the wrong direction,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.4
 CIE,A2,10.2,10.2.5,Inflation and unemployment,The jobs boom that couldn't keep its promise,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.2.5
 CIE,A2,10.3,10.3.1,Macroeconomic policy effectiveness,The same medicine that helped one economy and failed another,https://bounomics.github.io/bounomics-bites/?embed=1&unit=CIE:10.3.1
@@ -309,10 +309,10 @@ IB,HL,2.6,2.6.5,Commodity supply and volatile prices,The chocolate price that a 
 IB,SL/HL,2.7,2.7.1,Reasons for market intervention,The government that wanted one price lower and another higher,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.1
 IB,SL/HL,2.7,2.7.2,Price ceilings and floors,The cheap flat that nobody could find,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.2
 IB,SL/HL,2.7,2.7.3,Indirect tax,Who stole the extra pound?,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.3
-IB,SL/HL,2.7,2.7.4,Subsidies,The bus fare that swallowed a subsidy,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.4
+IB,SL/HL,2.7,2.7.4,Subsidies,The bus fare that swallowed a pound,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.4
 IB,SL/HL,2.7,2.7.5,Direct provision and regulation,The swimming lesson that could make a town better but not a firm richer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.5
 IB,SL/HL,2.7,2.7.6,Effects on stakeholders and welfare,The price cut that opened an invisible door,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.6
-IB,HL,2.7,2.7.7,Calculating welfare effects and tax incidence,The £2 tax that made money and destroyed trade,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.7
+IB,HL,2.7,2.7.7,Calculating welfare effects and tax incidence,The £2 charge that made money and destroyed trade,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.7.7
 IB,SL/HL,2.8,2.8.1,Market failure and externalities,The £5 taxi with an invisible bill,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.8.1
 IB,SL/HL,2.8,2.8.2,Negative production externalities,The £8 shirt that really cost £11,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.8.2
 IB,SL/HL,2.8,2.8.3,Negative consumption externalities,The bargain speaker whose bill arrived next door,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:2.8.3
@@ -352,7 +352,7 @@ IB,SL/HL,3.1,3.1.3,Nominal GDP and GNI,The factory with two passports,https://bo
 IB,SL/HL,3.1,3.1.4,Real GDP and GNI,The country that got richer on paper,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.4
 IB,SL/HL,3.1,3.1.5,Real GDP per capita and PPP,"The £1,000 that bought two different lives",https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.5
 IB,SL/HL,3.1,3.1.6,Business cycle,The town that kept changing its mind,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.6
-IB,SL/HL,3.1,3.1.7,National income and economic well-being,The storm that made GDP rise,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.7
+IB,SL/HL,3.1,3.1.7,National income and economic well-being,The storm that made the economy look richer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.7
 IB,SL/HL,3.1,3.1.8,Alternative well-being indicators,The town that got richer and felt worse,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.1.8
 IB,SL/HL,3.2,3.2.1,Aggregate demand curve,The shrinking shopping trolley,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.2.1
 IB,SL/HL,3.2,3.2.2,Components and determinants of AD,The new road that couldn't rescue the shops,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.2.2
@@ -364,20 +364,20 @@ IB,SL/HL,3.2,3.2.7,Long-run supply shifts,A storm and a train change tomorrow,ht
 IB,SL/HL,3.2,3.2.8,Short-run macro equilibrium,The warehouse versus the queue,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.2.8
 IB,SL/HL,3.2,3.2.9,Monetarist and Keynesian adjustment,The empty shop that two economists told to wait and not wait,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.2.9
 IB,SL/HL,3.3,3.3.1,Actual and potential growth,The restaurant that doubled in size without doubling dinner,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.1
-IB,SL/HL,3.3,3.3.2,Growth measurement,The smaller country that won the growth race,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.2
+IB,SL/HL,3.3,3.3.2,Growth measurement,The smaller country that won the race,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.2
 IB,SL/HL,3.3,3.3.3,Consequences of growth,The village that grew and complained,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.3
 IB,SL/HL,3.3,3.3.4,Unemployment rate and measurement difficulties,The jobless people who disappeared from the statistics,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.4
 IB,SL/HL,3.3,3.3.5,Types and causes of unemployment,Five jobless people. Five different problems.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.5
 IB,SL/HL,3.3,3.3.6,Natural rate of unemployment,The jobs board that never became empty,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.6
 IB,SL/HL,3.3,3.3.7,Costs of unemployment,The empty café table that cost the government money,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.7
-IB,SL/HL,3.3,3.3.8,"Inflation, disinflation and deflation",Inflation fell. Why did my shopping get dearer?,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.8
+IB,SL/HL,3.3,3.3.8,"Inflation, disinflation and deflation",The good news that made your shopping dearer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.8
 IB,SL/HL,3.3,3.3.9,CPI and limits,The shopping basket nobody actually bought,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.9
 IB,HL,3.3,3.3.10,Weighted price index calculation,The average price rise that wasn't zero,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.10
-IB,SL/HL,3.3,3.3.11,Demand-pull and cost-push inflation,Same inflation. Different culprit.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.11
+IB,SL/HL,3.3,3.3.11,Demand-pull and cost-push inflation,Same price rises. Different culprit.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.11
 IB,SL/HL,3.3,3.3.12,Costs of inflation,The price rise that helped the person in debt,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.12
 IB,SL/HL,3.3,3.3.13,Causes and costs of deflation,The fridge nobody bought because it was getting cheaper,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.13
 IB,SL/HL,3.3,3.3.14,Conflicts between macroeconomic objectives,The tax cut that fixed one problem and created another,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.14
-IB,HL,3.3,3.3.15,Sustainable government debt,The debt that refused to disappear,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.15
+IB,HL,3.3,3.3.15,Sustainable government debt,The pile of IOUs that refused to disappear,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.15
 IB,HL,3.3,3.3.16,Short- and long-run Phillips curves,The jobs boom that couldn't keep its promise,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.3.16
 IB,SL/HL,3.4,3.4.1,Equity and equality,The identical glasses that made a school unfair,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.1
 IB,SL/HL,3.4,3.4.2,Income and wealth inequality,Same salary. Completely different lives.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.2
@@ -388,7 +388,7 @@ IB,SL/HL,3.4,3.4.6,Measuring poverty and limitations,The two families who earned
 IB,SL/HL,3.4,3.4.7,Causes of poverty and inequality,Two graduates. Same salary. Different starting line.,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.7
 IB,SL/HL,3.4,3.4.8,Impacts of inequality and poverty,The student whose talent never reached the employer,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.8
 IB,SL/HL,3.4,3.4.9,Taxation and redistribution,"Two shopping baskets, one city",https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.9
-IB,HL,3.4,3.4.10,Tax and average tax rate calculations,The 20% tax that wasn't 20%,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.10
+IB,HL,3.4,3.4.10,Tax and average tax rate calculations,The 20% charge that wasn't 20%,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.10
 IB,SL/HL,3.4,3.4.11,Further policies to reduce inequality,The mayor who had to choose between dinner and tomorrow,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.4.11
 IB,SL/HL,3.5,3.5.1,Central bank and monetary policy,The announcement that stopped a house purchase,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.5.1
 IB,SL/HL,3.5,3.5.2,Monetary policy goals,Three promises that might not fit together,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:3.5.2
@@ -414,7 +414,7 @@ IB,SL/HL,4.2,4.2.1,Tariffs and stakeholders,The foreign shoe that got £5 dearer
 IB,SL/HL,4.2,4.2.2,Quotas and stakeholders,The piece of paper worth more than the car order,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.2.2
 IB,SL/HL,4.2,4.2.3,Export subsidies and stakeholders,The export reward that frustrated local shoppers,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.2.3
 IB,SL/HL,4.2,4.2.4,Administrative barriers and standards,The jar of jam that couldn't pass a border without a new label,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.2.4
-IB,HL,4.2,4.2.5,Calculating trade protection welfare effects,The £3 tariff that created £120 and destroyed £30,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.2.5
+IB,HL,4.2,4.2.5,Calculating trade protection welfare effects,The £3 border charge that created £120 and destroyed £30,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.2.5
 IB,SL/HL,4.3,4.3.1,Arguments for and against protection,The factory that asked to be protected from a fair fight,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.3.1
 IB,SL/HL,4.3,4.3.2,Infant industry protection and diversification,The battery factory that wanted five years to learn,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.3.2
 IB,SL/HL,4.3,4.3.3,Free trade versus protection,The shoe shop protected by an invisible fence,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.3.3
@@ -432,7 +432,7 @@ IB,SL/HL,4.6,4.6.1,"Current, capital and financial accounts",The American who bo
 IB,SL/HL,4.6,4.6.2,Balance of payments accounting and calculation,The country that bought £100 more than it sold and somehow paid for it,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.2
 IB,SL/HL,4.6,4.6.3,Causes of current account imbalances,The country with an appetite it couldn't afford from exports,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.3
 IB,HL,4.6,4.6.4,Persistent current account deficit,The country that bought tomorrow on credit,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.4
-IB,HL,4.6,4.6.5,Persistent current account surplus,The surplus that might not deserve a celebration,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.5
+IB,HL,4.6,4.6.5,Persistent current account surplus,The export success that might not deserve a celebration,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.5
 IB,HL,4.6,4.6.6,Correcting current account imbalances,The imported car with two reasons to cost more,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.6
 IB,HL,4.6,4.6.7,Marshall–Lerner and J-curve,The cheaper currency that made the trade deficit WORSE,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.6.7
 IB,SL/HL,4.7,4.7.1,Economic growth versus development,The gold mine that couldn't buy a schoolbook,https://bounomics.github.io/bounomics-bites/?embed=1&unit=IB:4.7.1
