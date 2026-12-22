@@ -1,0 +1,514 @@
+{
+  "management": {
+    "file": "photo-art/business-02.webp",
+    "row": 0,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "research": {
+    "file": "photo-art/business-02.webp",
+    "row": 0,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "promotion": {
+    "file": "photo-art/business-02.webp",
+    "row": 0,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "methods-production": {
+    "file": "photo-art/business-02.webp",
+    "row": 0,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "cost": {
+    "file": "photo-art/business-02.webp",
+    "row": 1,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "political": {
+    "file": "photo-art/business-02.webp",
+    "row": 1,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "technology": {
+    "file": "photo-art/business-02.webp",
+    "row": 1,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "international": {
+    "file": "photo-art/business-02.webp",
+    "row": 1,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "structures": {
+    "file": "photo-art/business-02.webp",
+    "row": 2,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "delegation": {
+    "file": "photo-art/business-02.webp",
+    "row": 2,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "line-staff": {
+    "file": "photo-art/business-02.webp",
+    "row": 2,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "communication": {
+    "file": "photo-art/business-02.webp",
+    "row": 2,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "comm-methods": {
+    "file": "photo-art/business-02.webp",
+    "row": 3,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "comm-channels": {
+    "file": "photo-art/business-02.webp",
+    "row": 3,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "comm-barriers": {
+    "file": "photo-art/business-02.webp",
+    "row": 3,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "comm-management": {
+    "file": "photo-art/business-02.webp",
+    "row": 3,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "leadership": {
+    "file": "photo-art/business-03.webp",
+    "row": 0,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "leadership-theory": {
+    "file": "photo-art/business-03.webp",
+    "row": 0,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "emotional": {
+    "file": "photo-art/business-03.webp",
+    "row": 0,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "forecast": {
+    "file": "photo-art/business-03.webp",
+    "row": 0,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "marketing-plan": {
+    "file": "photo-art/business-03.webp",
+    "row": 1,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "marketing-approach": {
+    "file": "photo-art/business-03.webp",
+    "row": 1,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "global-marketing": {
+    "file": "photo-art/business-03.webp",
+    "row": 1,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "scale": {
+    "file": "photo-art/business-03.webp",
+    "row": 1,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "quality": {
+    "file": "photo-art/business-03.webp",
+    "row": 2,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "benchmark": {
+    "file": "photo-art/business-03.webp",
+    "row": 2,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "operational": {
+    "file": "photo-art/business-03.webp",
+    "row": 2,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "lean": {
+    "file": "photo-art/business-03.webp",
+    "row": 2,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "position": {
+    "file": "photo-art/business-03.webp",
+    "row": 3,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "liquidity": {
+    "file": "photo-art/business-03.webp",
+    "row": 3,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "efficiency-ratios": {
+    "file": "photo-art/business-03.webp",
+    "row": 3,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "gearing": {
+    "file": "photo-art/business-03.webp",
+    "row": 3,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "investment-ratios": {
+    "file": "photo-art/business-04.webp",
+    "row": 0,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "payback": {
+    "file": "photo-art/business-04.webp",
+    "row": 0,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "npv": {
+    "file": "photo-art/business-04.webp",
+    "row": 0,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "accounts-data": {
+    "file": "photo-art/business-04.webp",
+    "row": 0,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "ratio-strategy": {
+    "file": "photo-art/business-04.webp",
+    "row": 1,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "failure": {
+    "file": "photo-art/business-04.webp",
+    "row": 1,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "ecommerce": {
+    "file": "photo-art/business-04.webp",
+    "row": 1,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "sustainable-production": {
+    "file": "photo-art/business-04.webp",
+    "row": 1,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "pressure": {
+    "file": "photo-art/business-04.webp",
+    "row": 2,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "culture": {
+    "file": "photo-art/business-04.webp",
+    "row": 2,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "crisis": {
+    "file": "photo-art/business-04.webp",
+    "row": 2,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "decision-tree": {
+    "file": "photo-art/business-04.webp",
+    "row": 2,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "force-field": {
+    "file": "photo-art/business-04.webp",
+    "row": 3,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "circular": {
+    "file": "photo-art/business-04.webp",
+    "row": 3,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "gantt": {
+    "file": "photo-art/business-04.webp",
+    "row": 3,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "porter": {
+    "file": "photo-art/business-04.webp",
+    "row": 3,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "hacs": {
+    "file": "photo-art/business-05.webp",
+    "row": 0,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "business-cycle": {
+    "file": "photo-art/business-06.webp",
+    "row": 0,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "employment-law": {
+    "file": "photo-art/business-06.webp",
+    "row": 0,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "globalisation": {
+    "file": "photo-art/business-06.webp",
+    "row": 0,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "ansoff": {
+    "file": "photo-art/business-06.webp",
+    "row": 0,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "regression": {
+    "file": "photo-art/business-06.webp",
+    "row": 1,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "limited": {
+    "file": "photo-art/business-06.webp",
+    "row": 1,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "franchise": {
+    "file": "photo-art/business-06.webp",
+    "row": 1,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "social-enterprise": {
+    "file": "photo-art/business-06.webp",
+    "row": 1,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "maslow": {
+    "file": "photo-art/business-06.webp",
+    "row": 2,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "herzberg": {
+    "file": "photo-art/business-06.webp",
+    "row": 2,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "taylor": {
+    "file": "photo-art/business-06.webp",
+    "row": 2,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "sevenps": {
+    "file": "photo-art/business-06.webp",
+    "row": 2,
+    "column": 3,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "price-skim": {
+    "file": "photo-art/business-06.webp",
+    "row": 3,
+    "column": 0,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "penetration": {
+    "file": "photo-art/business-06.webp",
+    "row": 3,
+    "column": 1,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  },
+  "costplus": {
+    "file": "photo-art/business-06.webp",
+    "row": 3,
+    "column": 2,
+    "cols": 4,
+    "rows": 4,
+    "source": "Original AI photograph"
+  }
+}
