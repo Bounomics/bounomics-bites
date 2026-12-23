@@ -72,7 +72,7 @@ function sceneArt(s,scene){
 }
 function scenePassages(s){
  const scenes=storyScenes(s),last=state.sceneIndex===scenes.length-1;
- return [...(state.sceneIndex===0?[s.title+'.']:[]),...scenes[state.sceneIndex].paragraphs,...(last?[s.closingQuestion]:[])];
+ return [...(state.sceneIndex===0?[(/[.?!]$/.test(s.title)?s.title:s.title+'.')]:[]),...scenes[state.sceneIndex].paragraphs,...(last?[s.closingQuestion]:[])];
 }
 function readerMove(delta,automatic=false){
  if(!state.story||!['story','summary'].includes(state.stage))return;
@@ -123,8 +123,8 @@ function renderReader(){
 let activeSpeech=null, media=null, generation=0;
 function synth(){return typeof window!=='undefined'&&window.speechSynthesis?window.speechSynthesis:null}
 function rankVoice(v){
- const english=/^en(?:[-_]|$)/i.test(v.lang),british=/^en[-_]GB/i.test(v.lang),natural=/natural|neural|premium|enhanced|online|google uk|aria|sonia|ryan|libby|maisie/i.test(v.name);
- return (english?100:0)+(british?25:0)+(natural?45:0)+(!v.localService?5:0);
+ const english=/^en(?:[-_]|$)/i.test(v.lang),british=/^en[-_]GB/i.test(v.lang),natural=/natural|neural|premium|enhanced|online|google|aria|sonia|ryan|libby|maisie/i.test(v.name);
+ return (english?100:0)+(british?25:0)+(natural?45:0)+(!v.localService?8:0)+(/natural|neural|premium|enhanced/i.test(v.name)?30:0)-(/espeak|compact|legacy/i.test(v.name)?60:0);
 }
 function voiceList(){const api=synth();return api?api.getVoices().filter(v=>/^en(?:[-_]|$)/i.test(v.lang)).sort((a,b)=>rankVoice(b)-rankVoice(a)):[]}
 function voiceKey(v){return v.voiceURI||v.name}
@@ -155,14 +155,41 @@ function summaryPassages(s){
  if(q.takeaway&&!passages.join(' ').includes(q.takeaway))passages.push(q.takeaway);
  return passages;
 }
-function narrativeParts(s){
+function narrativeParts(s,spoken=false){
  // Keep complete sentences together in short passages to avoid browser timeouts.
  const passages=(state.stage==='summary'?summaryPassages(s):scenePassages(s)).filter(Boolean);
+ if(spoken)return speechChunks(passages.map(spokenText));
  return passages.flatMap(p=>{
   const sentences=p.split(/(?<=[.!?])\s+/);let current='',chunks=[];
   for(const sentence of sentences){const next=sentence.trim();if(!next)continue;if(current&&(current+' '+next).length>230){chunks.push(current);current=''}current+=(current?' ':'')+next}
   if(current)chunks.push(current);return chunks;
  })
+}
+function spokenText(text){
+ // Keep the printed notation intact while making it pronounceable.
+ return text.replace(/([?!.”])\.$/u,'$1')
+  .replace(/(\d)bn\b/g,'$1 billion')
+  .replace(/\bAD\/AS\b/g,'aggregate demand and aggregate supply')
+  .replace(/\b(MU|P)([xy])\b/g,'$1 $2')
+  .replace(/\b(AD|AS|GDP|GNI|NNI|PED|PES|YED|XED|PPC|SRAS|LRAS|LRAC|TR|AR|MR|MC|TC|AC|MSB|MSC|MPB|MPC|MRP|MPS|MPT|MPM|PPP|FDI|CPI|HDI|HRM|NPV|ARR|MIS|JIT|ROCE|EPS|FC|VC|TP|AP|MU|MV|PT|Qd|Qs)\b/g,m=>m.toUpperCase().split('').join(' '))
+  .replace(/P\/E\b/g,'price to earnings').replace(/outward\/upward/g,'outward or upward')
+  .replace(/\//g,' divided by ').replace(/≈/g,' is approximately ')
+  .replace(/½/g,' one half ').replace(/×/g,' times ').replace(/÷/g,' divided by ')
+  .replace(/=/g,' equals ').replace(/\+/g,' plus ').replace(/−/g,' minus ')
+  .replace(/\s+/g,' ').trim();
+}
+function speechChunks(passages){
+ // Let the voice handle pauses within short passages. Split longer ones
+ // at sentence boundaries, including punctuation inside dialogue.
+ const parts=[];
+ for(const passage of passages){
+  for(const sentence of passage.trim().split(/(?<=[.!?][”’"]?)\s+/u)){
+   if(!sentence)continue;
+   if(parts.length&&parts.at(-1).length+sentence.length<220)parts[parts.length-1]+=' '+sentence;
+   else parts.push(sentence);
+  }
+ }
+ return parts;
 }
 function speakParts(parts,voice,token,index=0){
  if(token!==generation)return;
@@ -192,7 +219,7 @@ function beginBrowserNarration(){
  const api=synth(),s=state.story;
  if(!api||!window.SpeechSynthesisUtterance){audioMessage('Speech is unavailable in this browser. You can read the full story.');return}
  api.cancel();const token=++generation;const voices=voiceList(),voice=voices.find(v=>voiceKey(v)===state.voice)||voices[0];
- state.playing=true;state.paused=false;progress(0);audioUI();audioMessage(voice?'Narrated by '+voice.name:'Using your browser’s default English voice.');speakParts(narrativeParts(s),voice,token);
+ state.playing=true;state.paused=false;progress(0);audioUI();audioMessage(voice?'Narrated by '+voice.name:'Using your browser’s default English voice.');speakParts(narrativeParts(s,true),voice,token);
 }
 if(synth()?.addEventListener){synth().addEventListener('voiceschanged',populateVoices)}
 function renderPractice(){

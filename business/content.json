@@ -33,7 +33,7 @@
       "narrative": [
         "Maya watched her brother unpack bananas at their family's café. “Six pounds for THAT?” he said, pointing at the smoothie on the menu. “The fruit costs two.”",
         "She showed him the blender, the clean cups, the wages and the queue of tired commuters. People wanted breakfast they could carry onto the train, not a bag of fruit.",
-        "At closing time he noticed Maya had paid for ingredients, workers and equipment. The extra selling price was not all money she could take home."
+        "At closing time he noticed Maya had paid for ingredients, workers and equipment. She couldn’t keep the whole £4 difference as profit."
       ],
       "scenes": [
         {
@@ -48,7 +48,7 @@
         },
         {
           "paragraphs": [
-            "At closing time he noticed Maya had paid for ingredients, workers and equipment. The extra selling price was not all money she could take home."
+            "At closing time he noticed Maya had paid for ingredients, workers and equipment. She couldn’t keep the whole £4 difference as profit."
           ]
         }
       ],
@@ -57,7 +57,7 @@
         "title": "Adding value and business activity",
         "context": "",
         "followOn": "The café makes the product more useful to customers.",
-        "explanation": "By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. Added value is selling price minus the cost of bought-in materials/components; profit also deducts other business costs.",
+        "explanation": "By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. To find added value, subtract the cost of bought-in materials and components from the selling price. To find profit, also deduct the other costs of running the business.",
         "takeaway": "By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more."
       },
       "cards": [
@@ -72,9 +72,9 @@
           ],
           "correct": 0,
           "feedback": [
-            "Correct. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. Added value is selling price minus the cost of bought-in materials/components; profit also deducts other business costs.",
-            "Not quite. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. Added value is selling price minus the cost of bought-in materials/components; profit also deducts other business costs.",
-            "Not quite. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. Added value is selling price minus the cost of bought-in materials/components; profit also deducts other business costs."
+            "Correct. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. To find added value, subtract the cost of bought-in materials and components from the selling price. To find profit, also deduct the other costs of running the business.",
+            "Not quite. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. To find added value, subtract the cost of bought-in materials and components from the selling price. To find profit, also deduct the other costs of running the business.",
+            "Not quite. By transforming ingredients with labour, equipment and enterprise, Maya created something customers valued more. To find added value, subtract the cost of bought-in materials and components from the selling price. To find profit, also deduct the other costs of running the business."
           ]
         },
         {
@@ -296,7 +296,7 @@
       "summary": {
         "title": "Primary, secondary and tertiary sectors",
         "context": "",
-        "followOn": "Different stages of production and distribution.",
+        "followOn": "Each business handled a different stage of production or distribution.",
         "explanation": "Primary businesses extract or grow resources; secondary businesses transform them; tertiary businesses provide services, including retail and delivery. Sector classifications describe the activity, not the final object.",
         "takeaway": "Primary businesses extract or grow resources; secondary businesses transform them; tertiary businesses provide services, including retail and delivery."
       },
@@ -306,7 +306,7 @@
           "title": "How could the same chair support three different kinds of business?",
           "body": "Think back to the story.",
           "options": [
-            "Different stages of production and distribution.",
+            "Each business handled a different stage of production or distribution.",
             "Three firms made identical chairs.",
             "All firms are manufacturers."
           ],
@@ -321,7 +321,7 @@
           "kind": "discuss",
           "title": "Think like a business leader",
           "body": "Where would a furniture design consultancy fit?",
-          "takeaway": "Different stages of production and distribution."
+          "takeaway": "Each business handled a different stage of production or distribution."
         }
       ],
       "prompts": {
@@ -1655,7 +1655,7 @@
       "summary": {
         "title": "Human needs and motivation",
         "context": "",
-        "followOn": "Different workers value different needs.",
+        "followOn": "The same reward met some workers’ needs better than others.",
         "explanation": "Employees have different needs, including income, security, social belonging, esteem and development. Frameworks such as Maslow organise these needs, but individual circumstances vary.",
         "takeaway": "Employees have different needs, including income, security, social belonging, esteem and development."
       },
@@ -1666,7 +1666,7 @@
           "body": "Think back to the story.",
           "options": [
             "Needs never change.",
-            "Different workers value different needs.",
+            "The same reward met some workers’ needs better than others.",
             "All workers prioritise identical rewards."
           ],
           "correct": 1,
@@ -1680,7 +1680,7 @@
           "kind": "discuss",
           "title": "Think like a business leader",
           "body": "Which needs might be most important to a new school-leaver?",
-          "takeaway": "Different workers value different needs."
+          "takeaway": "The same reward met some workers’ needs better than others."
         }
       ],
       "prompts": {
@@ -4926,7 +4926,7 @@
       "summary": {
         "title": "Budget variances",
         "context": "",
-        "followOn": "The labour saving may have caused lost sales.",
+        "followOn": "Cutting labour costs may have led to lost sales.",
         "explanation": "Variance is the difference between actual and budgeted results. Cost underspend may be favourable in isolation but managers must investigate causes, links and consequences.",
         "takeaway": "Variance is the difference between actual and budgeted results."
       },
@@ -4938,7 +4938,7 @@
           "options": [
             "All underspending improves performance.",
             "A variance means the budget is legally wrong.",
-            "The labour saving may have caused lost sales."
+            "Cutting labour costs may have led to lost sales."
           ],
           "correct": 2,
           "feedback": [
@@ -4951,7 +4951,7 @@
           "kind": "discuss",
           "title": "Think like a business leader",
           "body": "What sales variance would you examine alongside labour cost?",
-          "takeaway": "The labour saving may have caused lost sales."
+          "takeaway": "Cutting labour costs may have led to lost sales."
         }
       ],
       "prompts": {
@@ -6396,7 +6396,7 @@
       "id": "comm-barriers",
       "topic": "Barriers to communication",
       "title": "The instruction that meant two different things",
-      "description": "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team read twelve noon; another thought it meant twelve items.",
+      "description": "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team thought the deadline was noon. The other thought the customer wanted twelve items.",
       "refs": [
         "CIE:7.2.4",
         "IGCSE:2.3.2"
@@ -6413,14 +6413,14 @@
       "minutes": 2,
       "context": "Original hypothetical business case • illustrative figures",
       "narrative": [
-        "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team read twelve noon; another thought it meant twelve items.",
+        "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team thought the deadline was noon. The other thought the customer wanted twelve items.",
         "Noise, hurry and unclear wording prevented questions. The mistake left a customer waiting.",
-        "The manager changed messages to precise instructions and asked recipients to confirm important details."
+        "The manager began giving precise instructions and asked recipients to confirm important details."
       ],
       "scenes": [
         {
           "paragraphs": [
-            "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team read twelve noon; another thought it meant twelve items."
+            "A kitchen manager wrote “finish the order by 12” on a busy noticeboard. One team thought the deadline was noon. The other thought the customer wanted twelve items."
           ]
         },
         {
@@ -6430,7 +6430,7 @@
         },
         {
           "paragraphs": [
-            "The manager changed messages to precise instructions and asked recipients to confirm important details."
+            "The manager began giving precise instructions and asked recipients to confirm important details."
           ]
         }
       ],
@@ -6438,7 +6438,7 @@
       "summary": {
         "title": "Barriers to communication",
         "context": "",
-        "followOn": "The message was ambiguous and understanding was unchecked.",
+        "followOn": "The message was unclear, and nobody checked how the teams had understood it.",
         "explanation": "Barriers include ambiguity, language, noise, information overload, unsuitable channels and lack of feedback. Clear wording and checking understanding reduce errors.",
         "takeaway": "Barriers include ambiguity, language, noise, information overload, unsuitable channels and lack of feedback."
       },
@@ -6449,7 +6449,7 @@
           "body": "Think back to the story.",
           "options": [
             "More messages always remove confusion.",
-            "The message was ambiguous and understanding was unchecked.",
+            "The message was unclear, and nobody checked how the teams had understood it.",
             "Everyone understood the same instruction."
           ],
           "correct": 1,
@@ -6463,7 +6463,7 @@
           "kind": "discuss",
           "title": "Think like a business leader",
           "body": "Rewrite the instruction to prevent misunderstanding.",
-          "takeaway": "The message was ambiguous and understanding was unchecked."
+          "takeaway": "The message was unclear, and nobody checked how the teams had understood it."
         }
       ],
       "prompts": {
@@ -8436,8 +8436,8 @@
         "title": "Liquidity ratios",
         "context": "",
         "followOn": "Inventory made the current ratio look stronger than the quick ratio.",
-        "explanation": "Current ratio is current assets/current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
-        "takeaway": "Current ratio is current assets/current liabilities; the quick ratio excludes inventory."
+        "explanation": "To calculate the current ratio, divide current assets by current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
+        "takeaway": "To calculate the current ratio, divide current assets by current liabilities; the quick ratio excludes inventory."
       },
       "cards": [
         {
@@ -8451,9 +8451,9 @@
           ],
           "correct": 0,
           "feedback": [
-            "Correct. Current ratio is current assets/current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
-            "Not quite. Current ratio is current assets/current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
-            "Not quite. Current ratio is current assets/current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing."
+            "Correct. To calculate the current ratio, divide current assets by current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
+            "Not quite. To calculate the current ratio, divide current assets by current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing.",
+            "Not quite. To calculate the current ratio, divide current assets by current liabilities; the quick ratio excludes inventory. Ratios help assess short-term obligations but need context and cash timing."
           ]
         },
         {
@@ -11812,7 +11812,7 @@
       "id": "costplus",
       "topic": "Cost-plus pricing",
       "title": "The cake that cost £10 and sat in the window",
-      "description": "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting £10.",
+      "description": "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting the selling price at £10.",
       "refs": [
         "CIE:3.3.4-focus-cost-plus",
         "IGCSE:3.3.2-focus-cost-plus",
@@ -11830,14 +11830,14 @@
       "minutes": 2,
       "context": "Original hypothetical business case • illustrative figures",
       "narrative": [
-        "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting £10.",
+        "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting the selling price at £10.",
         "The shop opposite sold comparable cakes for £7. Customers liked hers but many refused the higher price.",
         "The baker realised a price based on cost could not force the market to accept it."
       ],
       "scenes": [
         {
           "paragraphs": [
-            "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting £10."
+            "A baker calculated the cost of a cake at £8 and added a 25% mark-up, setting the selling price at £10."
           ]
         },
         {
@@ -11855,7 +11855,7 @@
       "summary": {
         "title": "Cost-plus pricing",
         "context": "",
-        "followOn": "The price calculation ignored customer and competitor conditions.",
+        "followOn": "The baker overlooked what customers would pay and what competitors charged.",
         "explanation": "Cost-plus pricing adds a mark-up to unit cost. It is simple and can help cover costs at expected sales, but ignores willingness to pay and competitors unless considered separately.",
         "takeaway": "Cost-plus pricing adds a mark-up to unit cost."
       },
@@ -11867,7 +11867,7 @@
           "options": [
             "Cost-plus guarantees every item sells.",
             "A 25% mark-up is a £25 price increase.",
-            "The price calculation ignored customer and competitor conditions."
+            "The baker overlooked what customers would pay and what competitors charged."
           ],
           "correct": 2,
           "feedback": [
@@ -11880,7 +11880,7 @@
           "kind": "discuss",
           "title": "Think like a business leader",
           "body": "What selling price results from a 15% mark-up on £8?",
-          "takeaway": "The price calculation ignored customer and competitor conditions."
+          "takeaway": "The baker overlooked what customers would pay and what competitors charged."
         }
       ],
       "prompts": {
