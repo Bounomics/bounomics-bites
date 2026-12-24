@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -65,32 +65,38 @@
         {
           "term": "Opportunity cost",
           "definition": "The value of the next-best alternative forgone when a choice is made.",
-          "example": "Alex gives up the £200 he would have earned."
+          "example": "Alex gives up the £200 he would have earned.",
+          "artIndex": 0
         },
         {
           "term": "Forgone",
           "definition": "Given up or sacrificed.",
-          "example": "Alex’s earnings of £200 are forgone."
+          "example": "Alex’s earnings of £200 are forgone.",
+          "artIndex": 1
         },
         {
           "term": "Next-best alternative",
           "definition": "The option you would have chosen if your preferred option were not available.",
-          "example": "Working the evening shift, not every other possible activity."
+          "example": "Working the evening shift, not every other possible activity.",
+          "artIndex": 2
         },
         {
           "term": "Money price",
           "definition": "The amount of money paid to buy something.",
-          "example": "The concert ticket’s money price is £0."
+          "example": "The concert ticket’s money price is £0.",
+          "artIndex": 3
         },
         {
           "term": "Trade-off",
           "definition": "Giving up something in order to obtain something else.",
-          "example": "Alex gains a memorable concert evening but sacrifices an evening’s wages."
+          "example": "Alex gains a memorable concert evening but sacrifices an evening’s wages.",
+          "artIndex": 4
         },
         {
           "term": "Earnings",
           "definition": "Income received in return for work.",
-          "example": "The offered shift would have earned Alex £200."
+          "example": "The offered shift would have earned Alex £200.",
+          "artIndex": 5
         }
       ],
       "questions": [
@@ -150,7 +156,12 @@
           "role": "Alex’s older sister",
           "appearance": "glasses and navy jacket"
         }
-      ]
+      ],
+      "vocabularyArt": {
+        "image": "art/ticket-vocab.webp",
+        "columns": 3,
+        "rows": 2
+      }
     }
   ]
 }

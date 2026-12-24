@@ -18,7 +18,7 @@ const {chromium}=require('playwright');
   await page.locator('#next').click();
  }
  await page.getByRole('heading',{name:'Vocabulary in context'}).waitFor();
- assert.equal(await page.locator('.word').count(),6);
+ assert.equal(await page.locator('.word').count(),6);assert.equal(await page.locator('.vocab-art img').count(),6);await page.waitForFunction(()=>[...document.querySelectorAll('.vocab-art img')].every(i=>i.complete&&i.naturalWidth>0));
  assert((await page.locator('.reading-meta').textContent()).includes('Slide 6 / 6'));
  assert((await page.locator('#next').textContent()).includes('Read again'));
  await page.locator('#prev').click();assert.equal(await img.getAttribute('src'),'art/ticket-clear-05.webp');
