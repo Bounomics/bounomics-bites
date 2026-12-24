@@ -1,44 +1,156 @@
 {
-  "version": 1,
+  "version": 2,
   "stories": [
     {
       "id": "as-1-1-3",
       "title": "The £200 Free Ticket",
       "subject": "economics",
-      "description": "Alex wins a concert ticket. He pays nothing. So how does he end up £200 worse off?",
+      "description": "Alex wins a concert ticket. It costs nothing to attend. But what does going mean he has to give up?",
       "minutes": 4,
       "concept": "Opportunity cost",
       "qualifications": [
-        {"course":"IGCSE","code":"1.3.1"},
-        {"course":"AS","code":"1.1.3"},
-        {"course":"IB SL","code":"1.1.3"},
-        {"course":"IB HL","code":"1.1.3"}
+        {
+          "course": "IGCSE",
+          "code": "1.3.1"
+        },
+        {
+          "course": "AS",
+          "code": "1.1.3"
+        },
+        {
+          "course": "IB SL",
+          "code": "1.1.3"
+        },
+        {
+          "course": "IB HL",
+          "code": "1.1.3"
+        }
       ],
       "pages": [
-        {"image":"art/ticket-01.webp","transcript":"Saturday, 9 a.m. Alex is at breakfast. ‘I won a ticket! Tonight’s concert!’ His sister Sam looks at his phone. ‘Tonight? Aren’t you working?’ Alex smiles. ‘It’s free! I’d be mad not to go.’ Sam asks, ‘Free, is it?’"},
-        {"image":"art/ticket-02.webp","transcript":"Alex gets a message from his manager: 6–11 p.m. Pay: £200. ‘They still need me for the evening shift.’ Sam asks, ‘What would you do if you hadn’t won?’ Alex replies, ‘I’d work. I’m saving for a bike.’ Sam asks, ‘And when does the concert start?’ ‘Six.’"},
-        {"image":"art/ticket-03.webp","transcript":"Two plans. One evening. Alex imagines working for £200 or attending the concert for £0. ‘I can’t do both.’ He messages his manager: ‘Sorry, can’t tonight.’ He decides to go to the gig. That evening, the concert is brilliant."},
-        {"image":"art/ticket-04.webp","transcript":"Sunday morning. Alex checks his bike savings: £120. ‘Hang on. I thought I’d have £320 by today.’ Sam asks, ‘Did you pay £200 for the ticket?’ Alex replies, ‘No. I didn’t pay a penny.’ Sam explains, ‘But you turned down £200 you would otherwise have earned.’ Alex asks, ‘So I gave up £200 to be there?’"},
-        {"image":"art/ticket-05.webp","transcript":"Sam explains that economists call this opportunity cost: the value of the next-best alternative forgone. Alex realises, ‘The ticket was free. The choice wasn’t.’ The ticket price was £0 but the earnings forgone were £200. Sam asks, ‘Was it worth it?’ Alex says, ‘Definitely. But my bike will have to wait.’ So why did the free ticket cost £200? Because it meant giving up his next-best alternative."}
+        {
+          "image": "art/ticket-clear-01.webp",
+          "transcript": "Panel 1 — Saturday morning. Alex wins a concert ticket.\nALEX: I won a ticket to tonight’s concert!\n\nPanel 2 — His older sister, Sam, notices.\nSAM: Aren’t you working tonight?\n\nPanel 3 — ALEX: It’s free! I have to go.\nSAM: Well, what about your shift?",
+          "scene": "Saturday morning · At home",
+          "context": "Alex has just won a free concert ticket. His older sister, Sam, is with him."
+        },
+        {
+          "image": "art/ticket-clear-02.webp",
+          "transcript": "Panel 1 — Alex’s manager offers a shift from 6–11 p.m. for £200.\nALEX: My manager needs me tonight.\n\nPanel 2 — Alex imagines working at the event. He is saving for a bike.\nSAM: If you hadn’t won, what would you do?\nALEX: I’d work and earn £200.\n\nPanel 3 — The ticket shows the concert starts at 6 p.m.\nSAM: When does the concert start?\nALEX: Six. Same time as work.",
+          "scene": "Saturday morning · The two plans",
+          "context": "Alex looks at an offer to work this evening. He has not yet accepted or refused it."
+        },
+        {
+          "image": "art/ticket-clear-03.webp",
+          "transcript": "Panel 1 — Alex imagines the two alternatives: work and earn £200, or attend a free concert.\nALEX: I can’t do both.\n\nPanel 2 — Alex turns down the shift and texts his manager, ‘Sorry, I can’t work tonight.’\nALEX: I’m choosing the concert.\n\nPanel 3 — That evening, Alex has a brilliant time at the concert.",
+          "scene": "Saturday · Alex makes his choice",
+          "context": "Alex must choose between working at the event and going to the concert."
+        },
+        {
+          "image": "art/ticket-clear-04.webp",
+          "transcript": "Panel 1 — Alex’s bike savings are £120.\nALEX: I’ve still only got £120.\n\nPanel 2 — SAM: If you had worked, you’d have £320.\nALEX: But the ticket cost me nothing!\n\nPanel 3 — SAM: You gave up the chance to earn £200.\nALEX: So I missed out on £200?",
+          "scene": "Sunday morning · Back at home",
+          "context": "Alex went to the concert and did not work. He checks his savings the next morning."
+        },
+        {
+          "image": "art/ticket-clear-05.webp",
+          "transcript": "Panel 1 — SAM: That’s opportunity cost: the value of your next-best alternative forgone.\nAlex’s next-best alternative was working.\n\nPanel 2 — Outside a bike shop.\nSAM: Was the concert worth giving up £200?\nALEX: Definitely! But my bike will have to wait.\n\nPanel 3 — Why did a free ticket cost £200? Alex gave up £200 he would otherwise have earned.",
+          "scene": "Sunday · The answer",
+          "context": "Sam explains the difference between the price of the ticket and what Alex gave up."
+        }
       ],
       "prediction": "Why did a free ticket really cost Alex £200? Can you name the economic concept?",
       "summary": "Opportunity cost is the value of the next-best alternative forgone when a choice is made. Alex's next-best option was his £200 work shift. The money price of the ticket was £0, but choosing the concert meant giving up £200 in earnings. That does not mean Alex made a bad choice: he may value the concert more than those earnings.",
-      "takeaway":"The ticket was free. The choice wasn’t.",
-      "vocabulary":[
-        {"term":"Opportunity cost","definition":"The value of the next-best alternative forgone when a choice is made.","example":"Alex gives up the £200 he would have earned."},
-        {"term":"Forgone","definition":"Given up or sacrificed.","example":"Alex’s earnings of £200 are forgone."},
-        {"term":"Next-best alternative","definition":"The option you would have chosen if your preferred option were not available.","example":"Working the evening shift, not every other possible activity."},
-        {"term":"Money price","definition":"The amount of money paid to buy something.","example":"The concert ticket’s money price is £0."},
-        {"term":"Trade-off","definition":"Giving up something in order to obtain something else.","example":"Alex gains a memorable concert evening but sacrifices an evening’s wages."},
-        {"term":"Earnings","definition":"Income received in return for work.","example":"The offered shift would have earned Alex £200."}
+      "takeaway": "The ticket was free. The choice wasn’t.",
+      "vocabulary": [
+        {
+          "term": "Opportunity cost",
+          "definition": "The value of the next-best alternative forgone when a choice is made.",
+          "example": "Alex gives up the £200 he would have earned."
+        },
+        {
+          "term": "Forgone",
+          "definition": "Given up or sacrificed.",
+          "example": "Alex’s earnings of £200 are forgone."
+        },
+        {
+          "term": "Next-best alternative",
+          "definition": "The option you would have chosen if your preferred option were not available.",
+          "example": "Working the evening shift, not every other possible activity."
+        },
+        {
+          "term": "Money price",
+          "definition": "The amount of money paid to buy something.",
+          "example": "The concert ticket’s money price is £0."
+        },
+        {
+          "term": "Trade-off",
+          "definition": "Giving up something in order to obtain something else.",
+          "example": "Alex gains a memorable concert evening but sacrifices an evening’s wages."
+        },
+        {
+          "term": "Earnings",
+          "definition": "Income received in return for work.",
+          "example": "The offered shift would have earned Alex £200."
+        }
       ],
-      "questions":[
-        {"question":"What was Alex’s opportunity cost of attending the concert?","options":["£0, because the ticket was free","£200 in earnings he would have received","The cost of every possible alternative"],"correct":1,"feedback":["The money price was zero, but the next-best alternative had value.","Correct. The shift was his next-best option, worth £200 to him.","Only the next-best alternative counts, not all alternatives added together."]},
-        {"question":"Suppose he would have spent the evening reading at home instead. What would he give up by going to the concert?","options":["The value of reading at home","£200 automatically","Nothing, because reading is free"],"correct":0,"feedback":["Correct. Opportunity cost depends on the best alternative he would actually have chosen.","The £200 only counts if he would otherwise have worked.","An activity can have value even if no money changes hands."]},
-        {"question":"Does having an opportunity cost of £200 necessarily mean Alex made a bad decision?","options":["Yes, any opportunity cost means the choice was wrong","No, he might value the concert more than the earnings","Yes, because saving is always more important"],"correct":1,"feedback":["Every choice can have an opportunity cost; this does not make every choice wrong.","Correct. Comparing the value of alternatives helps Alex decide what is best for him.","Different people value the same options differently."]}
+      "questions": [
+        {
+          "question": "What was Alex’s opportunity cost of attending the concert?",
+          "options": [
+            "£0, because the ticket was free",
+            "£200 in earnings he would have received",
+            "The cost of every possible alternative"
+          ],
+          "correct": 1,
+          "feedback": [
+            "The money price was zero, but the next-best alternative had value.",
+            "Correct. The shift was his next-best option, worth £200 to him.",
+            "Only the next-best alternative counts, not all alternatives added together."
+          ]
+        },
+        {
+          "question": "Suppose he would have spent the evening reading at home instead. What would he give up by going to the concert?",
+          "options": [
+            "The value of reading at home",
+            "£200 automatically",
+            "Nothing, because reading is free"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Opportunity cost depends on the best alternative he would actually have chosen.",
+            "The £200 only counts if he would otherwise have worked.",
+            "An activity can have value even if no money changes hands."
+          ]
+        },
+        {
+          "question": "Does having an opportunity cost of £200 necessarily mean Alex made a bad decision?",
+          "options": [
+            "Yes, any opportunity cost means the choice was wrong",
+            "No, he might value the concert more than the earnings",
+            "Yes, because saving is always more important"
+          ],
+          "correct": 1,
+          "feedback": [
+            "Every choice can have an opportunity cost; this does not make every choice wrong.",
+            "Correct. Comparing the value of alternatives helps Alex decide what is best for him.",
+            "Different people value the same options differently."
+          ]
+        }
       ],
-      "discussion":"Think of a recent decision that cost you no money. What was your next-best alternative, and what did you sacrifice? Would you make the same choice again?",
-      "original":"../?bite=as-1-1-3"
+      "discussion": "Think of a recent decision that cost you no money. What was your next-best alternative, and what did you sacrifice? Would you make the same choice again?",
+      "original": "../?bite=as-1-1-3",
+      "characters": [
+        {
+          "name": "Alex",
+          "role": "Teenager saving for a bike",
+          "appearance": "yellow hoodie"
+        },
+        {
+          "name": "Sam",
+          "role": "Alex’s older sister",
+          "appearance": "glasses and navy jacket"
+        }
+      ]
     }
   ]
 }
