@@ -10,7 +10,7 @@ for(const s of d.stories){
  assert(s.qualifications.length);assert(s.characters.length>=2);
  for(const p of s.pages){
   assert(p.scene&&p.context&&p.transcript.includes('Panel 1')&&p.transcript.length>80);
-  if(p.panels){assert.equal(p.panels.length,2);for(const a of p.panels){asset(a.image);assert(a.alt&&a.caption&&a.dialogue.length);assert(a.artIndex>=0&&a.artIndex<a.columns*a.rows);for(const l of a.dialogue)assert(l.speaker&&l.text)}}
+  if(p.panels){assert.equal(p.panels.length,2);for(const a of p.panels){asset(a.image);assert(a.alt&&a.caption&&a.dialogue.length);assert(a.artIndex>=0&&a.artIndex<a.columns*a.rows);for(const l of a.dialogue){assert(l.speaker&&l.text);assert(Number.isFinite(l.anchor)&&l.anchor>=0&&l.anchor<=100)}}}
   else asset(p.image);
  }
 }
@@ -24,7 +24,7 @@ async function test(s){
  assert.equal(run('steps(active).length'),6);
  for(let n=1;n<=5;n++){
   assert(html().includes('Slide '+n+' / 6'));assert(!html().includes('Vocabulary in context'));assert(html().includes('scene-context'));assert(html().includes('character-key'));
-  const p=s.pages[n-1];if(p.panels){assert.equal((html().match(/class="story-panel"/g)||[]).length,2);assert(html().includes(p.panels[0].image));assert(html().includes('class="dialogue"'))}else assert(html().includes(p.image));run('move(1)');
+  const p=s.pages[n-1];if(p.panels){assert.equal((html().match(/class="story-panel"/g)||[]).length,2);assert(html().includes(p.panels[0].image));assert(html().includes('class="dialogue"'));assert.equal((html().match(/class="speech-balloon"/g)||[]).length,p.panels.reduce((n,a)=>n+a.dialogue.length,0));assert(html().includes('speech-before'));assert(html().includes('speech-after'))}else assert(html().includes(p.image));run('move(1)');
  }
  assert(html().includes('Vocabulary in context'));assert(html().includes('Slide 6 / 6'));assert.equal((html().match(/class="word"/g)||[]).length,6);assert.equal((html().match(/class="vocab-art"/g)||[]).length,6);assert(html().includes(s.vocabularyArt.image));assert(html().includes('Read again'));
  const end=html();run('move(1)');assert.equal(html(),end);run('move(-1)');assert(html().includes('Slide 5 / 6'));run('move(1)');node('next').onclick();assert(html().includes('Slide 1 / 6'));
@@ -33,3 +33,4 @@ async function test(s){
  run("subject='economics';qualification='IGCSE';library()");assert(html().includes('The £200 Free Ticket'));assert(!html().includes('The £2 breakfast that sold for £6'));
 }
 (async()=>{for(const s of d.stories)await test(s);console.log('PASS: '+d.stories.length+' complete comics, correct five-page order, labelled panels, six illustrated terms, only vocabulary at end, restart, filtering and 523-item production queue')})().catch(e=>{console.error(e);process.exit(1)});
+

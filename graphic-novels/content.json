@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -220,11 +220,13 @@
               "dialogue": [
                 {
                   "speaker": "Daniel",
-                  "text": "Take a look! We could spend the day anywhere."
+                  "text": "Take a look! We could spend the day anywhere.",
+                  "anchor": 53
                 },
                 {
                   "speaker": "Nia",
-                  "text": "Anywhere? What are the choices?"
+                  "text": "Anywhere? What are the choices?",
+                  "anchor": 88
                 }
               ]
             },
@@ -238,11 +240,13 @@
               "dialogue": [
                 {
                   "speaker": "Nia",
-                  "text": "A beach house, a ski chalet and your football club?"
+                  "text": "A beach house, a ski chalet and your football club?",
+                  "anchor": 45
                 },
                 {
                   "speaker": "Daniel",
-                  "text": "Exactly. I thought we could do all three."
+                  "text": "Exactly. I thought we could do all three.",
+                  "anchor": 17
                 }
               ]
             }
@@ -263,11 +267,13 @@
               "dialogue": [
                 {
                   "speaker": "Daniel",
-                  "text": "Lunch by the sea. Then we could visit our chalet."
+                  "text": "Lunch by the sea. Then we could visit our chalet.",
+                  "anchor": 43
                 },
                 {
                   "speaker": "Nia",
-                  "text": "And the match?"
+                  "text": "And the match?",
+                  "anchor": 82
                 }
               ]
             },
@@ -281,11 +287,13 @@
               "dialogue": [
                 {
                   "speaker": "Daniel",
-                  "text": "We’ll watch the team play too. I’ll make it happen."
+                  "text": "We’ll watch the team play too. I’ll make it happen.",
+                  "anchor": 39
                 },
                 {
                   "speaker": "Nia",
-                  "text": "Sounds brilliant. But when do they all start?"
+                  "text": "Sounds brilliant. But when do they all start?",
+                  "anchor": 83
                 }
               ]
             }
@@ -306,11 +314,13 @@
               "dialogue": [
                 {
                   "speaker": "Nia",
-                  "text": "Lunch, the ski event and kick-off are all at twelve!"
+                  "text": "Lunch, the ski event and kick-off are all at twelve!",
+                  "anchor": 40
                 },
                 {
                   "speaker": "Daniel",
-                  "text": "Then I’ll get the helicopter ready."
+                  "text": "Then I’ll get the helicopter ready.",
+                  "anchor": 16
                 }
               ]
             },
@@ -324,11 +334,13 @@
               "dialogue": [
                 {
                   "speaker": "Daniel",
-                  "text": "Omar, arrange the quickest route between all three."
+                  "text": "Omar, arrange the quickest route between all three.",
+                  "anchor": 39
                 },
                 {
                   "speaker": "Omar",
-                  "text": "I can speed up the journey. I can’t make noon last longer."
+                  "text": "I can speed up the journey. I can’t make noon last longer.",
+                  "anchor": 87
                 }
               ]
             }
@@ -349,11 +361,13 @@
               "dialogue": [
                 {
                   "speaker": "Omar",
-                  "text": "Even if we could travel instantly, you’d still only be in one place at a time."
+                  "text": "Even if we could travel instantly, you’d still only be in one place at a time.",
+                  "anchor": 25
                 },
                 {
                   "speaker": "Daniel",
-                  "text": "Could we move the match?"
+                  "text": "Could we move the match?",
+                  "anchor": 76
                 }
               ]
             },
@@ -367,11 +381,13 @@
               "dialogue": [
                 {
                   "speaker": "Nia",
-                  "text": "You’re not asking thousands of fans to change their plans!"
+                  "text": "You’re not asking thousands of fans to change their plans!",
+                  "anchor": 45
                 },
                 {
                   "speaker": "Daniel",
-                  "text": "You’re right. We have to choose."
+                  "text": "You’re right. We have to choose.",
+                  "anchor": 15
                 }
               ]
             }
@@ -392,11 +408,13 @@
               "dialogue": [
                 {
                   "speaker": "Daniel",
-                  "text": "I’m glad we chose this."
+                  "text": "I’m glad we chose this.",
+                  "anchor": 38
                 },
                 {
                   "speaker": "Nia",
-                  "text": "Me too. But the other two events have already finished."
+                  "text": "Me too. But the other two events have already finished.",
+                  "anchor": 75
                 }
               ]
             },
@@ -410,11 +428,13 @@
               "dialogue": [
                 {
                   "speaker": "Nia",
-                  "text": "That’s scarcity, Dad. Our wants exceed the resources we have available."
+                  "text": "That’s scarcity, Dad. Our wants exceed the resources we have available.",
+                  "anchor": 29
                 },
                 {
                   "speaker": "Daniel",
-                  "text": "So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose."
+                  "text": "So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose.",
+                  "anchor": 69
                 }
               ]
             }
@@ -525,11 +545,13 @@
               "dialogue": [
                 {
                   "speaker": "Rafi",
-                  "text": "How much do the ingredients for one smoothie cost?"
+                  "text": "How much do the ingredients for one smoothie cost?",
+                  "anchor": 26
                 },
                 {
                   "speaker": "Maya",
-                  "text": "The banana, milk and cup together cost £2."
+                  "text": "The banana, milk and cup together cost £2.",
+                  "anchor": 77
                 }
               ]
             },
@@ -543,11 +565,13 @@
               "dialogue": [
                 {
                   "speaker": "Maya",
-                  "text": "And we sell the smoothie for £6."
+                  "text": "And we sell the smoothie for £6.",
+                  "anchor": 79
                 },
                 {
                   "speaker": "Rafi",
-                  "text": "Six pounds?! Who would pay that for two pounds of ingredients?"
+                  "text": "Six pounds?! Who would pay that for two pounds of ingredients?",
+                  "anchor": 23
                 }
               ]
             }
@@ -568,11 +592,13 @@
               "dialogue": [
                 {
                   "speaker": "Maya",
-                  "text": "We don’t just sell a banana. We make something people want to drink."
+                  "text": "We don’t just sell a banana. We make something people want to drink.",
+                  "anchor": 64
                 },
                 {
                   "speaker": "Rafi",
-                  "text": "But it’s still the same fruit!"
+                  "text": "But it’s still the same fruit!",
+                  "anchor": 24
                 }
               ]
             },
@@ -586,11 +612,13 @@
               "dialogue": [
                 {
                   "speaker": "Maya",
-                  "text": "We combine it with milk, prepare it and serve it in a cup."
+                  "text": "We combine it with milk, prepare it and serve it in a cup.",
+                  "anchor": 76
                 },
                 {
                   "speaker": "Rafi",
-                  "text": "So it’s ready to drink straight away."
+                  "text": "So it’s ready to drink straight away.",
+                  "anchor": 25
                 }
               ]
             }
@@ -611,11 +639,13 @@
               "dialogue": [
                 {
                   "speaker": "Commuter",
-                  "text": "One banana smoothie, please. My train leaves in five minutes!"
+                  "text": "One banana smoothie, please. My train leaves in five minutes!",
+                  "anchor": 50
                 },
                 {
                   "speaker": "Rafi (off-panel)",
-                  "text": "That will be £6."
+                  "text": "That will be £6.",
+                  "anchor": 95
                 }
               ]
             },
@@ -629,11 +659,13 @@
               "dialogue": [
                 {
                   "speaker": "Commuter",
-                  "text": "Lovely. Breakfast sorted!"
+                  "text": "Lovely. Breakfast sorted!",
+                  "anchor": 80
                 },
                 {
                   "speaker": "Rafi",
-                  "text": "Now I get it. They pay for convenience as well as the ingredients."
+                  "text": "Now I get it. They pay for convenience as well as the ingredients.",
+                  "anchor": 14
                 }
               ]
             }
@@ -654,11 +686,13 @@
               "dialogue": [
                 {
                   "speaker": "Rafi",
-                  "text": "£6 minus £2 is £4. So we make £4 profit on each one?"
+                  "text": "£6 minus £2 is £4. So we make £4 profit on each one?",
+                  "anchor": 29
                 },
                 {
                   "speaker": "Maya",
-                  "text": "Not quite. That’s the value we’ve added."
+                  "text": "Not quite. That’s the value we’ve added.",
+                  "anchor": 73
                 }
               ]
             },
@@ -672,11 +706,13 @@
               "dialogue": [
                 {
                   "speaker": "Maya",
-                  "text": "We still pay wages and other costs. Let’s say those total another £1.50 per smoothie."
+                  "text": "We still pay wages and other costs. Let’s say those total another £1.50 per smoothie.",
+                  "anchor": 19
                 },
                 {
                   "speaker": "Rafi",
-                  "text": "So we don’t get to keep all four pounds."
+                  "text": "So we don’t get to keep all four pounds.",
+                  "anchor": 38
                 }
               ]
             }
@@ -697,11 +733,13 @@
               "dialogue": [
                 {
                   "speaker": "Rafi",
-                  "text": "£6 selling price minus £2 materials is £4 added value."
+                  "text": "£6 selling price minus £2 materials is £4 added value.",
+                  "anchor": 28
                 },
                 {
                   "speaker": "Maya",
-                  "text": "Exactly. Then subtract the £1.50 other costs."
+                  "text": "Exactly. Then subtract the £1.50 other costs.",
+                  "anchor": 77
                 }
               ]
             },
@@ -715,11 +753,13 @@
               "dialogue": [
                 {
                   "speaker": "Rafi",
-                  "text": "That leaves £2.50 profit, in our simplified example."
+                  "text": "That leaves £2.50 profit, in our simplified example.",
+                  "anchor": 28
                 },
                 {
                   "speaker": "Maya",
-                  "text": "That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit."
+                  "text": "That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit.",
+                  "anchor": 73
                 }
               ]
             }

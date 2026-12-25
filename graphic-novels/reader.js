@@ -15,8 +15,22 @@ function cover(s){
  const p=s.pages[0],a=p.panels?.[0];
  return a?'<div class="tile-visual">'+atlasArt(a.image,a.columns,a.rows,a.artIndex,a.alt,'atlas-art tile-art')+'</div>':'<img src="'+esc(p.image)+'" alt="Opening comic page">';
 }
+function speechBalloon(line,index,count){ 
+ const anchor=Number.isFinite(line.anchor)?Math.max(13,Math.min(87,line.anchor)):50;
+ // Use the same warm paper and oval, black-inked balloons as the original comic.
+ // Above-picture and below-picture balloons keep the first line first, even when
+ // the first speaker stands on the right. Names are always part of the dialogue.
+ const inset=(1-Math.sqrt(1-Math.pow((anchor-50)/47,2)))*46;
+ return '<div class="dialogue" style="--anchor:'+anchor+'%;--tail-inset:'+inset.toFixed(1)+'%"><div class="speech-balloon"><p><strong>'+esc(line.speaker.toUpperCase())+':</strong> '+esc(line.text)+'</p></div><span class="speech-tail" aria-hidden="true"></span></div>';
+}
 function comicPanels(p){
- return '<div class="comic-panels">'+p.panels.map((a,i)=>'<article class="story-panel"><div class="panel-caption"><strong>'+(i+1)+'.</strong> '+esc(a.caption)+'</div>'+atlasArt(a.image,a.columns,a.rows,a.artIndex,a.alt,'atlas-art story-art')+'<div class="panel-dialogue">'+a.dialogue.map(l=>'<div class="dialogue"><strong>'+esc(l.speaker)+'</strong><p>'+esc(l.text)+'</p></div>').join('')+'</div></article>').join('')+'</div>';
+ return '<div class="comic-panels">'+p.panels.map((a,i)=>{
+  const first=a.dialogue.slice(0,1),replies=a.dialogue.slice(1);
+  return '<article class="story-panel"><div class="panel-caption"><strong>'+(i+1)+'</strong><span>'+esc(a.caption)+'</span></div>'+
+  '<div class="speech-strip speech-before">'+first.map(speechBalloon).join('')+'</div>'+
+  atlasArt(a.image,a.columns,a.rows,a.artIndex,a.alt,'atlas-art story-art')+
+  '<div class="speech-strip speech-after">'+replies.map(speechBalloon).join('')+'</div></article>';
+ }).join('')+'</div>';
 }
 function library(){
  active=null;
@@ -58,6 +72,7 @@ function render(scroll=false){
 function move(delta){if(!active)return;const target=step+delta;if(target<0||target>=steps(active).length)return;step=target;render(true)}
 document.addEventListener('keydown',e=>{if(!active||['INPUT','SELECT','TEXTAREA','BUTTON','SUMMARY'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();move(1)}else if(e.key==='ArrowLeft'){e.preventDefault();move(-1)}});
 async function boot(){
- try{const r=await fetch('content.json?v=4',{cache:'no-cache'});if(!r.ok)throw Error('Content unavailable');const d=await r.json();catalog=d.stories;const id=params.get('bite'),unit=params.get('unit');const [board,code]=(unit||'').split(':');active=catalog.find(s=>s.id===id)||(!id&&unit?catalog.find(s=>(subject==='all'||s.subject===subject)&&s.qualifications.some(q=>q.code===code&&(q.course===board||board==='CIE'&&['AS','A2'].includes(q.course)||board==='IB'&&q.course.startsWith('IB ')))):null);if(active){document.title=active.title+' | Bounomics Bites Comics';render()}else{library();if(id||unit)app.insertAdjacentHTML('afterbegin','<p class="error">This comic is not yet available. Choose an illustrated comic below.</p>')}}catch(e){app.innerHTML='<p class="error">Unable to load comics. Please reload the page.</p>';console.error(e)}
+ try{const r=await fetch('content.json?v=5',{cache:'no-cache'});if(!r.ok)throw Error('Content unavailable');const d=await r.json();catalog=d.stories;const id=params.get('bite'),unit=params.get('unit');const [board,code]=(unit||'').split(':');active=catalog.find(s=>s.id===id)||(!id&&unit?catalog.find(s=>(subject==='all'||s.subject===subject)&&s.qualifications.some(q=>q.code===code&&(q.course===board||board==='CIE'&&['AS','A2'].includes(q.course)||board==='IB'&&q.course.startsWith('IB ')))):null);if(active){document.title=active.title+' | Bounomics Bites Comics';render()}else{library();if(id||unit)app.insertAdjacentHTML('afterbegin','<p class="error">This comic is not yet available. Choose an illustrated comic below.</p>')}}catch(e){app.innerHTML='<p class="error">Unable to load comics. Please reload the page.</p>';console.error(e)}
 }
 boot();
+
