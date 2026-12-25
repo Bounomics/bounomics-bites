@@ -14,12 +14,12 @@ for(const s of d.stories){
   else asset(p.image);
  }
 }
-class Node{constructor(){this.innerHTML='';this.dataset={};this.value='';this.classList={add:()=>{},remove:()=>{}};this.style={};this.parentElement=this}querySelectorAll(){return []}setAttribute(){}addEventListener(){}focus(){}insertAdjacentHTML(pos,value){this.innerHTML=value+this.innerHTML}}
+class Node{constructor(){this.innerHTML='';this.dataset={};this.value='';this.classList={add:()=>{}}}querySelectorAll(){return []}addEventListener(){}focus(){}insertAdjacentHTML(pos,value){this.innerHTML=value+this.innerHTML}}
 async function test(s){
  const nodes=new Map();const node=id=>{if(!nodes.has(id))nodes.set(id,new Node);return nodes.get(id)};
  const loc={search:'?bite='+s.id+'&embed=1',href:'https://example.com/graphic-novels/?bite='+s.id+'&embed=1'};
- const context=vm.createContext({console,URLSearchParams,URL,location:loc,document:{getElementById:node,querySelectorAll:()=>[],querySelector:()=>null,body:node('body'),addEventListener(){},activeElement:null},window:{scrollTo(){},setTimeout,clearTimeout},Image:class{},fetch:async()=>({ok:true,json:async()=>d})});
- vm.runInContext(fs.readFileSync('narration.js','utf8'),context);vm.runInContext(fs.readFileSync('reader.js','utf8'),context);await new Promise(r=>setImmediate(r));
+ const context=vm.createContext({console,URLSearchParams,URL,location:loc,document:{getElementById:node,body:node('body'),addEventListener(){},activeElement:null},window:{scrollTo(){}},Image:class{},fetch:async()=>({ok:true,json:async()=>d})});
+ vm.runInContext(fs.readFileSync('reader.js','utf8'),context);await new Promise(r=>setImmediate(r));
  const html=()=>node('app').innerHTML,run=code=>vm.runInContext(code,context);
  assert.equal(run('steps(active).length'),6);
  for(let n=1;n<=5;n++){
