@@ -10,6 +10,7 @@ for(const s of d.stories){
  assert(s.qualifications.length);assert(s.characters.length>=2);
  for(const p of s.pages){
   assert(p.scene&&p.context&&p.transcript.includes('Panel 1')&&p.transcript.length>80);
+  assert(p.image && !p.panels, 'All published story pages must use fully illustrated comic art');
   if(p.panels){assert.equal(p.panels.length,2);for(const a of p.panels){asset(a.image);assert(a.alt&&a.caption&&a.dialogue.length);assert(a.artIndex>=0&&a.artIndex<a.columns*a.rows);for(const l of a.dialogue){assert(l.speaker&&l.text);assert(Number.isFinite(l.anchor)&&l.anchor>=0&&l.anchor<=100)}}}
   else asset(p.image);
  }

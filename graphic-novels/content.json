@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -539,7 +539,9 @@
         {
           "scene": "Morning · The family café",
           "context": "Rafi is helping his older sister Maya prepare for the breakfast rush.",
-          "panels": [
+          "transcript": "Panel 1 — Rafi unpacks a box of bananas.\nRAFI: How much do the ingredients for one smoothie cost?\n\nPanel 2\nMAYA: The banana, milk and cup together cost £2.\n\nPanel 3 — Maya holds up the completed smoothie.\nMAYA: And we sell the smoothie for £6.\nRAFI: Six pounds?! Who would pay that for two pounds of ingredients?",
+          "image": "art/value-comic-01.webp",
+          "sourcePanels": [
             {
               "artIndex": 0,
               "image": "art/value-a.webp",
@@ -580,13 +582,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Rafi unpacks a box of bananas.\nRAFI: How much do the ingredients for one smoothie cost?\nMAYA: The banana, milk and cup together cost £2.\n\nPanel 2 — Maya holds up the completed smoothie.\nMAYA: And we sell the smoothie for £6.\nRAFI: Six pounds?! Who would pay that for two pounds of ingredients?"
+          ]
         },
         {
           "scene": "Morning · What the customer buys",
           "context": "Maya shows Rafi the work involved in preparing a smoothie.",
-          "panels": [
+          "transcript": "Panel 1 — Maya points to the blender, ingredients and cups.\nMAYA: We don’t just sell a banana. We make something people want to drink.\n\nPanel 2\nRAFI: But it’s still the same fruit!\n\nPanel 3 — Maya blends the ingredients.\nMAYA: We combine it with milk, prepare it and serve it in a cup.\nRAFI: So it’s ready to drink straight away.",
+          "image": "art/value-comic-02.webp",
+          "sourcePanels": [
             {
               "artIndex": 2,
               "image": "art/value-a.webp",
@@ -627,13 +630,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Maya points to the blender, ingredients and cups.\nMAYA: We don’t just sell a banana. We make something people want to drink.\nRAFI: But it’s still the same fruit!\n\nPanel 2 — Maya blends the ingredients.\nMAYA: We combine it with milk, prepare it and serve it in a cup.\nRAFI: So it’s ready to drink straight away."
+          ]
         },
         {
           "scene": "Morning rush · A customer arrives",
           "context": "A commuter has only a few minutes before the train leaves.",
-          "panels": [
+          "transcript": "Panel 1 — A commuter hurries in and calls towards the counter.\nCOMMUTER: One banana smoothie, please. My train leaves in five minutes!\n\nPanel 2\nRAFI (OFF-PANEL): That will be £6.\n\nPanel 3 — The commuter takes the prepared smoothie.\nCOMMUTER: Lovely. Breakfast sorted!\nRAFI: Now I get it. They pay for convenience as well as the ingredients.",
+          "image": "art/value-comic-03.webp",
+          "sourcePanels": [
             {
               "artIndex": 4,
               "image": "art/value-a.webp",
@@ -674,13 +678,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — A commuter hurries in and calls towards the counter.\nCOMMUTER: One banana smoothie, please. My train leaves in five minutes!\nRAFI (OFF-PANEL): That will be £6.\n\nPanel 2 — The commuter takes the prepared smoothie.\nCOMMUTER: Lovely. Breakfast sorted!\nRAFI: Now I get it. They pay for convenience as well as the ingredients."
+          ]
         },
         {
           "scene": "After the rush · Counting the money",
           "context": "Rafi has spotted the £4 difference between the selling price and the cost of bought-in materials.",
-          "panels": [
+          "transcript": "Panel 1 — Maya and Rafi look at a simple cost ledger.\nRAFI: £6 minus £2 is £4. So we make £4 profit on each one?\n\nPanel 2\nMAYA: Not quite. That’s the value we’ve added.\n\nPanel 3 — Maya points to the wages and other costs.\nMAYA: We still pay wages and other costs. Let’s say those total another £1.50 per smoothie.\nRAFI: So we don’t get to keep all four pounds.",
+          "image": "art/value-comic-04.webp",
+          "sourcePanels": [
             {
               "artIndex": 0,
               "image": "art/value-b.webp",
@@ -721,13 +726,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Maya and Rafi look at a simple cost ledger.\nRAFI: £6 minus £2 is £4. So we make £4 profit on each one?\nMAYA: Not quite. That’s the value we’ve added.\n\nPanel 2 — Maya points to the wages and other costs.\nMAYA: We still pay wages and other costs. Let’s say those total another £1.50 per smoothie.\nRAFI: So we don’t get to keep all four pounds."
+          ]
         },
         {
           "scene": "Closing time · The answer",
           "context": "They calculate the difference and what the café actually keeps.",
-          "panels": [
+          "transcript": "Panel 1 — Rafi uses the calculator.\nRAFI: £6 selling price minus £2 materials is £4 added value.\n\nPanel 2\nMAYA: Exactly. Then subtract the £1.50 other costs.\n\nPanel 3 — Rafi smiles as he locks up with Maya.\nRAFI: That leaves £2.50 profit, in our simplified example.\nMAYA: That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit.",
+          "image": "art/value-comic-05.webp",
+          "sourcePanels": [
             {
               "artIndex": 2,
               "image": "art/value-b.webp",
@@ -768,8 +774,7 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Rafi uses the calculator.\nRAFI: £6 selling price minus £2 materials is £4 added value.\nMAYA: Exactly. Then subtract the £1.50 other costs.\n\nPanel 2 — Rafi smiles as he locks up with Maya.\nRAFI: That leaves £2.50 profit, in our simplified example.\nMAYA: That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit."
+          ]
         }
       ],
       "vocabulary": [
