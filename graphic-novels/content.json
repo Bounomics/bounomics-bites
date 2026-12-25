@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -149,12 +149,20 @@
         {
           "name": "Alex",
           "role": "Teenager saving for a bike",
-          "appearance": "yellow hoodie"
+          "appearance": "yellow hoodie",
+          "voice": {
+            "gender": "male",
+            "pitch": 1.09
+          }
         },
         {
           "name": "Sam",
           "role": "Alex’s older sister",
-          "appearance": "glasses and navy jacket"
+          "appearance": "glasses and navy jacket",
+          "voice": {
+            "gender": "female",
+            "pitch": 1.2
+          }
         }
       ],
       "vocabularyArt": {
@@ -192,17 +200,29 @@
         {
           "name": "Daniel",
           "role": "Nia’s billionaire father",
-          "appearance": "silver hair, navy blazer"
+          "appearance": "silver hair, navy blazer",
+          "voice": {
+            "gender": "male",
+            "pitch": 0.83
+          }
         },
         {
           "name": "Nia",
           "role": "Daniel’s teenage daughter",
-          "appearance": "yellow hoodie, curly hair"
+          "appearance": "yellow hoodie, curly hair",
+          "voice": {
+            "gender": "female",
+            "pitch": 1.2
+          }
         },
         {
           "name": "Omar",
           "role": "Daniel’s assistant",
-          "appearance": "round glasses, charcoal jacket"
+          "appearance": "round glasses, charcoal jacket",
+          "voice": {
+            "gender": "male",
+            "pitch": 0.96
+          }
         }
       ],
       "pages": [
@@ -497,17 +517,29 @@
         {
           "name": "Maya",
           "role": "Café owner and Rafi’s older sister",
-          "appearance": "green apron, black braid"
+          "appearance": "green apron, black braid",
+          "voice": {
+            "gender": "female",
+            "pitch": 1.13
+          }
         },
         {
           "name": "Rafi",
           "role": "Maya’s younger brother",
-          "appearance": "orange sweatshirt"
+          "appearance": "orange sweatshirt",
+          "voice": {
+            "gender": "male",
+            "pitch": 1.08
+          }
         },
         {
           "name": "Commuter",
           "role": "Customer rushing to catch a train",
-          "appearance": "navy suit, shoulder bag"
+          "appearance": "navy suit, shoulder bag",
+          "voice": {
+            "gender": "male",
+            "pitch": 0.87
+          }
         }
       ],
       "pages": [
