@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -31,7 +31,33 @@
           "image": "art/ticket-clear-01.webp",
           "transcript": "Panel 1 — Saturday morning. Alex wins a concert ticket.\nALEX: I won a ticket to tonight’s concert!\n\nPanel 2 — His older sister, Sam, notices.\nSAM: Aren’t you working tonight?\n\nPanel 3 — ALEX: It’s free! I have to go.\nSAM: Well, what about your shift?",
           "scene": "Saturday morning · At home",
-          "context": "Alex has just won a free concert ticket. His older sister, Sam, is with him."
+          "context": "Alex has just won a free concert ticket. His older sister, Sam, is with him.",
+          "recordings": {
+            "t1": {
+              "text": "I won a ticket to tonight’s concert!",
+              "src": "recordings/as-1-1-3/slide1-t1.mp3"
+            },
+            "t4": {
+              "text": "It’s free! I have to go.",
+              "src": "recordings/as-1-1-3/slide1-t4.mp3"
+            },
+            "t3": {
+              "text": "Aren’t you working tonight?",
+              "src": "recordings/as-1-1-3/slide1-t3.mp3"
+            },
+            "t5": {
+              "text": "Well, what about your shift?",
+              "src": "recordings/as-1-1-3/slide1-t5.mp3"
+            },
+            "t0": {
+              "text": "Saturday morning. Alex wins a concert ticket.",
+              "src": "recordings/as-1-1-3/slide1-t0.mp3"
+            },
+            "t2": {
+              "text": "His older sister, Sam, notices.",
+              "src": "recordings/as-1-1-3/slide1-t2.mp3"
+            }
+          }
         },
         {
           "image": "art/ticket-clear-02.webp",
@@ -267,7 +293,33 @@
               ]
             }
           ],
-          "transcript": "Panel 1 — Three invitations land on the breakfast table.\nDANIEL: Take a look! We could spend the day anywhere.\nNIA: Anywhere? What are the choices?\n\nPanel 2 — Nia studies the invitations.\nNIA: A beach house, a ski chalet and your football club?\nDANIEL: Exactly. I thought we could do all three."
+          "transcript": "Panel 1 — Three invitations land on the breakfast table.\nDANIEL: Take a look! We could spend the day anywhere.\nNIA: Anywhere? What are the choices?\n\nPanel 2 — Nia studies the invitations.\nNIA: A beach house, a ski chalet and your football club?\nDANIEL: Exactly. I thought we could do all three.",
+          "recordings": {
+            "p0d1": {
+              "text": "Anywhere? What are the choices?",
+              "src": "recordings/as-1-1-1/slide1-p0d1.mp3"
+            },
+            "p1d0": {
+              "text": "A beach house, a ski chalet and your football club?",
+              "src": "recordings/as-1-1-1/slide1-p1d0.mp3"
+            },
+            "p0c": {
+              "text": "Three invitations land on the breakfast table.",
+              "src": "recordings/as-1-1-1/slide1-p0c.mp3"
+            },
+            "p1c": {
+              "text": "Nia studies the invitations.",
+              "src": "recordings/as-1-1-1/slide1-p1c.mp3"
+            },
+            "p0d0": {
+              "text": "Take a look! We could spend the day anywhere.",
+              "src": "recordings/as-1-1-1/slide1-p0d0.mp3"
+            },
+            "p1d1": {
+              "text": "Exactly. I thought we could do all three.",
+              "src": "recordings/as-1-1-1/slide1-p1d1.mp3"
+            }
+          }
         },
         {
           "scene": "Saturday morning · The perfect plan",
@@ -584,7 +636,33 @@
               ]
             }
           ],
-          "transcript": "Panel 1 — Rafi unpacks a box of bananas.\nRAFI: How much do the ingredients for one smoothie cost?\nMAYA: The banana, milk and cup together cost £2.\n\nPanel 2 — Maya holds up the completed smoothie.\nMAYA: And we sell the smoothie for £6.\nRAFI: Six pounds?! Who would pay that for two pounds of ingredients?"
+          "transcript": "Panel 1 — Rafi unpacks a box of bananas.\nRAFI: How much do the ingredients for one smoothie cost?\nMAYA: The banana, milk and cup together cost £2.\n\nPanel 2 — Maya holds up the completed smoothie.\nMAYA: And we sell the smoothie for £6.\nRAFI: Six pounds?! Who would pay that for two pounds of ingredients?",
+          "recordings": {
+            "p0d0": {
+              "text": "How much do the ingredients for one smoothie cost?",
+              "src": "recordings/enterprise/slide1-p0d0.mp3"
+            },
+            "p1d1": {
+              "text": "Six pounds?! Who would pay that for two pounds of ingredients?",
+              "src": "recordings/enterprise/slide1-p1d1.mp3"
+            },
+            "p0d1": {
+              "text": "The banana, milk and cup together cost £2.",
+              "src": "recordings/enterprise/slide1-p0d1.mp3"
+            },
+            "p1d0": {
+              "text": "And we sell the smoothie for £6.",
+              "src": "recordings/enterprise/slide1-p1d0.mp3"
+            },
+            "p0c": {
+              "text": "Rafi unpacks a box of bananas.",
+              "src": "recordings/enterprise/slide1-p0c.mp3"
+            },
+            "p1c": {
+              "text": "Maya holds up the completed smoothie.",
+              "src": "recordings/enterprise/slide1-p1c.mp3"
+            }
+          }
         },
         {
           "scene": "Morning · What the customer buys",

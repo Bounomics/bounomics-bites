@@ -7,6 +7,8 @@ const base=process.env.TEST_URL||'http://127.0.0.1:8767/graphic-novels/';
   for(const story of data.stories){
    const context=await browser.newContext({viewport});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
    await page.addInitScript(()=>{
+    // Exercise the browser-voice fallback independently of pre-recorded narration.
+    Object.defineProperty(window,'Audio',{value:undefined});
     const voices=[{name:'UK Sonia Natural',lang:'en-GB',voiceURI:'sonia'},{name:'UK Ryan Natural',lang:'en-GB',voiceURI:'ryan'},{name:'UK Libby',lang:'en-GB',voiceURI:'libby'},{name:'UK George',lang:'en-GB',voiceURI:'george'}];
     let current=null;const log=[];const utterances=[];
     Object.defineProperty(window,'SpeechSynthesisUtterance',{value:class{constructor(text){this.text=text}}});

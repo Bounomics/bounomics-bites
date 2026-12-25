@@ -53,16 +53,17 @@
    this.api=options.api??root.speechSynthesis;this.Utterance=options.Utterance??root.SpeechSynthesisUtterance;
    this.setTimer=options.setTimer||root.setTimeout?.bind(root);this.clearTimer=options.clearTimer||root.clearTimeout?.bind(root);
    this.storage=options.storage;this.onUpdate=options.onUpdate||(()=>{});this.onHighlight=options.onHighlight||(()=>{});this.onAdvance=options.onAdvance||(()=>{});
-   this.prefs=preferences(this.storage);this.token=0;this.timer=null;this.watchdog=null;this.parts=[];this.index=0;this.state='idle';this.story=null;this.end=false;this.fallback=false;this.current=null;this.message='Ready to read or listen.';
+   this.prefs=preferences(this.storage);this.token=0;this.timer=null;this.watchdog=null;this.parts=[];this.index=0;this.state='idle';this.story=null;this.end=false;this.fallback=false;this.current=null;this.recording=null;this.message='Ready to read or listen.';
   }
   get playing(){return this.state==='playing'||this.state==='waiting'}
   update(){this.onUpdate(this)}
   cancel(){
    this.token++;if(this.timer!==null)this.clearTimer?.(this.timer);if(this.watchdog!==null)this.clearTimer?.(this.watchdog);this.timer=null;this.watchdog=null;this.current=null;
+   if(this.recording){try{this.recording.pause();this.recording.onended=null;this.recording.onerror=null}catch{}this.recording=null}
    try{this.api?.cancel()}catch{}
   }
   load(story,item,last=false,play=false){
-   this.cancel();this.story=story;this.parts=segments(story,item);this.index=0;this.end=last;this.state='idle';this.message='Press Start to listen or read along.';this.onHighlight(null);this.update();if(play&&(this.prefs.audio||this.prefs.autoplay))this.start(false)
+   this.cancel();this.story=story;this.parts=segments(story,item).map(part=>{const rec=item.p?.recordings?.[part.target];return rec?.text===part.text&&typeof rec.src==='string'?{...part,recording:rec.src}:part});this.index=0;this.end=last;this.state='idle';this.message='Press Start to listen or read along.';this.onHighlight(null);this.update();if(play&&(this.prefs.audio||this.prefs.autoplay))this.start(false)
   }
   stop(){this.cancel();this.state='idle';this.index=0;this.onHighlight(null);this.message='Ready to read or listen.';this.update()}
   save(){try{this.storage?.setItem(KEY,JSON.stringify(this.prefs))}catch{}}
@@ -87,7 +88,18 @@
    if(this.index>=this.parts.length){this.finish();return}
    this.state='playing';const segment=this.parts[this.index],token=++this.token;this.onHighlight(segment);
    const silent=()=>{if(token!==this.token)return;this.message=this.prefs.audio?'Speech unavailable; continuing with timed reading.':'Reading along silently.';this.update();this.timer=this.setTimer?.(()=>this.done(token),estimate(segment.text,this.prefs.rate))??null};
-   if(!this.prefs.audio||this.fallback||!this.api||!this.Utterance){silent();return}
+   if(!this.prefs.audio){silent();return}
+   if(segment.recording&&root.Audio&&!this.skipRecording){
+    try{
+     const a=this.media||(this.media=new root.Audio());a.src=segment.recording;this.recording=a;a.preload='auto';a.playbackRate=this.prefs.rate;
+     const fail=()=>{if(token!==this.token)return;this.cancel();this.skipRecording=true;this.speakCurrent();this.skipRecording=false};
+     a.onended=()=>this.done(token);a.onerror=fail;
+     this.message='AI voice recording · '+segment.label;this.update();
+     this.watchdog=this.setTimer?.(fail,Math.max(20000,estimate(segment.text,this.prefs.rate)*4))??null;
+     a.play().catch(fail);return
+    }catch{this.cancel();this.skipRecording=true;this.speakCurrent();this.skipRecording=false;return}
+   }
+   if(this.fallback||!this.api||!this.Utterance){silent();return}
    let u;try{
     const v=voicesFor(this.story,this.api).get(segment.speaker)||{pitch:1};u=new this.Utterance(segment.text.replace(/\s−\s/g,' minus '));this.current=u;u.lang=v.voice?.lang||'en-GB';if(v.voice)u.voice=v.voice;u.rate=this.prefs.rate;u.pitch=v.pitch;
     this.message='Reading aloud · '+segment.label;this.update();
@@ -102,7 +114,7 @@
   }
   done(token){
    if(token!==this.token||this.state!=='playing')return;
-   if(this.watchdog!==null)this.clearTimer?.(this.watchdog);this.watchdog=null;this.timer=null;this.current=null;this.index++;this.speakCurrent()
+   if(this.watchdog!==null)this.clearTimer?.(this.watchdog);this.watchdog=null;this.timer=null;this.current=null;if(this.recording){this.recording.onended=null;this.recording.onerror=null;this.recording=null}this.index++;this.speakCurrent()
   }
   finish(){
    this.cancel();this.index=this.parts.length;this.onHighlight(null);
