@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -162,6 +162,616 @@
         "columns": 3,
         "rows": 2
       }
+    },
+    {
+      "id": "as-1-1-1",
+      "title": "The one thing a billionaire couldn't buy",
+      "subject": "economics",
+      "description": "Daniel has enough money to buy a football club. But three invitations prove there's something even a billionaire can't buy.",
+      "minutes": 4,
+      "concept": "Scarcity",
+      "qualifications": [
+        {
+          "course": "IGCSE",
+          "code": "1.1.1"
+        },
+        {
+          "course": "AS",
+          "code": "1.1.1"
+        },
+        {
+          "course": "IB SL",
+          "code": "1.1.2"
+        },
+        {
+          "course": "IB HL",
+          "code": "1.1.2"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Daniel",
+          "role": "Nia’s billionaire father",
+          "appearance": "silver hair, navy blazer"
+        },
+        {
+          "name": "Nia",
+          "role": "Daniel’s teenage daughter",
+          "appearance": "yellow hoodie, curly hair"
+        },
+        {
+          "name": "Omar",
+          "role": "Daniel’s assistant",
+          "appearance": "round glasses, charcoal jacket"
+        }
+      ],
+      "pages": [
+        {
+          "scene": "Saturday morning · Three invitations",
+          "context": "Daniel is planning a special day with his daughter Nia.",
+          "panels": [
+            {
+              "artIndex": 0,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Three invitations land on the breakfast table.",
+              "alt": "Daniel smiling at three invitations as Nia arrives.",
+              "dialogue": [
+                {
+                  "speaker": "Daniel",
+                  "text": "Take a look! We could spend the day anywhere."
+                },
+                {
+                  "speaker": "Nia",
+                  "text": "Anywhere? What are the choices?"
+                }
+              ]
+            },
+            {
+              "artIndex": 1,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Nia studies the invitations.",
+              "alt": "Nia and Daniel looking at invitations and a wall clock.",
+              "dialogue": [
+                {
+                  "speaker": "Nia",
+                  "text": "A beach house, a ski chalet and your football club?"
+                },
+                {
+                  "speaker": "Daniel",
+                  "text": "Exactly. I thought we could do all three."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Three invitations land on the breakfast table.\nDANIEL: Take a look! We could spend the day anywhere.\nNIA: Anywhere? What are the choices?\n\nPanel 2 — Nia studies the invitations.\nNIA: A beach house, a ski chalet and your football club?\nDANIEL: Exactly. I thought we could do all three."
+        },
+        {
+          "scene": "Saturday morning · The perfect plan",
+          "context": "Daniel can afford each trip, so he assumes they can do everything.",
+          "panels": [
+            {
+              "artIndex": 2,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Daniel points to the beach house invitation.",
+              "alt": "Daniel showing Nia a picture of a beach house.",
+              "dialogue": [
+                {
+                  "speaker": "Daniel",
+                  "text": "Lunch by the sea. Then we could visit our chalet."
+                },
+                {
+                  "speaker": "Nia",
+                  "text": "And the match?"
+                }
+              ]
+            },
+            {
+              "artIndex": 3,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Daniel points to the other invitations.",
+              "alt": "Daniel pointing towards a mountain chalet and football invitation.",
+              "dialogue": [
+                {
+                  "speaker": "Daniel",
+                  "text": "We’ll watch the team play too. I’ll make it happen."
+                },
+                {
+                  "speaker": "Nia",
+                  "text": "Sounds brilliant. But when do they all start?"
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Daniel points to the beach house invitation.\nDANIEL: Lunch by the sea. Then we could visit our chalet.\nNIA: And the match?\n\nPanel 2 — Daniel points to the other invitations.\nDANIEL: We’ll watch the team play too. I’ll make it happen.\nNIA: Sounds brilliant. But when do they all start?"
+        },
+        {
+          "scene": "Saturday morning · One small problem",
+          "context": "Nia notices a clash in the schedule.",
+          "panels": [
+            {
+              "artIndex": 4,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "All three events begin at noon.",
+              "alt": "Nia pointing to a clock and three invitations.",
+              "dialogue": [
+                {
+                  "speaker": "Nia",
+                  "text": "Lunch, the ski event and kick-off are all at twelve!"
+                },
+                {
+                  "speaker": "Daniel",
+                  "text": "Then I’ll get the helicopter ready."
+                }
+              ]
+            },
+            {
+              "artIndex": 5,
+              "image": "art/scarcity-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Omar, Daniel’s assistant, hears the plan.",
+              "alt": "Daniel gestures at a helicopter model while Omar holds a tablet.",
+              "dialogue": [
+                {
+                  "speaker": "Daniel",
+                  "text": "Omar, arrange the quickest route between all three."
+                },
+                {
+                  "speaker": "Omar",
+                  "text": "I can speed up the journey. I can’t make noon last longer."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — All three events begin at noon.\nNIA: Lunch, the ski event and kick-off are all at twelve!\nDANIEL: Then I’ll get the helicopter ready.\n\nPanel 2 — Omar, Daniel’s assistant, hears the plan.\nDANIEL: Omar, arrange the quickest route between all three.\nOMAR: I can speed up the journey. I can’t make noon last longer."
+        },
+        {
+          "scene": "Saturday · The impossible purchase",
+          "context": "Even the fastest journey cannot allow Daniel to attend three simultaneous events in different places.",
+          "panels": [
+            {
+              "artIndex": 0,
+              "image": "art/scarcity-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Omar checks the schedule again.",
+              "alt": "Omar checking three appointments on his tablet, Daniel listening.",
+              "dialogue": [
+                {
+                  "speaker": "Omar",
+                  "text": "Even if we could travel instantly, you’d still only be in one place at a time."
+                },
+                {
+                  "speaker": "Daniel",
+                  "text": "Could we move the match?"
+                }
+              ]
+            },
+            {
+              "artIndex": 1,
+              "image": "art/scarcity-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Nia laughs, pointing at the clock.",
+              "alt": "Nia points at the clock as Daniel considers his choices.",
+              "dialogue": [
+                {
+                  "speaker": "Nia",
+                  "text": "You’re not asking thousands of fans to change their plans!"
+                },
+                {
+                  "speaker": "Daniel",
+                  "text": "You’re right. We have to choose."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Omar checks the schedule again.\nOMAR: Even if we could travel instantly, you’d still only be in one place at a time.\nDANIEL: Could we move the match?\n\nPanel 2 — Nia laughs, pointing at the clock.\nNIA: You’re not asking thousands of fans to change their plans!\nDANIEL: You’re right. We have to choose."
+        },
+        {
+          "scene": "Saturday afternoon · The answer",
+          "context": "Daniel and Nia choose the football match. The other events must go ahead without them.",
+          "panels": [
+            {
+              "artIndex": 2,
+              "image": "art/scarcity-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "The pair enjoy the game together.",
+              "alt": "Daniel and Nia cheering at a football stadium.",
+              "dialogue": [
+                {
+                  "speaker": "Daniel",
+                  "text": "I’m glad we chose this."
+                },
+                {
+                  "speaker": "Nia",
+                  "text": "Me too. But the other two events have already finished."
+                }
+              ]
+            },
+            {
+              "artIndex": 3,
+              "image": "art/scarcity-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "After the match, Daniel finally understands.",
+              "alt": "Daniel and Nia walking from the stadium, Daniel looking at his watch.",
+              "dialogue": [
+                {
+                  "speaker": "Nia",
+                  "text": "That’s scarcity, Dad. Our wants exceed the resources we have available."
+                },
+                {
+                  "speaker": "Daniel",
+                  "text": "So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — The pair enjoy the game together.\nDANIEL: I’m glad we chose this.\nNIA: Me too. But the other two events have already finished.\n\nPanel 2 — After the match, Daniel finally understands.\nNIA: That’s scarcity, Dad. Our wants exceed the resources we have available.\nDANIEL: So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Scarcity",
+          "definition": "The situation in which limited resources cannot satisfy all human wants.",
+          "example": "Daniel can afford all three events, but has too little time to attend all of them.",
+          "artIndex": 0
+        },
+        {
+          "term": "Resource",
+          "definition": "Something available for use to satisfy wants.",
+          "example": "Daniel’s available time is a limited resource.",
+          "artIndex": 1
+        },
+        {
+          "term": "Wants",
+          "definition": "Things people would like to have or do.",
+          "example": "Daniel wants to enjoy all three events.",
+          "artIndex": 2
+        },
+        {
+          "term": "Choice",
+          "definition": "Selecting one option from alternatives.",
+          "example": "Daniel and Nia choose the match.",
+          "artIndex": 3
+        },
+        {
+          "term": "Prioritise",
+          "definition": "Decide what is most important when choices compete.",
+          "example": "They decide that attending the match matters most today.",
+          "artIndex": 4
+        },
+        {
+          "term": "Opportunity cost",
+          "definition": "The value of the next-best alternative forgone when a choice is made.",
+          "example": "If the chalet was their next-best option, missing that visit is their opportunity cost.",
+          "artIndex": 5
+        }
+      ],
+      "vocabularyArt": {
+        "image": "art/scarcity-vocab.webp",
+        "columns": 3,
+        "rows": 2
+      },
+      "summary": "Scarcity affects everyone: resources such as time are limited relative to wants. Wealth can increase some available resources but cannot remove the need for choice.",
+      "original": "../?bite=as-1-1-1"
+    },
+    {
+      "id": "enterprise",
+      "title": "The £2 breakfast that sold for £6",
+      "subject": "business",
+      "description": "Rafi thinks his sister earns £4 every time she sells a smoothie. The café’s accounts tell a different story.",
+      "minutes": 4,
+      "concept": "Adding value and business activity",
+      "qualifications": [
+        {
+          "course": "IGCSE",
+          "code": "1.1.1"
+        },
+        {
+          "course": "AS",
+          "code": "1.1.1"
+        },
+        {
+          "course": "IB SL",
+          "code": "1.1"
+        },
+        {
+          "course": "IB HL",
+          "code": "1.1"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Maya",
+          "role": "Café owner and Rafi’s older sister",
+          "appearance": "green apron, black braid"
+        },
+        {
+          "name": "Rafi",
+          "role": "Maya’s younger brother",
+          "appearance": "orange sweatshirt"
+        },
+        {
+          "name": "Commuter",
+          "role": "Customer rushing to catch a train",
+          "appearance": "navy suit, shoulder bag"
+        }
+      ],
+      "pages": [
+        {
+          "scene": "Morning · The family café",
+          "context": "Rafi is helping his older sister Maya prepare for the breakfast rush.",
+          "panels": [
+            {
+              "artIndex": 0,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Rafi unpacks a box of bananas.",
+              "alt": "Rafi opening a banana box while Maya holds a banana.",
+              "dialogue": [
+                {
+                  "speaker": "Rafi",
+                  "text": "How much do the ingredients for one smoothie cost?"
+                },
+                {
+                  "speaker": "Maya",
+                  "text": "The banana, milk and cup together cost £2."
+                }
+              ]
+            },
+            {
+              "artIndex": 1,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Maya holds up the completed smoothie.",
+              "alt": "Maya holds a smoothie cup while Rafi looks astonished.",
+              "dialogue": [
+                {
+                  "speaker": "Maya",
+                  "text": "And we sell the smoothie for £6."
+                },
+                {
+                  "speaker": "Rafi",
+                  "text": "Six pounds?! Who would pay that for two pounds of ingredients?"
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Rafi unpacks a box of bananas.\nRAFI: How much do the ingredients for one smoothie cost?\nMAYA: The banana, milk and cup together cost £2.\n\nPanel 2 — Maya holds up the completed smoothie.\nMAYA: And we sell the smoothie for £6.\nRAFI: Six pounds?! Who would pay that for two pounds of ingredients?"
+        },
+        {
+          "scene": "Morning · What the customer buys",
+          "context": "Maya shows Rafi the work involved in preparing a smoothie.",
+          "panels": [
+            {
+              "artIndex": 2,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Maya points to the blender, ingredients and cups.",
+              "alt": "Maya points to café equipment and cups as Rafi holds a banana.",
+              "dialogue": [
+                {
+                  "speaker": "Maya",
+                  "text": "We don’t just sell a banana. We make something people want to drink."
+                },
+                {
+                  "speaker": "Rafi",
+                  "text": "But it’s still the same fruit!"
+                }
+              ]
+            },
+            {
+              "artIndex": 3,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Maya blends the ingredients.",
+              "alt": "Maya operates a blender while Rafi watches.",
+              "dialogue": [
+                {
+                  "speaker": "Maya",
+                  "text": "We combine it with milk, prepare it and serve it in a cup."
+                },
+                {
+                  "speaker": "Rafi",
+                  "text": "So it’s ready to drink straight away."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Maya points to the blender, ingredients and cups.\nMAYA: We don’t just sell a banana. We make something people want to drink.\nRAFI: But it’s still the same fruit!\n\nPanel 2 — Maya blends the ingredients.\nMAYA: We combine it with milk, prepare it and serve it in a cup.\nRAFI: So it’s ready to drink straight away."
+        },
+        {
+          "scene": "Morning rush · A customer arrives",
+          "context": "A commuter has only a few minutes before the train leaves.",
+          "panels": [
+            {
+              "artIndex": 4,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "A commuter hurries in and calls towards the counter.",
+              "alt": "A commuter with a bag checking their wristwatch at the café.",
+              "dialogue": [
+                {
+                  "speaker": "Commuter",
+                  "text": "One banana smoothie, please. My train leaves in five minutes!"
+                },
+                {
+                  "speaker": "Rafi (off-panel)",
+                  "text": "That will be £6."
+                }
+              ]
+            },
+            {
+              "artIndex": 5,
+              "image": "art/value-a.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "The commuter takes the prepared smoothie.",
+              "alt": "Maya serves a lidded smoothie to a smiling commuter while Rafi watches.",
+              "dialogue": [
+                {
+                  "speaker": "Commuter",
+                  "text": "Lovely. Breakfast sorted!"
+                },
+                {
+                  "speaker": "Rafi",
+                  "text": "Now I get it. They pay for convenience as well as the ingredients."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — A commuter hurries in and calls towards the counter.\nCOMMUTER: One banana smoothie, please. My train leaves in five minutes!\nRAFI (OFF-PANEL): That will be £6.\n\nPanel 2 — The commuter takes the prepared smoothie.\nCOMMUTER: Lovely. Breakfast sorted!\nRAFI: Now I get it. They pay for convenience as well as the ingredients."
+        },
+        {
+          "scene": "After the rush · Counting the money",
+          "context": "Rafi has spotted the £4 difference between the selling price and the cost of bought-in materials.",
+          "panels": [
+            {
+              "artIndex": 0,
+              "image": "art/value-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Maya and Rafi look at a simple cost ledger.",
+              "alt": "Maya and Rafi examining a notebook and calculator at the café.",
+              "dialogue": [
+                {
+                  "speaker": "Rafi",
+                  "text": "£6 minus £2 is £4. So we make £4 profit on each one?"
+                },
+                {
+                  "speaker": "Maya",
+                  "text": "Not quite. That’s the value we’ve added."
+                }
+              ]
+            },
+            {
+              "artIndex": 1,
+              "image": "art/value-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Maya points to the wages and other costs.",
+              "alt": "Maya pays a café worker while Rafi watches.",
+              "dialogue": [
+                {
+                  "speaker": "Maya",
+                  "text": "We still pay wages and other costs. Let’s say those total another £1.50 per smoothie."
+                },
+                {
+                  "speaker": "Rafi",
+                  "text": "So we don’t get to keep all four pounds."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Maya and Rafi look at a simple cost ledger.\nRAFI: £6 minus £2 is £4. So we make £4 profit on each one?\nMAYA: Not quite. That’s the value we’ve added.\n\nPanel 2 — Maya points to the wages and other costs.\nMAYA: We still pay wages and other costs. Let’s say those total another £1.50 per smoothie.\nRAFI: So we don’t get to keep all four pounds."
+        },
+        {
+          "scene": "Closing time · The answer",
+          "context": "They calculate the difference and what the café actually keeps.",
+          "panels": [
+            {
+              "artIndex": 2,
+              "image": "art/value-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Rafi uses the calculator.",
+              "alt": "Rafi using a calculator next to Maya and a smoothie cup.",
+              "dialogue": [
+                {
+                  "speaker": "Rafi",
+                  "text": "£6 selling price minus £2 materials is £4 added value."
+                },
+                {
+                  "speaker": "Maya",
+                  "text": "Exactly. Then subtract the £1.50 other costs."
+                }
+              ]
+            },
+            {
+              "artIndex": 3,
+              "image": "art/value-b.webp",
+              "columns": 3,
+              "rows": 2,
+              "caption": "Rafi smiles as he locks up with Maya.",
+              "alt": "Maya and Rafi at the café closing time with smoothie and banana imagery.",
+              "dialogue": [
+                {
+                  "speaker": "Rafi",
+                  "text": "That leaves £2.50 profit, in our simplified example."
+                },
+                {
+                  "speaker": "Maya",
+                  "text": "That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit."
+                }
+              ]
+            }
+          ],
+          "transcript": "Panel 1 — Rafi uses the calculator.\nRAFI: £6 selling price minus £2 materials is £4 added value.\nMAYA: Exactly. Then subtract the £1.50 other costs.\n\nPanel 2 — Rafi smiles as he locks up with Maya.\nRAFI: That leaves £2.50 profit, in our simplified example.\nMAYA: That’s why a £2 breakfast can sell for £6, and why added value is not the same thing as profit."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "Added value",
+          "definition": "Selling price minus the cost of bought-in materials and components.",
+          "example": "£6 minus £2 gives £4 of added value for the smoothie.",
+          "artIndex": 0
+        },
+        {
+          "term": "Selling price",
+          "definition": "The amount a customer pays for a product.",
+          "example": "The commuter pays £6 for the smoothie.",
+          "artIndex": 1
+        },
+        {
+          "term": "Bought-in materials",
+          "definition": "Materials or components purchased from other businesses to make a product.",
+          "example": "Banana, milk and cup together cost £2.",
+          "artIndex": 2
+        },
+        {
+          "term": "Transformation",
+          "definition": "Using inputs to create a product or service that satisfies customer wants.",
+          "example": "Maya blends the ingredients and serves the ready-to-drink smoothie.",
+          "artIndex": 3
+        },
+        {
+          "term": "Other costs",
+          "definition": "Business expenses in addition to the materials and components used in the product.",
+          "example": "Wages and other allocated costs total £1.50 per smoothie in this example.",
+          "artIndex": 4
+        },
+        {
+          "term": "Profit",
+          "definition": "Total revenue minus total costs.",
+          "example": "With all costs included, £6 − £2 − £1.50 leaves £2.50 profit on this sale.",
+          "artIndex": 5
+        }
+      ],
+      "vocabularyArt": {
+        "image": "art/value-vocab.webp",
+        "columns": 3,
+        "rows": 2
+      },
+      "summary": "Businesses can add value by making inputs more useful or desirable to customers. The £4 added value is not £4 profit; all other costs must also be deducted.",
+      "original": "../business/?bite=enterprise"
     }
   ]
 }

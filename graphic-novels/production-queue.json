@@ -1,0 +1,6194 @@
+{
+  "total": 523,
+  "items": [
+    {
+      "id": "as-1-1-1",
+      "subject": "economics",
+      "title": "The one thing a billionaire couldn't buy",
+      "topic": "Scarcity",
+      "refs": [
+        "CIE:1.1.1",
+        "IB:1.1.2",
+        "IGCSE:1.1.1"
+      ],
+      "original": "../?bite=as-1-1-1",
+      "status": "illustrated"
+    },
+    {
+      "id": "as-1-1-2",
+      "subject": "economics",
+      "title": "The £50 problem that defeated a government",
+      "topic": "Choices at different levels",
+      "refs": [
+        "CIE:1.1.2",
+        "IGCSE:1.3.2"
+      ],
+      "original": "../?bite=as-1-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-1-3",
+      "subject": "economics",
+      "title": "The £200 free ticket",
+      "topic": "Opportunity cost",
+      "refs": [
+        "CIE:1.1.3",
+        "IB:1.1.3",
+        "IGCSE:1.3.1"
+      ],
+      "original": "../?bite=as-1-1-3",
+      "status": "illustrated"
+    },
+    {
+      "id": "as-1-1-4",
+      "subject": "economics",
+      "title": "One truck. Three disasters.",
+      "topic": "Resource allocation questions",
+      "refs": [
+        "CIE:1.1.4",
+        "IB:1.1.4",
+        "IGCSE:1.1.2"
+      ],
+      "original": "../?bite=as-1-1-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-2-1",
+      "subject": "economics",
+      "title": "The experiment that wouldn't behave",
+      "topic": "Economics as a social science",
+      "refs": [
+        "CIE:1.2.1",
+        "IB:1.1.1"
+      ],
+      "original": "../?bite=as-1-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-2-2",
+      "subject": "economics",
+      "title": "The newspaper headline that couldn't be proven",
+      "topic": "Positive and normative statements",
+      "refs": [
+        "CIE:1.2.2",
+        "IB:1.2.2"
+      ],
+      "original": "../?bite=as-1-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-2-3",
+      "subject": "economics",
+      "title": "The ice cream shop that raised prices and sold MORE",
+      "topic": "Ceteris paribus",
+      "refs": [
+        "CIE:1.2.3",
+        "IB:1.2.1"
+      ],
+      "original": "../?bite=as-1-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-2-4",
+      "subject": "economics",
+      "title": "The queue that money couldn't fix",
+      "topic": "Time periods",
+      "refs": [
+        "CIE:1.2.4"
+      ],
+      "original": "../?bite=as-1-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-3-1",
+      "subject": "economics",
+      "title": "The baker who owned nothing",
+      "topic": "Factors of production",
+      "refs": [
+        "CIE:1.3.1",
+        "IB:1.1.5"
+      ],
+      "original": "../?bite=as-1-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-3-2",
+      "subject": "economics",
+      "title": "The machine that made the factory worse",
+      "topic": "Human and physical capital",
+      "refs": [
+        "CIE:1.3.2",
+        "IGCSE:1.2.2"
+      ],
+      "original": "../?bite=as-1-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-3-3",
+      "subject": "economics",
+      "title": "Four envelopes, one loaf of bread",
+      "topic": "Factor rewards",
+      "refs": [
+        "CIE:1.3.3",
+        "IGCSE:1.2.1"
+      ],
+      "original": "../?bite=as-1-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-3-4",
+      "subject": "economics",
+      "title": "The sandwich that got faster when nobody finished it",
+      "topic": "Division of labour",
+      "refs": [
+        "CIE:1.3.4",
+        "IGCSE:3.3.5"
+      ],
+      "original": "../?bite=as-1-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-3-5",
+      "subject": "economics",
+      "title": "The napkin worth more than a kitchen",
+      "topic": "Enterprise",
+      "refs": [
+        "CIE:1.3.5"
+      ],
+      "original": "../?bite=as-1-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-4-1",
+      "subject": "economics",
+      "title": "Three towns. Not enough shoes.",
+      "topic": "Decision-making in economic systems",
+      "refs": [
+        "CIE:1.4.1",
+        "IGCSE:2.8.1"
+      ],
+      "original": "../?bite=as-1-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-4-2",
+      "subject": "economics",
+      "title": "One flat. Three families.",
+      "topic": "Resource allocation across systems",
+      "refs": [
+        "CIE:1.4.2",
+        "IB:1.1.8",
+        "IGCSE:2.8.2"
+      ],
+      "original": "../?bite=as-1-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-5-1",
+      "subject": "economics",
+      "title": "The island that needed two impossible things",
+      "topic": "Production possibilities",
+      "refs": [
+        "CIE:1.5.1",
+        "IGCSE:1.4.1"
+      ],
+      "original": "../?bite=as-1-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-5-2",
+      "subject": "economics",
+      "title": "The carpenter who became a terrible fisherman",
+      "topic": "PPC shape",
+      "refs": [
+        "CIE:1.5.2",
+        "IGCSE:1.4.3"
+      ],
+      "original": "../?bite=as-1-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-5-3",
+      "subject": "economics",
+      "title": "The island that gained a bigger future, then lost it",
+      "topic": "PPC shifts",
+      "refs": [
+        "CIE:1.5.3",
+        "IB:1.1.7",
+        "IGCSE:1.4.4"
+      ],
+      "original": "../?bite=as-1-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-5-4",
+      "subject": "economics",
+      "title": "The empty workshop with an impossible target",
+      "topic": "Positions on a PPC",
+      "refs": [
+        "CIE:1.5.4",
+        "IB:1.1.6",
+        "IGCSE:1.4.2"
+      ],
+      "original": "../?bite=as-1-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-6-1",
+      "subject": "economics",
+      "title": "The air that came with a price tag",
+      "topic": "Free and economic goods",
+      "refs": [
+        "CIE:1.6.1",
+        "IGCSE:1.1.3"
+      ],
+      "original": "../?bite=as-1-6-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-6-2",
+      "subject": "economics",
+      "title": "The lighthouse nobody wanted to pay for",
+      "topic": "Public goods",
+      "refs": [
+        "CIE:1.6.2",
+        "IB:2.9.2",
+        "IGCSE:2.9.3-focus-public-goods"
+      ],
+      "original": "../?bite=as-1-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-6-3",
+      "subject": "economics",
+      "title": "The appointment that nobody wanted to book",
+      "topic": "Merit goods",
+      "refs": [
+        "CIE:1.6.3",
+        "IGCSE:2.9.3-focus-merit-goods"
+      ],
+      "original": "../?bite=as-1-6-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-1-6-4",
+      "subject": "economics",
+      "title": "The warning label that sold fewer drinks",
+      "topic": "Demerit goods",
+      "refs": [
+        "CIE:1.6.4",
+        "IGCSE:2.9.3-focus-demerit-goods"
+      ],
+      "original": "../?bite=as-1-6-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-1",
+      "subject": "economics",
+      "title": "A thousand fans. Two buyers.",
+      "topic": "Effective demand",
+      "refs": [
+        "CIE:2.1.1",
+        "IB:2.1.1"
+      ],
+      "original": "../?bite=as-2-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-2",
+      "subject": "economics",
+      "title": "The sandwich shop with three different appetites",
+      "topic": "Individual and market schedules",
+      "refs": [
+        "CIE:2.1.2",
+        "IB:2.1.4",
+        "IGCSE:2.2.1"
+      ],
+      "original": "../?bite=as-2-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-3",
+      "subject": "economics",
+      "title": "The umbrella shop's sunny-day mystery",
+      "topic": "Demand determinants",
+      "refs": [
+        "CIE:2.1.3",
+        "IB:2.1.5"
+      ],
+      "original": "../?bite=as-2-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-4",
+      "subject": "economics",
+      "title": "The strawberries that vanished before the price changed",
+      "topic": "Supply determinants",
+      "refs": [
+        "CIE:2.1.4",
+        "IB:2.2.5"
+      ],
+      "original": "../?bite=as-2-1-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-5",
+      "subject": "economics",
+      "title": "Ten seconds that made trainers priceless",
+      "topic": "Shifts in demand",
+      "refs": [
+        "CIE:2.1.5",
+        "IGCSE:2.2.3"
+      ],
+      "original": "../?bite=as-2-1-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-6",
+      "subject": "economics",
+      "title": "The bakery's strange disappearance",
+      "topic": "Shifts in supply",
+      "refs": [
+        "CIE:2.1.6",
+        "IB:2.2.6",
+        "IGCSE:2.3.3"
+      ],
+      "original": "../?bite=as-2-1-6",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-1-7",
+      "subject": "economics",
+      "title": "Two identical queues. Two different mysteries.",
+      "topic": "Shifts versus movements",
+      "refs": [
+        "CIE:2.1.7",
+        "IB:2.1.6"
+      ],
+      "original": "../?bite=as-2-1-7",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-1",
+      "subject": "economics",
+      "title": "The coffee shop's three invisible strings",
+      "topic": "Three demand elasticities",
+      "refs": [
+        "CIE:2.2.1"
+      ],
+      "original": "../?bite=as-2-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-2",
+      "subject": "economics",
+      "title": "The minus sign that told a bigger story",
+      "topic": "Calculating elasticities",
+      "refs": [
+        "CIE:2.2.2",
+        "IB:2.5.1",
+        "IGCSE:2.6.2"
+      ],
+      "original": "../?bite=as-2-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-3",
+      "subject": "economics",
+      "title": "The pay rise that emptied a noodle shop",
+      "topic": "Elasticity size and signs",
+      "refs": [
+        "CIE:2.2.3",
+        "IB:2.5.7"
+      ],
+      "original": "../?bite=as-2-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-4",
+      "subject": "economics",
+      "title": "Four identical price rises. Four different disasters.",
+      "topic": "Elasticity classifications",
+      "refs": [
+        "CIE:2.2.4",
+        "IB:2.5.2",
+        "IGCSE:2.6.1"
+      ],
+      "original": "../?bite=as-2-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-5",
+      "subject": "economics",
+      "title": "Ten empty cinema seats aren't always ten empty seats",
+      "topic": "PED on a straight-line curve",
+      "refs": [
+        "CIE:2.2.5",
+        "IB:2.5.5"
+      ],
+      "original": "../?bite=as-2-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-6",
+      "subject": "economics",
+      "title": "The three shoppers who refused to react alike",
+      "topic": "Determinants of demand elasticities",
+      "refs": [
+        "CIE:2.2.6",
+        "IB:2.5.3",
+        "IGCSE:2.6.3"
+      ],
+      "original": "../?bite=as-2-2-6",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-7",
+      "subject": "economics",
+      "title": "The cinema that made more money by charging less",
+      "topic": "PED and expenditure",
+      "refs": [
+        "CIE:2.2.7",
+        "IGCSE:2.6.4"
+      ],
+      "original": "../?bite=as-2-2-7",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-2-8",
+      "subject": "economics",
+      "title": "The price rise that almost ruined a café",
+      "topic": "Business decisions using elasticities",
+      "refs": [
+        "CIE:2.2.8",
+        "IB:2.5.6",
+        "IGCSE:2.6.5"
+      ],
+      "original": "../?bite=as-2-2-8",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-3-1",
+      "subject": "economics",
+      "title": "The hotel that turned down a fortune",
+      "topic": "Price elasticity of supply",
+      "refs": [
+        "CIE:2.3.1",
+        "IB:2.6.1",
+        "IGCSE:2.7.1"
+      ],
+      "original": "../?bite=as-2-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-3-2",
+      "subject": "economics",
+      "title": "The muffin maker who beat a florist",
+      "topic": "Calculating PES",
+      "refs": [
+        "CIE:2.3.2",
+        "IB:2.6.2",
+        "IGCSE:2.7.2"
+      ],
+      "original": "../?bite=as-2-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-3-3",
+      "subject": "economics",
+      "title": "Four stalls. One price rise. Four reactions.",
+      "topic": "Interpreting PES",
+      "refs": [
+        "CIE:2.3.3",
+        "IB:2.6.3"
+      ],
+      "original": "../?bite=as-2-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-3-4",
+      "subject": "economics",
+      "title": "Money can't make strawberries grow overnight",
+      "topic": "Factors affecting PES",
+      "refs": [
+        "CIE:2.3.4",
+        "IB:2.6.4",
+        "IGCSE:2.7.3"
+      ],
+      "original": "../?bite=as-2-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-3-5",
+      "subject": "economics",
+      "title": "The festival that rewarded the fastest seller",
+      "topic": "PES and changing markets",
+      "refs": [
+        "CIE:2.3.5"
+      ],
+      "original": "../?bite=as-2-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-4-1",
+      "subject": "economics",
+      "title": "The mango market that priced itself",
+      "topic": "Equilibrium and disequilibrium",
+      "refs": [
+        "CIE:2.4.1",
+        "IB:2.3.1",
+        "IGCSE:2.4.2"
+      ],
+      "original": "../?bite=as-2-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-4-2",
+      "subject": "economics",
+      "title": "The fisherman who hoped for empty nets",
+      "topic": "Changes in market equilibrium",
+      "refs": [
+        "CIE:2.4.2",
+        "IB:2.3.2",
+        "IGCSE:2.5.1"
+      ],
+      "original": "../?bite=as-2-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-4-3",
+      "subject": "economics",
+      "title": "The coffee price rise that reached the tea shop",
+      "topic": "Related markets",
+      "refs": [
+        "CIE:2.4.3",
+        "IGCSE:2.5.2"
+      ],
+      "original": "../?bite=as-2-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-4-4",
+      "subject": "economics",
+      "title": "The message nobody had to send",
+      "topic": "Functions of prices",
+      "refs": [
+        "CIE:2.4.4",
+        "IB:2.3.3",
+        "IGCSE:2.4.1"
+      ],
+      "original": "../?bite=as-2-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-5-1",
+      "subject": "economics",
+      "title": "The £40 you never saw in your bank account",
+      "topic": "Consumer surplus",
+      "refs": [
+        "CIE:2.5.1",
+        "IB:2.3.4"
+      ],
+      "original": "../?bite=as-2-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-5-2",
+      "subject": "economics",
+      "title": "The artist who was paid £65 and gained £25",
+      "topic": "Producer surplus",
+      "refs": [
+        "CIE:2.5.2",
+        "IB:2.3.5"
+      ],
+      "original": "../?bite=as-2-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-5-3",
+      "subject": "economics",
+      "title": "The price cut that opened an invisible door",
+      "topic": "Changes in surplus",
+      "refs": [
+        "CIE:2.5.3",
+        "IB:2.7.6"
+      ],
+      "original": "../?bite=as-2-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-2-5-4",
+      "subject": "economics",
+      "title": "The frost that hurt two markets differently",
+      "topic": "Elasticity and changes in surplus",
+      "refs": [
+        "CIE:2.5.4"
+      ],
+      "original": "../?bite=as-2-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-1-1",
+      "subject": "economics",
+      "title": "The streetlight nobody ordered",
+      "topic": "Public good non-provision",
+      "refs": [
+        "CIE:3.1.1",
+        "IB:2.9.1"
+      ],
+      "original": "../?bite=as-3-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-1-2",
+      "subject": "economics",
+      "title": "The town that ignored doctors and bought sweets",
+      "topic": "Merit and demerit intervention",
+      "refs": [
+        "CIE:3.1.2"
+      ],
+      "original": "../?bite=as-3-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-1-3",
+      "subject": "economics",
+      "title": "The government that wanted one price lower and another higher",
+      "topic": "Reasons for price controls",
+      "refs": [
+        "CIE:3.1.3",
+        "IB:2.7.1"
+      ],
+      "original": "../?bite=as-3-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-1",
+      "subject": "economics",
+      "title": "Who stole the extra pound?",
+      "topic": "Specific indirect taxes",
+      "refs": [
+        "CIE:3.2.1",
+        "IB:2.7.3",
+        "CIE:5.2.4-focus-specific-tax",
+        "IGCSE:4.2.3-focus-specific-tax"
+      ],
+      "original": "../?bite=as-3-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-2",
+      "subject": "economics",
+      "title": "The bus fare that swallowed a pound",
+      "topic": "Subsidy incidence",
+      "refs": [
+        "CIE:3.2.2",
+        "IB:2.7.4",
+        "IGCSE:2.10.3-focus-subsidy"
+      ],
+      "original": "../?bite=as-3-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-3",
+      "subject": "economics",
+      "title": "The swimming lesson that could make a town better but not a firm richer",
+      "topic": "Direct provision",
+      "refs": [
+        "CIE:3.2.3",
+        "IB:2.7.5"
+      ],
+      "original": "../?bite=as-3-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-4",
+      "subject": "economics",
+      "title": "The cheap flat that nobody could find",
+      "topic": "Maximum and minimum prices",
+      "refs": [
+        "CIE:3.2.4",
+        "IB:2.7.2"
+      ],
+      "original": "../?bite=as-3-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-5",
+      "subject": "economics",
+      "title": "The warehouse that bought summer and sold winter",
+      "topic": "Buffer stocks",
+      "refs": [
+        "CIE:3.2.5"
+      ],
+      "original": "../?bite=as-3-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-2-6",
+      "subject": "economics",
+      "title": "The menu that changed your mind without changing the price",
+      "topic": "Provision of information",
+      "refs": [
+        "CIE:3.2.6",
+        "IB:2.10.4"
+      ],
+      "original": "../?bite=as-3-2-6",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-3-1",
+      "subject": "economics",
+      "title": "Same salary. Completely different lives.",
+      "topic": "Income and wealth",
+      "refs": [
+        "CIE:3.3.1",
+        "IB:3.4.2"
+      ],
+      "original": "../?bite=as-3-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-3-2",
+      "subject": "economics",
+      "title": "Two identical averages hiding two different towns",
+      "topic": "Measuring inequality",
+      "refs": [
+        "CIE:3.3.2"
+      ],
+      "original": "../?bite=as-3-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-3-3",
+      "subject": "economics",
+      "title": "Two graduates. Same salary. Different starting line.",
+      "topic": "Reasons for inequality",
+      "refs": [
+        "CIE:3.3.3",
+        "IB:3.4.7"
+      ],
+      "original": "../?bite=as-3-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-3-3-4",
+      "subject": "economics",
+      "title": "Two shopping baskets, one city",
+      "topic": "Redistribution policies",
+      "refs": [
+        "CIE:3.3.4",
+        "IB:3.4.9",
+        "IGCSE:5.2.3"
+      ],
+      "original": "../?bite=as-3-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-1-1",
+      "subject": "economics",
+      "title": "The town that counted bread three times",
+      "topic": "National income",
+      "refs": [
+        "CIE:4.1.1",
+        "IB:3.1.2"
+      ],
+      "original": "../?bite=as-4-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-1-2",
+      "subject": "economics",
+      "title": "The factory with two passports",
+      "topic": "GDP, GNI and NNI",
+      "refs": [
+        "CIE:4.1.2",
+        "IB:3.1.3"
+      ],
+      "original": "../?bite=as-4-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-1-3",
+      "subject": "economics",
+      "title": "The £120 purchase that wasn't worth £120",
+      "topic": "Market and basic prices",
+      "refs": [
+        "CIE:4.1.3"
+      ],
+      "original": "../?bite=as-4-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-1-4",
+      "subject": "economics",
+      "title": "The million pounds that quietly lost £100,000",
+      "topic": "Gross and net measures",
+      "refs": [
+        "CIE:4.1.4"
+      ],
+      "original": "../?bite=as-4-1-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-2-1",
+      "subject": "economics",
+      "title": "The ten-pound note that worked all day",
+      "topic": "Circular flow of income",
+      "refs": [
+        "CIE:4.2.1",
+        "IB:3.1.1"
+      ],
+      "original": "../?bite=as-4-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-2-2",
+      "subject": "economics",
+      "title": "The river that kept losing water",
+      "topic": "Injections and leakages",
+      "refs": [
+        "CIE:4.2.2"
+      ],
+      "original": "../?bite=as-4-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-2-3",
+      "subject": "economics",
+      "title": "The warehouse full of bad news",
+      "topic": "Circular flow equilibrium",
+      "refs": [
+        "CIE:4.2.3"
+      ],
+      "original": "../?bite=as-4-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-1",
+      "subject": "economics",
+      "title": "The queue that fooled a journalist",
+      "topic": "Aggregate demand",
+      "refs": [
+        "CIE:4.3.1"
+      ],
+      "original": "../?bite=as-4-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-2",
+      "subject": "economics",
+      "title": "The four strangers who kept a factory alive",
+      "topic": "Components of AD",
+      "refs": [
+        "CIE:4.3.2"
+      ],
+      "original": "../?bite=as-4-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-3",
+      "subject": "economics",
+      "title": "The day everybody postponed shopping",
+      "topic": "Determinants of AD",
+      "refs": [
+        "CIE:4.3.3"
+      ],
+      "original": "../?bite=as-4-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-4",
+      "subject": "economics",
+      "title": "The shrinking shopping trolley",
+      "topic": "Shape of AD",
+      "refs": [
+        "CIE:4.3.4",
+        "IB:3.2.1"
+      ],
+      "original": "../?bite=as-4-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-5",
+      "subject": "economics",
+      "title": "The pay-day surprise that changed nothing on the price tags",
+      "topic": "AD shifts",
+      "refs": [
+        "CIE:4.3.5",
+        "IB:3.2.3"
+      ],
+      "original": "../?bite=as-4-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-6",
+      "subject": "economics",
+      "title": "One thousand factories and one misleading success story",
+      "topic": "Aggregate supply",
+      "refs": [
+        "CIE:4.3.6"
+      ],
+      "original": "../?bite=as-4-3-6",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-7",
+      "subject": "economics",
+      "title": "The invoice that hit every factory",
+      "topic": "Determinants of AS",
+      "refs": [
+        "CIE:4.3.7",
+        "IB:3.2.4"
+      ],
+      "original": "../?bite=as-4-3-7",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-8",
+      "subject": "economics",
+      "title": "The economy that ran out of elbows",
+      "topic": "SRAS and LRAS shapes",
+      "refs": [
+        "CIE:4.3.8",
+        "IB:3.2.5"
+      ],
+      "original": "../?bite=as-4-3-8",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-9",
+      "subject": "economics",
+      "title": "A storm and a train change tomorrow",
+      "topic": "Shifts in SRAS and LRAS",
+      "refs": [
+        "CIE:4.3.9",
+        "IB:3.2.7"
+      ],
+      "original": "../?bite=as-4-3-9",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-10",
+      "subject": "economics",
+      "title": "The graph that lied by looking the same",
+      "topic": "AD/AS shifts and movements",
+      "refs": [
+        "CIE:4.3.10"
+      ],
+      "original": "../?bite=as-4-3-10",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-11",
+      "subject": "economics",
+      "title": "The warehouse versus the queue",
+      "topic": "AD/AS equilibrium",
+      "refs": [
+        "CIE:4.3.11",
+        "IB:3.2.8"
+      ],
+      "original": "../?bite=as-4-3-11",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-3-12",
+      "subject": "economics",
+      "title": "Two booms. One price problem.",
+      "topic": "Effects of AD and AS shifts",
+      "refs": [
+        "CIE:4.3.12"
+      ],
+      "original": "../?bite=as-4-3-12",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-4-1",
+      "subject": "economics",
+      "title": "The bakery that got bigger without getting richer",
+      "topic": "Meaning of growth",
+      "refs": [
+        "CIE:4.4.1",
+        "IGCSE:4.5.1"
+      ],
+      "original": "../?bite=as-4-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-4-2",
+      "subject": "economics",
+      "title": "The smaller country that won the race",
+      "topic": "Measuring growth",
+      "refs": [
+        "CIE:4.4.2",
+        "IB:3.3.2",
+        "IGCSE:4.5.2"
+      ],
+      "original": "../?bite=as-4-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-4-3",
+      "subject": "economics",
+      "title": "The country that got richer on paper",
+      "topic": "Nominal and real GDP growth",
+      "refs": [
+        "CIE:4.4.3",
+        "IB:3.1.4"
+      ],
+      "original": "../?bite=as-4-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-4-4",
+      "subject": "economics",
+      "title": "The carpenter who built tomorrow",
+      "topic": "Causes of growth",
+      "refs": [
+        "CIE:4.4.4"
+      ],
+      "original": "../?bite=as-4-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-4-5",
+      "subject": "economics",
+      "title": "The village that grew and complained",
+      "topic": "Consequences of growth",
+      "refs": [
+        "CIE:4.4.5",
+        "IB:3.3.3",
+        "IGCSE:4.5.3"
+      ],
+      "original": "../?bite=as-4-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-5-1",
+      "subject": "economics",
+      "title": "Three people without jobs. Only one makes the list.",
+      "topic": "Meaning of unemployment",
+      "refs": [
+        "CIE:4.5.1",
+        "IGCSE:4.6.1"
+      ],
+      "original": "../?bite=as-4-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-5-2",
+      "subject": "economics",
+      "title": "The jobless people who disappeared from the statistics",
+      "topic": "Measuring unemployment",
+      "refs": [
+        "CIE:4.5.2",
+        "IB:3.3.4",
+        "IGCSE:4.6.2"
+      ],
+      "original": "../?bite=as-4-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-5-3",
+      "subject": "economics",
+      "title": "Five jobless people. Five different problems.",
+      "topic": "Types and causes of unemployment",
+      "refs": [
+        "CIE:4.5.3",
+        "IB:3.3.5",
+        "IGCSE:4.6.3"
+      ],
+      "original": "../?bite=as-4-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-5-4",
+      "subject": "economics",
+      "title": "The empty café table that cost the government money",
+      "topic": "Consequences of unemployment",
+      "refs": [
+        "CIE:4.5.4",
+        "IB:3.3.7",
+        "IGCSE:4.6.4"
+      ],
+      "original": "../?bite=as-4-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-6-1",
+      "subject": "economics",
+      "title": "The good news that made your shopping dearer",
+      "topic": "Inflation, deflation and disinflation",
+      "refs": [
+        "CIE:4.6.1",
+        "IB:3.3.8",
+        "IGCSE:4.7.1"
+      ],
+      "original": "../?bite=as-4-6-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-6-2",
+      "subject": "economics",
+      "title": "The shopping basket nobody actually bought",
+      "topic": "CPI and measurement difficulties",
+      "refs": [
+        "CIE:4.6.2",
+        "IB:3.3.9",
+        "IGCSE:4.7.2"
+      ],
+      "original": "../?bite=as-4-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-6-3",
+      "subject": "economics",
+      "title": "The pay rise that made someone poorer",
+      "topic": "Nominal and real values",
+      "refs": [
+        "CIE:4.6.3"
+      ],
+      "original": "../?bite=as-4-6-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-6-4",
+      "subject": "economics",
+      "title": "Same price rises. Different culprit.",
+      "topic": "Demand-pull and cost-push inflation",
+      "refs": [
+        "CIE:4.6.4",
+        "IB:3.3.11",
+        "IGCSE:4.7.3"
+      ],
+      "original": "../?bite=as-4-6-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-4-6-5",
+      "subject": "economics",
+      "title": "The price rise that helped the person in debt",
+      "topic": "Consequences of inflation",
+      "refs": [
+        "CIE:4.6.5",
+        "IB:3.3.12",
+        "IGCSE:4.7.4"
+      ],
+      "original": "../?bite=as-4-6-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-1-1",
+      "subject": "economics",
+      "title": "Three promises that might not fit together",
+      "topic": "Macroeconomic objectives",
+      "refs": [
+        "CIE:5.1.1",
+        "IB:3.5.2",
+        "IGCSE:4.1.1"
+      ],
+      "original": "../?bite=as-5-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-1",
+      "subject": "economics",
+      "title": "The government with a shopping list bigger than a city",
+      "topic": "Government budgets",
+      "refs": [
+        "CIE:5.2.1",
+        "IB:3.6.1",
+        "IGCSE:4.2.2"
+      ],
+      "original": "../?bite=as-5-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-2",
+      "subject": "economics",
+      "title": "The missing £10 billion",
+      "topic": "Budget deficits and surpluses",
+      "refs": [
+        "CIE:5.2.2",
+        "IGCSE:4.2.1"
+      ],
+      "original": "../?bite=as-5-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-3",
+      "subject": "economics",
+      "title": "The pile of IOUs that refused to disappear",
+      "topic": "National debt",
+      "refs": [
+        "CIE:5.2.3",
+        "IB:3.3.15"
+      ],
+      "original": "../?bite=as-5-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-4",
+      "subject": "economics",
+      "title": "The government charge you never saw on your payslip",
+      "topic": "Taxation",
+      "refs": [
+        "CIE:5.2.4",
+        "IGCSE:4.2.3"
+      ],
+      "original": "../?bite=as-5-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-5",
+      "subject": "economics",
+      "title": "The two invoices that weren't the same",
+      "topic": "Government expenditure",
+      "refs": [
+        "CIE:5.2.5",
+        "IGCSE:4.2.5"
+      ],
+      "original": "../?bite=as-5-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-6",
+      "subject": "economics",
+      "title": "Two governments. Opposite pedals.",
+      "topic": "Expansionary and contractionary fiscal policy",
+      "refs": [
+        "CIE:5.2.6",
+        "IB:3.6.2",
+        "IGCSE:4.2.4"
+      ],
+      "original": "../?bite=as-5-2-6",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-2-7",
+      "subject": "economics",
+      "title": "The road that spent more than its own price",
+      "topic": "Fiscal policy and AD/AS",
+      "refs": [
+        "CIE:5.2.7",
+        "IB:3.6.3",
+        "IGCSE:4.2.6"
+      ],
+      "original": "../?bite=as-5-2-7",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-3-1",
+      "subject": "economics",
+      "title": "The announcement that stopped a house purchase",
+      "topic": "Meaning of monetary policy",
+      "refs": [
+        "CIE:5.3.1",
+        "IB:3.5.1",
+        "IGCSE:4.3.1"
+      ],
+      "original": "../?bite=as-5-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-3-2",
+      "subject": "economics",
+      "title": "Three ways to lock the loan office",
+      "topic": "Monetary policy tools",
+      "refs": [
+        "CIE:5.3.2",
+        "IB:3.5.3",
+        "IGCSE:4.3.2"
+      ],
+      "original": "../?bite=as-5-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-3-3",
+      "subject": "economics",
+      "title": "The central bank that pressed opposite buttons",
+      "topic": "Expansionary and contractionary monetary policy",
+      "refs": [
+        "CIE:5.3.3",
+        "IB:3.5.5"
+      ],
+      "original": "../?bite=as-5-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-3-4",
+      "subject": "economics",
+      "title": "The house purchase that disappeared",
+      "topic": "Monetary policy and AD/AS",
+      "refs": [
+        "CIE:5.3.4",
+        "IB:3.5.6",
+        "IGCSE:4.3.3"
+      ],
+      "original": "../?bite=as-5-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-4-1",
+      "subject": "economics",
+      "title": "The advertising campaign a factory desperately didn't need",
+      "topic": "Meaning of supply-side policy",
+      "refs": [
+        "CIE:5.4.1",
+        "IGCSE:4.4.1"
+      ],
+      "original": "../?bite=as-5-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-4-2",
+      "subject": "economics",
+      "title": "The town that found an extra hour in every hour",
+      "topic": "Supply-side objectives",
+      "refs": [
+        "CIE:5.4.2",
+        "IB:3.7.1",
+        "IGCSE:4.4.3"
+      ],
+      "original": "../?bite=as-5-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-4-3",
+      "subject": "economics",
+      "title": "The bridge, the school and the secret they share",
+      "topic": "Supply-side tools",
+      "refs": [
+        "CIE:5.4.3",
+        "IB:3.7.2",
+        "IGCSE:4.4.2"
+      ],
+      "original": "../?bite=as-5-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-5-4-4",
+      "subject": "economics",
+      "title": "The town that grew without more traffic in the queue",
+      "topic": "Supply-side policies and AD/AS",
+      "refs": [
+        "CIE:5.4.4",
+        "IB:3.7.3"
+      ],
+      "original": "../?bite=as-5-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-1-1",
+      "subject": "economics",
+      "title": "The surgeon who hired a worse gardener",
+      "topic": "Absolute and comparative advantage",
+      "refs": [
+        "CIE:6.1.1",
+        "IB:4.1.2",
+        "IGCSE:6.1.1"
+      ],
+      "original": "../?bite=as-6-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-1-2",
+      "subject": "economics",
+      "title": "How two islands ate more without growing more food",
+      "topic": "Benefits of specialisation and free trade",
+      "refs": [
+        "CIE:6.1.2",
+        "IB:4.1.1",
+        "IGCSE:6.1.2"
+      ],
+      "original": "../?bite=as-6-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-1-3",
+      "subject": "economics",
+      "title": "The fish that bought more chips",
+      "topic": "Terms of trade",
+      "refs": [
+        "CIE:6.1.3"
+      ],
+      "original": "../?bite=as-6-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-1-4",
+      "subject": "economics",
+      "title": "The farmer who couldn't become a programmer overnight",
+      "topic": "Limitations of trade theories",
+      "refs": [
+        "CIE:6.1.4",
+        "IB:4.1.3"
+      ],
+      "original": "../?bite=as-6-1-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-2-1",
+      "subject": "economics",
+      "title": "The shoe shop protected by an invisible fence",
+      "topic": "Meaning of protectionism",
+      "refs": [
+        "CIE:6.2.1",
+        "IB:4.3.3"
+      ],
+      "original": "../?bite=as-6-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-2-2",
+      "subject": "economics",
+      "title": "The border with five different barriers",
+      "topic": "Protectionist tools",
+      "refs": [
+        "CIE:6.2.2",
+        "IGCSE:6.2.4"
+      ],
+      "original": "../?bite=as-6-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-2-3",
+      "subject": "economics",
+      "title": "The factory that asked to be protected from a fair fight",
+      "topic": "Arguments for and against protectionism",
+      "refs": [
+        "CIE:6.2.3",
+        "IB:4.3.1",
+        "IGCSE:6.2.5"
+      ],
+      "original": "../?bite=as-6-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-3-1",
+      "subject": "economics",
+      "title": "Four ways money can arrive from abroad",
+      "topic": "Current account components",
+      "refs": [
+        "CIE:6.3.1",
+        "IGCSE:6.4.1"
+      ],
+      "original": "../?bite=as-6-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-3-2",
+      "subject": "economics",
+      "title": "The missing billions in the trade headline",
+      "topic": "Calculating current account balances",
+      "refs": [
+        "CIE:6.3.2"
+      ],
+      "original": "../?bite=as-6-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-3-3",
+      "subject": "economics",
+      "title": "The country with an appetite it couldn't afford from exports",
+      "topic": "Causes of current account imbalances",
+      "refs": [
+        "CIE:6.3.3",
+        "IB:4.6.3",
+        "IGCSE:6.4.2"
+      ],
+      "original": "../?bite=as-6-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-3-4",
+      "subject": "economics",
+      "title": "The country that bought tomorrow on credit",
+      "topic": "Consequences of imbalances",
+      "refs": [
+        "CIE:6.3.4",
+        "IB:4.6.4",
+        "IGCSE:6.4.3"
+      ],
+      "original": "../?bite=as-6-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-4-1",
+      "subject": "economics",
+      "title": "How £100 became $125 without making you richer",
+      "topic": "Exchange rate definition",
+      "refs": [
+        "CIE:6.4.1",
+        "IGCSE:6.3.1"
+      ],
+      "original": "../?bite=as-6-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-4-2",
+      "subject": "economics",
+      "title": "The place where people buy money with money",
+      "topic": "Floating exchange rate determination",
+      "refs": [
+        "CIE:6.4.2",
+        "IB:4.5.1",
+        "IGCSE:6.3.3"
+      ],
+      "original": "../?bite=as-6-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-4-3",
+      "subject": "economics",
+      "title": "The holiday that went on sale while you slept",
+      "topic": "Appreciation and depreciation",
+      "refs": [
+        "CIE:6.4.3"
+      ],
+      "original": "../?bite=as-6-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-4-4",
+      "subject": "economics",
+      "title": "The concert that made a currency more popular",
+      "topic": "Causes of floating exchange rate changes",
+      "refs": [
+        "CIE:6.4.4",
+        "IB:4.5.2"
+      ],
+      "original": "../?bite=as-6-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-4-5",
+      "subject": "economics",
+      "title": "The cheaper pound that helped and hurt the same factory",
+      "topic": "Exchange rates and AD/AS",
+      "refs": [
+        "CIE:6.4.5",
+        "IB:4.5.3",
+        "IGCSE:6.3.4"
+      ],
+      "original": "../?bite=as-6-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-5-1",
+      "subject": "economics",
+      "title": "Two identical deficits. Only one is frightening.",
+      "topic": "Current account stability",
+      "refs": [
+        "CIE:6.5.1"
+      ],
+      "original": "../?bite=as-6-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "as-6-5-2",
+      "subject": "economics",
+      "title": "Four ministers. One problem. Four opposite instincts.",
+      "topic": "Policies to adjust the current account",
+      "refs": [
+        "CIE:6.5.2",
+        "IGCSE:6.4.4"
+      ],
+      "original": "../?bite=as-6-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-1-1",
+      "subject": "economics",
+      "title": "The pizza slice that barely counted",
+      "topic": "Total and marginal utility",
+      "refs": [
+        "CIE:7.1.1"
+      ],
+      "original": "../?bite=a2-7-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-1-2",
+      "subject": "economics",
+      "title": "The free ice cream nobody wanted",
+      "topic": "Diminishing marginal utility",
+      "refs": [
+        "CIE:7.1.2",
+        "IB:2.1.3"
+      ],
+      "original": "../?bite=a2-7-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-1-3",
+      "subject": "economics",
+      "title": "The student who bought happiness with noodles",
+      "topic": "Equi-marginal principle",
+      "refs": [
+        "CIE:7.1.3"
+      ],
+      "original": "../?bite=a2-7-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-1-4",
+      "subject": "economics",
+      "title": "The badge that only became desirable at £10",
+      "topic": "Utility and individual demand",
+      "refs": [
+        "CIE:7.1.4"
+      ],
+      "original": "../?bite=a2-7-1-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-1-5",
+      "subject": "economics",
+      "title": "The expensive coffee that tasted exactly the same",
+      "topic": "Limits of utility theory",
+      "refs": [
+        "CIE:7.1.5",
+        "IB:2.4.1"
+      ],
+      "original": "../?bite=a2-7-1-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-2-1",
+      "subject": "economics",
+      "title": "Two perfect Saturdays. Only one can happen.",
+      "topic": "Indifference curves and budget constraints",
+      "refs": [
+        "CIE:7.2.1"
+      ],
+      "original": "../?bite=a2-7-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-2-2",
+      "subject": "economics",
+      "title": "The menu that doubled without adding a dish",
+      "topic": "Budget line changes",
+      "refs": [
+        "CIE:7.2.2"
+      ],
+      "original": "../?bite=a2-7-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-2-3",
+      "subject": "economics",
+      "title": "The rice that got dearer and sold MORE",
+      "topic": "Income and substitution effects",
+      "refs": [
+        "CIE:7.2.3",
+        "IB:2.1.2"
+      ],
+      "original": "../?bite=a2-7-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-2-4",
+      "subject": "economics",
+      "title": "The shopper whose preferences went in a circle",
+      "topic": "Indifference model limitations",
+      "refs": [
+        "CIE:7.2.4"
+      ],
+      "original": "../?bite=a2-7-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-1",
+      "subject": "economics",
+      "title": "The perfect factory making exactly the wrong thing",
+      "topic": "Productive and allocative efficiency",
+      "refs": [
+        "CIE:7.3.1"
+      ],
+      "original": "../?bite=a2-7-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-2",
+      "subject": "economics",
+      "title": "The loaf that wasn't worth baking",
+      "topic": "Efficiency conditions",
+      "refs": [
+        "CIE:7.3.2",
+        "IB:2.3.6"
+      ],
+      "original": "../?bite=a2-7-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-3",
+      "subject": "economics",
+      "title": "The lunch deal that made both children richer",
+      "topic": "Pareto optimality",
+      "refs": [
+        "CIE:7.3.3"
+      ],
+      "original": "../?bite=a2-7-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-4",
+      "subject": "economics",
+      "title": "The expensive mistakes a bicycle factory celebrated",
+      "topic": "Dynamic efficiency",
+      "refs": [
+        "CIE:7.3.4",
+        "IB:2.11.14"
+      ],
+      "original": "../?bite=a2-7-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-5",
+      "subject": "economics",
+      "title": "The £5 taxi with an invisible bill",
+      "topic": "Market failure",
+      "refs": [
+        "CIE:7.3.5",
+        "IB:2.8.1",
+        "IGCSE:2.9.1"
+      ],
+      "original": "../?bite=a2-7-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-3-6",
+      "subject": "economics",
+      "title": "The siren everybody wanted but nobody bought",
+      "topic": "Causes of market failure",
+      "refs": [
+        "CIE:7.3.6",
+        "IGCSE:2.9.3"
+      ],
+      "original": "../?bite=a2-7-3-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-1",
+      "subject": "economics",
+      "title": "The £8 shirt that really cost £11",
+      "topic": "Private, external and social costs",
+      "refs": [
+        "CIE:7.4.1",
+        "IB:2.8.2",
+        "IGCSE:2.9.2",
+        "CIE:7.4.4-focus-negative-production"
+      ],
+      "original": "../?bite=a2-7-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-2",
+      "subject": "economics",
+      "title": "The lesson that made strangers better off",
+      "topic": "Private, external and social benefits",
+      "refs": [
+        "CIE:7.4.2",
+        "IB:2.8.5",
+        "CIE:7.4.4-focus-positive-consumption-benefits",
+        "IGCSE:2.9.2-focus-positive-consumption-benefits"
+      ],
+      "original": "../?bite=a2-7-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-3",
+      "subject": "economics",
+      "title": "The garden party with two surprise guests",
+      "topic": "Positive and negative externalities",
+      "refs": [
+        "CIE:7.4.3"
+      ],
+      "original": "../?bite=a2-7-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-4",
+      "subject": "economics",
+      "title": "The four purchases with invisible audiences",
+      "topic": "Externalities in consumption and production",
+      "refs": [
+        "CIE:7.4.4"
+      ],
+      "original": "../?bite=a2-7-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-5",
+      "subject": "economics",
+      "title": "The profitable concert that left society poorer",
+      "topic": "Externalities and welfare loss",
+      "refs": [
+        "CIE:7.4.5",
+        "IB:2.8.6",
+        "IGCSE:2.9.4"
+      ],
+      "original": "../?bite=a2-7-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-6",
+      "subject": "economics",
+      "title": "The bike rider who became reckless after getting insured",
+      "topic": "Asymmetric information and moral hazard",
+      "refs": [
+        "CIE:7.4.6",
+        "IB:2.10.3"
+      ],
+      "original": "../?bite=a2-7-4-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-4-7",
+      "subject": "economics",
+      "title": "The bridge that lost to an ordinary bus lane",
+      "topic": "Cost-benefit analysis",
+      "refs": [
+        "CIE:7.4.7"
+      ],
+      "original": "../?bite=a2-7-4-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-1",
+      "subject": "economics",
+      "title": "The fifth chef who barely helped",
+      "topic": "Short-run production",
+      "refs": [
+        "CIE:7.5.1",
+        "IB:2.2.2"
+      ],
+      "original": "../?bite=a2-7-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-2",
+      "subject": "economics",
+      "title": "The café that lost £100 while selling nothing",
+      "topic": "Short-run costs",
+      "refs": [
+        "CIE:7.5.2",
+        "IB:2.2.3",
+        "IGCSE:3.6.1"
+      ],
+      "original": "../?bite=a2-7-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-3",
+      "subject": "economics",
+      "title": "The bakery where double meant two and a half",
+      "topic": "Long-run production and returns to scale",
+      "refs": [
+        "CIE:7.5.3"
+      ],
+      "original": "../?bite=a2-7-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-4",
+      "subject": "economics",
+      "title": "The brewery that didn't want to get bigger",
+      "topic": "Long-run costs and minimum efficient scale",
+      "refs": [
+        "CIE:7.5.4",
+        "IB:2.11.8"
+      ],
+      "original": "../?bite=a2-7-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-5",
+      "subject": "economics",
+      "title": "The school photo that got cheaper the more you ordered",
+      "topic": "Economies of scale",
+      "refs": [
+        "CIE:7.5.5"
+      ],
+      "original": "../?bite=a2-7-5-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-6",
+      "subject": "economics",
+      "title": "The tiny shoe factory that grew cheaper without growing",
+      "topic": "Internal and external economies",
+      "refs": [
+        "CIE:7.5.6"
+      ],
+      "original": "../?bite=a2-7-5-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-7",
+      "subject": "economics",
+      "title": "The meeting to arrange a meeting",
+      "topic": "Diseconomies of scale",
+      "refs": [
+        "CIE:7.5.7",
+        "IGCSE:3.4.3"
+      ],
+      "original": "../?bite=a2-7-5-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-8",
+      "subject": "economics",
+      "title": "The £9.60 jacket that only earned £6",
+      "topic": "Revenue calculations",
+      "refs": [
+        "CIE:7.5.8",
+        "IGCSE:3.6.3"
+      ],
+      "original": "../?bite=a2-7-5-8",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-9",
+      "subject": "economics",
+      "title": "The baker who earned zero and refused to quit",
+      "topic": "Normal, subnormal and supernormal profit",
+      "refs": [
+        "CIE:7.5.9",
+        "IB:2.11.4"
+      ],
+      "original": "../?bite=a2-7-5-9",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-5-10",
+      "subject": "economics",
+      "title": "The £400 day that left just £150",
+      "topic": "Calculating economic profit",
+      "refs": [
+        "CIE:7.5.10",
+        "IB:2.11.3"
+      ],
+      "original": "../?bite=a2-7-5-10",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-6-1",
+      "subject": "economics",
+      "title": "Four streets. Four different rules.",
+      "topic": "Market structures",
+      "refs": [
+        "CIE:7.6.1",
+        "IB:2.11.1"
+      ],
+      "original": "../?bite=a2-7-6-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-6-2",
+      "subject": "economics",
+      "title": "The café that charged more and kept its customers",
+      "topic": "Market structure characteristics",
+      "refs": [
+        "CIE:7.6.2",
+        "IB:2.11.12"
+      ],
+      "original": "../?bite=a2-7-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-6-3",
+      "subject": "economics",
+      "title": "The empty stall with a fortune waiting inside",
+      "topic": "Barriers to entry and exit",
+      "refs": [
+        "CIE:7.6.3",
+        "IB:2.11.6"
+      ],
+      "original": "../?bite=a2-7-6-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-6-4",
+      "subject": "economics",
+      "title": "The same decision four firms couldn't agree on",
+      "topic": "Firm performance across structures",
+      "refs": [
+        "CIE:7.6.4"
+      ],
+      "original": "../?bite=a2-7-6-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-6-5",
+      "subject": "economics",
+      "title": "The city with dozens of delivery firms and only four that mattered most",
+      "topic": "Concentration ratios",
+      "refs": [
+        "CIE:7.6.5",
+        "IB:2.11.11"
+      ],
+      "original": "../?bite=a2-7-6-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-7-1",
+      "subject": "economics",
+      "title": "The watchmaker who didn't want a big business",
+      "topic": "Why firms differ in size",
+      "refs": [
+        "CIE:7.7.1"
+      ],
+      "original": "../?bite=a2-7-7-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-7-2",
+      "subject": "economics",
+      "title": "The bakery that grew by selling ice cream",
+      "topic": "Organic growth and diversification",
+      "refs": [
+        "CIE:7.7.2"
+      ],
+      "original": "../?bite=a2-7-7-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-7-3",
+      "subject": "economics",
+      "title": "The pizza chain that bought its own flour",
+      "topic": "Mergers and takeovers",
+      "refs": [
+        "CIE:7.7.3",
+        "IGCSE:3.4.2"
+      ],
+      "original": "../?bite=a2-7-7-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-7-4",
+      "subject": "economics",
+      "title": "The price war that stopped too suddenly",
+      "topic": "Cartels",
+      "refs": [
+        "CIE:7.7.4",
+        "IB:2.11.10"
+      ],
+      "original": "../?bite=a2-7-7-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-7-5",
+      "subject": "economics",
+      "title": "The manager's success that cost shareholders",
+      "topic": "Principal–agent problem",
+      "refs": [
+        "CIE:7.7.5"
+      ],
+      "original": "../?bite=a2-7-7-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-8-1",
+      "subject": "economics",
+      "title": "The customer the sandwich shop refused to serve",
+      "topic": "Profit maximisation",
+      "refs": [
+        "CIE:7.8.1",
+        "IB:2.4.9"
+      ],
+      "original": "../?bite=a2-7-8-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-8-2",
+      "subject": "economics",
+      "title": "The app that threw a party for a loss",
+      "topic": "Alternative firm objectives",
+      "refs": [
+        "CIE:7.8.2",
+        "IB:2.4.10",
+        "IGCSE:3.6.5"
+      ],
+      "original": "../?bite=a2-7-8-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-8-3",
+      "subject": "economics",
+      "title": "Same concert. Same seat. Different price.",
+      "topic": "Price discrimination",
+      "refs": [
+        "CIE:7.8.3"
+      ],
+      "original": "../?bite=a2-7-8-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-8-4",
+      "subject": "economics",
+      "title": "The printer cheaper than its own ink",
+      "topic": "Pricing strategies",
+      "refs": [
+        "CIE:7.8.4"
+      ],
+      "original": "../?bite=a2-7-8-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-7-8-5",
+      "subject": "economics",
+      "title": "The café that got richer by charging less",
+      "topic": "Elasticity and total revenue",
+      "refs": [
+        "CIE:7.8.5",
+        "IB:2.5.4"
+      ],
+      "original": "../?bite=a2-7-8-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-1-1",
+      "subject": "economics",
+      "title": "Three solutions for the same cloud of smoke",
+      "topic": "Correcting market failure",
+      "refs": [
+        "CIE:8.1.1",
+        "IB:2.8.9",
+        "IGCSE:2.10.3"
+      ],
+      "original": "../?bite=a2-8-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-1-2",
+      "subject": "economics",
+      "title": "The bus nobody rode",
+      "topic": "Government failure",
+      "refs": [
+        "CIE:8.1.2"
+      ],
+      "original": "../?bite=a2-8-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-2-1",
+      "subject": "economics",
+      "title": "The identical glasses that made a school unfair",
+      "topic": "Equity versus equality",
+      "refs": [
+        "CIE:8.2.1",
+        "IB:3.4.1"
+      ],
+      "original": "../?bite=a2-8-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-2-2",
+      "subject": "economics",
+      "title": "The fair bonus that changed the work",
+      "topic": "Equity versus efficiency",
+      "refs": [
+        "CIE:8.2.2",
+        "IB:2.12.1"
+      ],
+      "original": "../?bite=a2-8-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-2-3",
+      "subject": "economics",
+      "title": "The family that wasn't starving but was still poor",
+      "topic": "Absolute and relative poverty",
+      "refs": [
+        "CIE:8.2.3",
+        "IB:3.4.5",
+        "IGCSE:5.2.1"
+      ],
+      "original": "../?bite=a2-8-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-2-4",
+      "subject": "economics",
+      "title": "The pay rise that vanished before payday",
+      "topic": "Poverty trap",
+      "refs": [
+        "CIE:8.2.4"
+      ],
+      "original": "../?bite=a2-8-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-2-5",
+      "subject": "economics",
+      "title": "The mayor who had to choose between dinner and tomorrow",
+      "topic": "Policies for equity",
+      "refs": [
+        "CIE:8.2.5",
+        "IB:3.4.11"
+      ],
+      "original": "../?bite=a2-8-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-1",
+      "subject": "economics",
+      "title": "The football match that hired a baker",
+      "topic": "Derived demand for labour",
+      "refs": [
+        "CIE:8.3.1"
+      ],
+      "original": "../?bite=a2-8-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-2",
+      "subject": "economics",
+      "title": "The machine that fired a barista and hired a technician",
+      "topic": "Determinants of labour demand",
+      "refs": [
+        "CIE:8.3.2",
+        "IGCSE:3.5.1"
+      ],
+      "original": "../?bite=a2-8-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-3",
+      "subject": "economics",
+      "title": "The hotel that hired more people before wages changed",
+      "topic": "Labour demand shifts and movements",
+      "refs": [
+        "CIE:8.3.3"
+      ],
+      "original": "../?bite=a2-8-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-4",
+      "subject": "economics",
+      "title": "The waiter who was worth £80 to his boss",
+      "topic": "Marginal revenue product",
+      "refs": [
+        "CIE:8.3.4"
+      ],
+      "original": "../?bite=a2-8-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-5",
+      "subject": "economics",
+      "title": "The town with hundreds of applicants and no chef",
+      "topic": "Determinants of labour supply",
+      "refs": [
+        "CIE:8.3.5"
+      ],
+      "original": "../?bite=a2-8-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-6",
+      "subject": "economics",
+      "title": "The hospital where the queue grew at the old salary",
+      "topic": "Labour supply shifts and movements",
+      "refs": [
+        "CIE:8.3.6"
+      ],
+      "original": "../?bite=a2-8-3-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-7",
+      "subject": "economics",
+      "title": "The farmer who couldn't find a worker for £8",
+      "topic": "Competitive wage determination",
+      "refs": [
+        "CIE:8.3.7"
+      ],
+      "original": "../?bite=a2-8-3-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-8",
+      "subject": "economics",
+      "title": "The island where the boss was almost the only buyer",
+      "topic": "Imperfect labour markets",
+      "refs": [
+        "CIE:8.3.8"
+      ],
+      "original": "../?bite=a2-8-3-8",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-9",
+      "subject": "economics",
+      "title": "The lighthouse keeper paid more for being lonely",
+      "topic": "Wage differentials",
+      "refs": [
+        "CIE:8.3.9",
+        "IGCSE:3.3.3"
+      ],
+      "original": "../?bite=a2-8-3-9",
+      "status": "pending"
+    },
+    {
+      "id": "a2-8-3-10",
+      "subject": "economics",
+      "title": "The footballer who would have played for much less",
+      "topic": "Transfer earnings and economic rent",
+      "refs": [
+        "CIE:8.3.10"
+      ],
+      "original": "../?bite=a2-8-3-10",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-1-1",
+      "subject": "economics",
+      "title": "The £100 that became more than £100 without being printed",
+      "topic": "Multiplier",
+      "refs": [
+        "CIE:9.1.1",
+        "IB:3.6.4"
+      ],
+      "original": "../?bite=a2-9-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-1-2",
+      "subject": "economics",
+      "title": "The new road that couldn't rescue the shops",
+      "topic": "Aggregate demand components",
+      "refs": [
+        "CIE:9.1.2",
+        "IB:3.2.2"
+      ],
+      "original": "../?bite=a2-9-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-1-3",
+      "subject": "economics",
+      "title": "The economy that settled for being half-empty",
+      "topic": "Equilibrium and full employment income",
+      "refs": [
+        "CIE:9.1.3"
+      ],
+      "original": "../?bite=a2-9-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-1",
+      "subject": "economics",
+      "title": "The restaurant that doubled in size without doubling dinner",
+      "topic": "Actual versus potential growth",
+      "refs": [
+        "CIE:9.2.1",
+        "IB:3.3.1"
+      ],
+      "original": "../?bite=a2-9-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-2",
+      "subject": "economics",
+      "title": "The hotel with too many rooms and the hotel with too few",
+      "topic": "Output gaps",
+      "refs": [
+        "CIE:9.2.2",
+        "IB:3.2.6"
+      ],
+      "original": "../?bite=a2-9-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-3",
+      "subject": "economics",
+      "title": "The town that kept changing its mind",
+      "topic": "Business cycle",
+      "refs": [
+        "CIE:9.2.3",
+        "IB:3.1.6"
+      ],
+      "original": "../?bite=a2-9-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-4",
+      "subject": "economics",
+      "title": "The mayor who had to choose between spending today and producing tomorrow",
+      "topic": "Growth policies",
+      "refs": [
+        "CIE:9.2.4",
+        "IB:3.7.4",
+        "IGCSE:4.5.5"
+      ],
+      "original": "../?bite=a2-9-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-5",
+      "subject": "economics",
+      "title": "The rich city that left its workers behind",
+      "topic": "Inclusive growth",
+      "refs": [
+        "CIE:9.2.5"
+      ],
+      "original": "../?bite=a2-9-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-2-6",
+      "subject": "economics",
+      "title": "The village that sold its future for one good year",
+      "topic": "Sustainable growth",
+      "refs": [
+        "CIE:9.2.6"
+      ],
+      "original": "../?bite=a2-9-2-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-1",
+      "subject": "economics",
+      "title": "The city with plenty of jobs and five people still looking",
+      "topic": "Full employment",
+      "refs": [
+        "CIE:9.3.1"
+      ],
+      "original": "../?bite=a2-9-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-2",
+      "subject": "economics",
+      "title": "The recession that ended but didn't leave",
+      "topic": "Equilibrium, disequilibrium unemployment and hysteresis",
+      "refs": [
+        "CIE:9.3.2"
+      ],
+      "original": "../?bite=a2-9-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-3",
+      "subject": "economics",
+      "title": "Same situation. Different choice.",
+      "topic": "Voluntary and involuntary unemployment",
+      "refs": [
+        "CIE:9.3.3"
+      ],
+      "original": "../?bite=a2-9-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-4",
+      "subject": "economics",
+      "title": "The jobs board that never became empty",
+      "topic": "Natural rate of unemployment",
+      "refs": [
+        "CIE:9.3.4",
+        "IB:3.3.6"
+      ],
+      "original": "../?bite=a2-9-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-5",
+      "subject": "economics",
+      "title": "The town with fewer jobseekers and fewer workers",
+      "topic": "Employment patterns and trends",
+      "refs": [
+        "CIE:9.3.5"
+      ],
+      "original": "../?bite=a2-9-3-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-6",
+      "subject": "economics",
+      "title": "The job that was only a ferry ride and five qualifications away",
+      "topic": "Labour mobility",
+      "refs": [
+        "CIE:9.3.6",
+        "IGCSE:3.3.4"
+      ],
+      "original": "../?bite=a2-9-3-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-3-7",
+      "subject": "economics",
+      "title": "The mayor who couldn't rescue two jobseekers with one cheque",
+      "topic": "Unemployment policies",
+      "refs": [
+        "CIE:9.3.7",
+        "IGCSE:4.6.5"
+      ],
+      "original": "../?bite=a2-9-3-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-1",
+      "subject": "economics",
+      "title": "The chicken that couldn't buy a haircut",
+      "topic": "Money functions and characteristics",
+      "refs": [
+        "CIE:9.4.1",
+        "IGCSE:3.1.1"
+      ],
+      "original": "../?bite=a2-9-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-2",
+      "subject": "economics",
+      "title": "The £50 that never touched a wallet",
+      "topic": "Money supply",
+      "refs": [
+        "CIE:9.4.2"
+      ],
+      "original": "../?bite=a2-9-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-3",
+      "subject": "economics",
+      "title": "The village that doubled its money and doubled its prices",
+      "topic": "Quantity theory of money",
+      "refs": [
+        "CIE:9.4.3"
+      ],
+      "original": "../?bite=a2-9-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-4",
+      "subject": "economics",
+      "title": "The bank that created money without printing it",
+      "topic": "Commercial bank functions",
+      "refs": [
+        "CIE:9.4.4"
+      ],
+      "original": "../?bite=a2-9-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-5",
+      "subject": "economics",
+      "title": "The dollars that changed a domestic bank account",
+      "topic": "Money supply in an open economy",
+      "refs": [
+        "CIE:9.4.5"
+      ],
+      "original": "../?bite=a2-9-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-6",
+      "subject": "economics",
+      "title": "The price-rise cure that couldn't create electricity",
+      "topic": "Anti-inflation policies",
+      "refs": [
+        "CIE:9.4.6",
+        "IGCSE:4.7.5"
+      ],
+      "original": "../?bite=a2-9-4-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-7",
+      "subject": "economics",
+      "title": "The saver who chose to earn no interest",
+      "topic": "Liquidity preference",
+      "refs": [
+        "CIE:9.4.7"
+      ],
+      "original": "../?bite=a2-9-4-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-9-4-8",
+      "subject": "economics",
+      "title": "One borrowing cost. Two economists. Two markets.",
+      "topic": "Interest rate determination",
+      "refs": [
+        "CIE:9.4.8"
+      ],
+      "original": "../?bite=a2-9-4-8",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-1-1",
+      "subject": "economics",
+      "title": "The minister who could never make all six clocks behave",
+      "topic": "Macroeconomic objectives",
+      "refs": [
+        "CIE:10.1.1"
+      ],
+      "original": "../?bite=a2-10-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-2-1",
+      "subject": "economics",
+      "title": "The pound that lost value twice",
+      "topic": "Internal and external value of money",
+      "refs": [
+        "CIE:10.2.1"
+      ],
+      "original": "../?bite=a2-10-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-2-2",
+      "subject": "economics",
+      "title": "The export boom that raised prices at home",
+      "topic": "Balance of payments and inflation",
+      "refs": [
+        "CIE:10.2.2"
+      ],
+      "original": "../?bite=a2-10-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-2-3",
+      "subject": "economics",
+      "title": "The restaurant that became too busy for its own good",
+      "topic": "Growth and inflation",
+      "refs": [
+        "CIE:10.2.3"
+      ],
+      "original": "../?bite=a2-10-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-2-4",
+      "subject": "economics",
+      "title": "The boom that filled ships in the wrong direction",
+      "topic": "Growth and external balance",
+      "refs": [
+        "CIE:10.2.4"
+      ],
+      "original": "../?bite=a2-10-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-2-5",
+      "subject": "economics",
+      "title": "The jobs boom that couldn't keep its promise",
+      "topic": "Inflation and unemployment",
+      "refs": [
+        "CIE:10.2.5",
+        "IB:3.3.16"
+      ],
+      "original": "../?bite=a2-10-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-3-1",
+      "subject": "economics",
+      "title": "The same medicine that helped one economy and failed another",
+      "topic": "Macroeconomic policy effectiveness",
+      "refs": [
+        "CIE:10.3.1",
+        "IB:3.6.6"
+      ],
+      "original": "../?bite=a2-10-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-3-2",
+      "subject": "economics",
+      "title": "The tax cut that fixed one problem and created another",
+      "topic": "Policy conflicts",
+      "refs": [
+        "CIE:10.3.2",
+        "IB:3.3.14"
+      ],
+      "original": "../?bite=a2-10-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-10-3-3",
+      "subject": "economics",
+      "title": "The government's late birthday present",
+      "topic": "Macroeconomic government failure",
+      "refs": [
+        "CIE:10.3.3"
+      ],
+      "original": "../?bite=a2-10-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-1-1",
+      "subject": "economics",
+      "title": "The American who bought a British promise",
+      "topic": "Balance of payments accounts",
+      "refs": [
+        "CIE:11.1.1",
+        "IB:4.6.1"
+      ],
+      "original": "../?bite=a2-11-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-1-2",
+      "subject": "economics",
+      "title": "The imported car with two reasons to cost more",
+      "topic": "Policies and external balance",
+      "refs": [
+        "CIE:11.1.2",
+        "IB:4.6.6"
+      ],
+      "original": "../?bite=a2-11-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-1-3",
+      "subject": "economics",
+      "title": "Two smaller import bills. One smaller shopping trolley.",
+      "topic": "Expenditure switching and reducing",
+      "refs": [
+        "CIE:11.1.3"
+      ],
+      "original": "../?bite=a2-11-1-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-2-1",
+      "subject": "economics",
+      "title": "The currency that was stronger and weaker at the same time",
+      "topic": "Measuring exchange rates",
+      "refs": [
+        "CIE:11.2.1"
+      ],
+      "original": "../?bite=a2-11-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-2-2",
+      "subject": "economics",
+      "title": "The central bank selling dollars to keep a promise",
+      "topic": "Fixed and managed exchange rates",
+      "refs": [
+        "CIE:11.2.2",
+        "IB:4.5.4"
+      ],
+      "original": "../?bite=a2-11-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-2-3",
+      "subject": "economics",
+      "title": "The price of foreign money changed by an announcement",
+      "topic": "Revaluation and devaluation",
+      "refs": [
+        "CIE:11.2.3"
+      ],
+      "original": "../?bite=a2-11-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-2-4",
+      "subject": "economics",
+      "title": "The same currency panic that hit two islands differently",
+      "topic": "Exchange rate systems compared",
+      "refs": [
+        "CIE:11.2.4",
+        "IB:4.5.5"
+      ],
+      "original": "../?bite=a2-11-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-2-5",
+      "subject": "economics",
+      "title": "The cheaper currency that made the trade deficit WORSE",
+      "topic": "Marshall–Lerner and J-curve",
+      "refs": [
+        "CIE:11.2.5",
+        "IB:4.6.7"
+      ],
+      "original": "../?bite=a2-11-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-3-1",
+      "subject": "economics",
+      "title": "Same income. Different futures.",
+      "topic": "Development classifications",
+      "refs": [
+        "CIE:11.3.1",
+        "IB:4.7.3"
+      ],
+      "original": "../?bite=a2-11-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-3-2",
+      "subject": "economics",
+      "title": "The country that changed category overnight without changing lives",
+      "topic": "National income classifications",
+      "refs": [
+        "CIE:11.3.2",
+        "IB:4.8.1"
+      ],
+      "original": "../?bite=a2-11-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-3-3",
+      "subject": "economics",
+      "title": "The rich town with the shorter life",
+      "topic": "Development and living-standard indicators",
+      "refs": [
+        "CIE:11.3.3",
+        "IB:4.8.2",
+        "IGCSE:5.1.1"
+      ],
+      "original": "../?bite=a2-11-3-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-3-4",
+      "subject": "economics",
+      "title": "The city that grew 5% and got poorer per person",
+      "topic": "Comparing growth and living standards",
+      "refs": [
+        "CIE:11.3.4",
+        "IB:4.8.3"
+      ],
+      "original": "../?bite=a2-11-3-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-4-1",
+      "subject": "economics",
+      "title": "The school that became a retirement centre",
+      "topic": "Population growth and structure",
+      "refs": [
+        "CIE:11.4.1",
+        "IGCSE:5.3.2"
+      ],
+      "original": "../?bite=a2-11-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-4-2",
+      "subject": "economics",
+      "title": "The average citizen who didn't exist",
+      "topic": "Income distribution",
+      "refs": [
+        "CIE:11.4.2",
+        "IB:3.4.3"
+      ],
+      "original": "../?bite=a2-11-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-4-3",
+      "subject": "economics",
+      "title": "Three generations. Three completely different jobs.",
+      "topic": "Economic structure",
+      "refs": [
+        "CIE:11.4.3"
+      ],
+      "original": "../?bite=a2-11-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-1",
+      "subject": "economics",
+      "title": "The free water pump that became useless",
+      "topic": "International aid",
+      "refs": [
+        "CIE:11.5.1",
+        "IB:4.10.5"
+      ],
+      "original": "../?bite=a2-11-5-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-2",
+      "subject": "economics",
+      "title": "The coffee grower who wanted a piece of the café price",
+      "topic": "Trade and investment in development",
+      "refs": [
+        "CIE:11.5.2",
+        "IB:4.10.1"
+      ],
+      "original": "../?bite=a2-11-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-3",
+      "subject": "economics",
+      "title": "The factory that gave one family a job and cost another a customer",
+      "topic": "Multinational companies",
+      "refs": [
+        "CIE:11.5.3",
+        "IGCSE:6.2.3"
+      ],
+      "original": "../?bite=a2-11-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-4",
+      "subject": "economics",
+      "title": "The investor who bought a say in someone else's factory",
+      "topic": "Foreign direct investment",
+      "refs": [
+        "CIE:11.5.4",
+        "IB:4.10.4"
+      ],
+      "original": "../?bite=a2-11-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-5",
+      "subject": "economics",
+      "title": "The unchanged debt that suddenly got bigger",
+      "topic": "External debt",
+      "refs": [
+        "CIE:11.5.5",
+        "IB:4.9.5"
+      ],
+      "original": "../?bite=a2-11-5-5",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-6",
+      "subject": "economics",
+      "title": "The country that had money but couldn't pay for imports",
+      "topic": "International Monetary Fund",
+      "refs": [
+        "CIE:11.5.6",
+        "IB:4.10.6"
+      ],
+      "original": "../?bite=a2-11-5-6",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-5-7",
+      "subject": "economics",
+      "title": "The road that couldn't pay back by Friday",
+      "topic": "World Bank",
+      "refs": [
+        "CIE:11.5.7",
+        "IB:4.10.7"
+      ],
+      "original": "../?bite=a2-11-5-7",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-6-1",
+      "subject": "economics",
+      "title": "The phone that belonged to no single country",
+      "topic": "Globalisation",
+      "refs": [
+        "CIE:11.6.1",
+        "IGCSE:6.2.1"
+      ],
+      "original": "../?bite=a2-11-6-1",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-6-2",
+      "subject": "economics",
+      "title": "The border that disappeared one rule at a time",
+      "topic": "Economic integration",
+      "refs": [
+        "CIE:11.6.2",
+        "IB:4.4.2"
+      ],
+      "original": "../?bite=a2-11-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "a2-11-6-3",
+      "subject": "economics",
+      "title": "The cheaper import that cost more to make",
+      "topic": "Trade creation and diversion",
+      "refs": [
+        "CIE:11.6.3"
+      ],
+      "original": "../?bite=a2-11-6-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-1-2-3",
+      "subject": "economics",
+      "title": "Three doctors for one sick economy",
+      "topic": "Evolution of economic thinking",
+      "refs": [
+        "IB:1.2.3"
+      ],
+      "original": "../?bite=ib-1-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-1-2-4",
+      "subject": "economics",
+      "title": "The washing machine designed to come back",
+      "topic": "Circular economy",
+      "refs": [
+        "IB:1.2.4"
+      ],
+      "original": "../?bite=ib-1-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-2-1",
+      "subject": "economics",
+      "title": "The strawberries that weren't worth picking at £2",
+      "topic": "Law of supply",
+      "refs": [
+        "IB:2.2.1"
+      ],
+      "original": "../?bite=ib-2-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-2-4",
+      "subject": "economics",
+      "title": "The three bakers whose loaves added up to a surprise",
+      "topic": "Individual and market supply",
+      "refs": [
+        "IB:2.2.4",
+        "IGCSE:2.3.1"
+      ],
+      "original": "../?bite=ib-2-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-3-7",
+      "subject": "economics",
+      "title": "The £20 umbrella that made two strangers gain",
+      "topic": "Calculating community surplus",
+      "refs": [
+        "IB:2.3.7"
+      ],
+      "original": "../?bite=ib-2-3-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-2",
+      "subject": "economics",
+      "title": "The fake £200 price tag that made £80 attractive",
+      "topic": "Anchoring and heuristics",
+      "refs": [
+        "IB:2.4.2"
+      ],
+      "original": "../?bite=ib-2-4-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-3",
+      "subject": "economics",
+      "title": "The flight that became safer without becoming safer",
+      "topic": "Framing and availability",
+      "refs": [
+        "IB:2.4.3"
+      ],
+      "original": "../?bite=ib-2-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-4",
+      "subject": "economics",
+      "title": "The laptop student who deliberately stopped looking",
+      "topic": "Bounded rationality",
+      "refs": [
+        "IB:2.4.4"
+      ],
+      "original": "../?bite=ib-2-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-5",
+      "subject": "economics",
+      "title": "The Friday-night thief who was actually Leo",
+      "topic": "Bounded self-control",
+      "refs": [
+        "IB:2.4.5"
+      ],
+      "original": "../?bite=ib-2-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-6",
+      "subject": "economics",
+      "title": "The wallet that made keeping money feel wrong",
+      "topic": "Bounded selfishness",
+      "refs": [
+        "IB:2.4.6"
+      ],
+      "original": "../?bite=ib-2-4-6",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-7",
+      "subject": "economics",
+      "title": "The cheapest-looking phone with an invisible price tag",
+      "topic": "Imperfect information and consumer choices",
+      "refs": [
+        "IB:2.4.7"
+      ],
+      "original": "../?bite=ib-2-4-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-4-8",
+      "subject": "economics",
+      "title": "The pension nobody joined until doing nothing joined it",
+      "topic": "Choice architecture",
+      "refs": [
+        "IB:2.4.8"
+      ],
+      "original": "../?bite=ib-2-4-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-5-8",
+      "subject": "economics",
+      "title": "The rich town that ate nearly the same rice but flew more",
+      "topic": "Income elasticity and sectoral change",
+      "refs": [
+        "IB:2.5.8"
+      ],
+      "original": "../?bite=ib-2-5-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-6-5",
+      "subject": "economics",
+      "title": "The chocolate price that a shoemaker could have fixed faster",
+      "topic": "Commodity supply volatility",
+      "refs": [
+        "IB:2.6.5"
+      ],
+      "original": "../?bite=ib-2-6-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-7-7",
+      "subject": "economics",
+      "title": "The £2 charge that made money and destroyed trade",
+      "topic": "Indirect tax and welfare calculations",
+      "refs": [
+        "IB:2.7.7"
+      ],
+      "original": "../?bite=ib-2-7-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-8-3",
+      "subject": "economics",
+      "title": "The bargain speaker whose bill arrived next door",
+      "topic": "Negative consumption externalities",
+      "refs": [
+        "IB:2.8.3",
+        "CIE:7.4.4-focus-negative-consumption",
+        "IGCSE:2.9.2-focus-negative-consumption"
+      ],
+      "original": "../?bite=ib-2-8-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-8-4",
+      "subject": "economics",
+      "title": "The laboratory that helped its competitors for free",
+      "topic": "Positive production externalities",
+      "refs": [
+        "IB:2.8.4",
+        "CIE:7.4.4-focus-positive-production",
+        "IGCSE:2.9.2-focus-positive-production"
+      ],
+      "original": "../?bite=ib-2-8-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-8-7",
+      "subject": "economics",
+      "title": "The lake everyone loved to death",
+      "topic": "Common pool resources",
+      "refs": [
+        "IB:2.8.7"
+      ],
+      "original": "../?bite=ib-2-8-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-8-8",
+      "subject": "economics",
+      "title": "The cleaner factory that made money selling unused pollution",
+      "topic": "Carbon taxes and tradable permits",
+      "refs": [
+        "IB:2.8.8"
+      ],
+      "original": "../?bite=ib-2-8-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-8-10",
+      "subject": "economics",
+      "title": "The island that cleaned its air and still faced rising seas",
+      "topic": "International environmental cooperation",
+      "refs": [
+        "IB:2.8.10"
+      ],
+      "original": "../?bite=ib-2-8-10",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-10-1",
+      "subject": "economics",
+      "title": "The good cars that disappeared from the showroom",
+      "topic": "Asymmetric information",
+      "refs": [
+        "IB:2.10.1"
+      ],
+      "original": "../?bite=ib-2-10-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-10-2",
+      "subject": "economics",
+      "title": "The insurance club that drove out healthy people",
+      "topic": "Adverse selection",
+      "refs": [
+        "IB:2.10.2",
+        "CIE:7.4.6-focus-adverse-selection"
+      ],
+      "original": "../?bite=ib-2-10-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-2",
+      "subject": "economics",
+      "title": "The strawberry stall that advertised its own competition",
+      "topic": "Perfect competition in the long run",
+      "refs": [
+        "IB:2.11.2"
+      ],
+      "original": "../?bite=ib-2-11-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-5",
+      "subject": "economics",
+      "title": "The lease that locked a factory into the wrong size",
+      "topic": "Short-run and long-run costs",
+      "refs": [
+        "IB:2.11.5"
+      ],
+      "original": "../?bite=ib-2-11-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-7",
+      "subject": "economics",
+      "title": "The theatre that refused to sell empty seats",
+      "topic": "Monopoly and welfare loss",
+      "refs": [
+        "IB:2.11.7"
+      ],
+      "original": "../?bite=ib-2-11-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-9",
+      "subject": "economics",
+      "title": "The burger shops that both wished they hadn't advertised",
+      "topic": "Oligopoly and game theory",
+      "refs": [
+        "IB:2.11.9"
+      ],
+      "original": "../?bite=ib-2-11-9",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-13",
+      "subject": "economics",
+      "title": "The price war without a price change",
+      "topic": "Non-price competition",
+      "refs": [
+        "IB:2.11.13"
+      ],
+      "original": "../?bite=ib-2-11-13",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-15",
+      "subject": "economics",
+      "title": "The expensive coffee with an empty chair",
+      "topic": "Market power and efficiency",
+      "refs": [
+        "IB:2.11.15"
+      ],
+      "original": "../?bite=ib-2-11-15",
+      "status": "pending"
+    },
+    {
+      "id": "ib-2-11-16",
+      "subject": "economics",
+      "title": "The broadband company that owned both of your choices",
+      "topic": "Regulating market power",
+      "refs": [
+        "IB:2.11.16",
+        "IGCSE:3.7.2"
+      ],
+      "original": "../?bite=ib-2-11-16",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-1-5",
+      "subject": "economics",
+      "title": "The £1,000 that bought two different lives",
+      "topic": "Purchasing power parity",
+      "refs": [
+        "IB:3.1.5"
+      ],
+      "original": "../?bite=ib-3-1-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-1-7",
+      "subject": "economics",
+      "title": "The storm that made the economy look richer",
+      "topic": "GDP and economic well-being",
+      "refs": [
+        "IB:3.1.7"
+      ],
+      "original": "../?bite=ib-3-1-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-1-8",
+      "subject": "economics",
+      "title": "The town that got richer and felt worse",
+      "topic": "Alternative well-being measures",
+      "refs": [
+        "IB:3.1.8"
+      ],
+      "original": "../?bite=ib-3-1-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-2-9",
+      "subject": "economics",
+      "title": "The empty shop that two economists told to wait and not wait",
+      "topic": "Keynesian and classical equilibrium",
+      "refs": [
+        "IB:3.2.9"
+      ],
+      "original": "../?bite=ib-3-2-9",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-3-10",
+      "subject": "economics",
+      "title": "The average price rise that wasn't zero",
+      "topic": "Weighted price index",
+      "refs": [
+        "IB:3.3.10"
+      ],
+      "original": "../?bite=ib-3-3-10",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-3-13",
+      "subject": "economics",
+      "title": "The fridge nobody bought because it was getting cheaper",
+      "topic": "Deflation and its costs",
+      "refs": [
+        "IB:3.3.13",
+        "CIE:4.6.1-focus-deflation-effects",
+        "IGCSE:4.7.1-focus-deflation-effects"
+      ],
+      "original": "../?bite=ib-3-3-13",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-4-4",
+      "subject": "economics",
+      "title": "The £100 that revealed who didn't share in it",
+      "topic": "Constructing a Lorenz curve",
+      "refs": [
+        "IB:3.4.4"
+      ],
+      "original": "../?bite=ib-3-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-4-6",
+      "subject": "economics",
+      "title": "The two families who earned the same but didn't live the same",
+      "topic": "Measuring poverty",
+      "refs": [
+        "IB:3.4.6"
+      ],
+      "original": "../?bite=ib-3-4-6",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-4-8",
+      "subject": "economics",
+      "title": "The student whose talent never reached the employer",
+      "topic": "Effects of inequality and poverty",
+      "refs": [
+        "IB:3.4.8"
+      ],
+      "original": "../?bite=ib-3-4-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-4-10",
+      "subject": "economics",
+      "title": "The 20% charge that wasn't 20%",
+      "topic": "Tax and average tax rate",
+      "refs": [
+        "IB:3.4.10"
+      ],
+      "original": "../?bite=ib-3-4-10",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-5-4",
+      "subject": "economics",
+      "title": "The savings account that gained money and lost value",
+      "topic": "Real and nominal interest rates",
+      "refs": [
+        "IB:3.5.4"
+      ],
+      "original": "../?bite=ib-3-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-5-7",
+      "subject": "economics",
+      "title": "The cheap loan that nobody wanted",
+      "topic": "Monetary policy strengths and limitations",
+      "refs": [
+        "IB:3.5.7"
+      ],
+      "original": "../?bite=ib-3-5-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-3-6-5",
+      "subject": "economics",
+      "title": "The £100 that grew even after bits of it leaked away",
+      "topic": "Multiplier with leakages",
+      "refs": [
+        "IB:3.6.5"
+      ],
+      "original": "../?bite=ib-3-6-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-2-1",
+      "subject": "economics",
+      "title": "The foreign shoe that got £5 dearer at an invisible line",
+      "topic": "Tariffs and stakeholder effects",
+      "refs": [
+        "IB:4.2.1",
+        "IGCSE:6.2.6",
+        "CIE:6.2.2-focus-tariff",
+        "IGCSE:6.2.4-focus-tariff"
+      ],
+      "original": "../?bite=ib-4-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-2-2",
+      "subject": "economics",
+      "title": "The piece of paper worth more than the car order",
+      "topic": "Import quotas",
+      "refs": [
+        "IB:4.2.2",
+        "CIE:6.2.2-focus-quota",
+        "IGCSE:6.2.4-focus-quota"
+      ],
+      "original": "../?bite=ib-4-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-2-3",
+      "subject": "economics",
+      "title": "The export reward that frustrated local shoppers",
+      "topic": "Export subsidies",
+      "refs": [
+        "IB:4.2.3",
+        "CIE:6.2.2-focus-export-subsidy",
+        "IGCSE:6.2.4-focus-export-subsidy"
+      ],
+      "original": "../?bite=ib-4-2-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-2-4",
+      "subject": "economics",
+      "title": "The jar of jam that couldn't pass a border without a new label",
+      "topic": "Non-tariff barriers",
+      "refs": [
+        "IB:4.2.4",
+        "CIE:6.2.2-focus-admin-barriers",
+        "IGCSE:6.2.4-focus-admin-barriers"
+      ],
+      "original": "../?bite=ib-4-2-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-2-5",
+      "subject": "economics",
+      "title": "The £3 border charge that created £120 and destroyed £30",
+      "topic": "Calculating tariff welfare",
+      "refs": [
+        "IB:4.2.5"
+      ],
+      "original": "../?bite=ib-4-2-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-3-2",
+      "subject": "economics",
+      "title": "The battery factory that wanted five years to learn",
+      "topic": "Infant industry argument",
+      "refs": [
+        "IB:4.3.2",
+        "CIE:6.2.3-focus-infant-industry",
+        "IGCSE:6.2.5-focus-infant-industry"
+      ],
+      "original": "../?bite=ib-4-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-4-1",
+      "subject": "economics",
+      "title": "The coffee deal that outgrew two signatures",
+      "topic": "Trade agreement types",
+      "refs": [
+        "IB:4.4.1"
+      ],
+      "original": "../?bite=ib-4-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-4-3",
+      "subject": "economics",
+      "title": "The bigger market that forced a firm to buy dearer supplies",
+      "topic": "Regional integration benefits and costs",
+      "refs": [
+        "IB:4.4.3"
+      ],
+      "original": "../?bite=ib-4-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-4-4",
+      "subject": "economics",
+      "title": "The holiday that abolished exchange booths but not problems",
+      "topic": "Monetary union",
+      "refs": [
+        "IB:4.4.4"
+      ],
+      "original": "../?bite=ib-4-4-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-4-5",
+      "subject": "economics",
+      "title": "The shoe argument that didn't end in a trade war",
+      "topic": "World Trade Organization",
+      "refs": [
+        "IB:4.4.5"
+      ],
+      "original": "../?bite=ib-4-4-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-6-2",
+      "subject": "economics",
+      "title": "The country that bought £100 more than it sold and somehow paid for it",
+      "topic": "Balance of payments accounting",
+      "refs": [
+        "IB:4.6.2"
+      ],
+      "original": "../?bite=ib-4-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-6-5",
+      "subject": "economics",
+      "title": "The export success that might not deserve a celebration",
+      "topic": "Persistent current account surplus",
+      "refs": [
+        "IB:4.6.5"
+      ],
+      "original": "../?bite=ib-4-6-5",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-7-1",
+      "subject": "economics",
+      "title": "The gold mine that couldn't buy a schoolbook",
+      "topic": "Growth versus economic development",
+      "refs": [
+        "IB:4.7.1"
+      ],
+      "original": "../?bite=ib-4-7-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-7-2",
+      "subject": "economics",
+      "title": "The power station that passed one exam and failed another",
+      "topic": "Sustainable development and SDGs",
+      "refs": [
+        "IB:4.7.2"
+      ],
+      "original": "../?bite=ib-4-7-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-1",
+      "subject": "economics",
+      "title": "The family that couldn't afford the thing that would make it richer",
+      "topic": "Poverty cycle",
+      "refs": [
+        "IB:4.9.1",
+        "IGCSE:5.2.2"
+      ],
+      "original": "../?bite=ib-4-9-1",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-2",
+      "subject": "economics",
+      "title": "The free clinic that some people couldn't afford to visit",
+      "topic": "Unequal access to services",
+      "refs": [
+        "IB:4.9.2"
+      ],
+      "original": "../?bite=ib-4-9-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-3",
+      "subject": "economics",
+      "title": "The farmer whose best harvest nearly rotted",
+      "topic": "Human capital and infrastructure",
+      "refs": [
+        "IB:4.9.3"
+      ],
+      "original": "../?bite=ib-4-9-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-4",
+      "subject": "economics",
+      "title": "The school budget that depended on a metal price",
+      "topic": "Commodity dependence",
+      "refs": [
+        "IB:4.9.4"
+      ],
+      "original": "../?bite=ib-4-9-4",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-6",
+      "subject": "economics",
+      "title": "The entrepreneur who had customers but couldn't open",
+      "topic": "Institutions and corruption",
+      "refs": [
+        "IB:4.9.6"
+      ],
+      "original": "../?bite=ib-4-9-6",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-7",
+      "subject": "economics",
+      "title": "The village that threw away half its talent",
+      "topic": "Gender inequality and development",
+      "refs": [
+        "IB:4.9.7"
+      ],
+      "original": "../?bite=ib-4-9-7",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-9-8",
+      "subject": "economics",
+      "title": "The country with the mountain that made its fruit expensive",
+      "topic": "Geographic and environmental barriers",
+      "refs": [
+        "IB:4.9.8"
+      ],
+      "original": "../?bite=ib-4-9-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-10-2",
+      "subject": "economics",
+      "title": "The country that stopped betting everything on one crop",
+      "topic": "Export diversification",
+      "refs": [
+        "IB:4.10.2"
+      ],
+      "original": "../?bite=ib-4-10-2",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-10-3",
+      "subject": "economics",
+      "title": "The two towns that each had half a solution",
+      "topic": "Market-oriented versus interventionist development",
+      "refs": [
+        "IB:4.10.3"
+      ],
+      "original": "../?bite=ib-4-10-3",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-10-8",
+      "subject": "economics",
+      "title": "The tiny loan that bought a whole new future — or a new problem",
+      "topic": "Financial access and institutional reform",
+      "refs": [
+        "IB:4.10.8"
+      ],
+      "original": "../?bite=ib-4-10-8",
+      "status": "pending"
+    },
+    {
+      "id": "ib-4-10-9",
+      "subject": "economics",
+      "title": "The project that won on one scoreboard and lost on another",
+      "topic": "Evaluating development strategies and SDG progress",
+      "refs": [
+        "IB:4.10.9"
+      ],
+      "original": "../?bite=ib-4-10-9",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-2-1",
+      "subject": "economics",
+      "title": "The pay rise that emptied the shops",
+      "topic": "Household spending, saving and borrowing",
+      "refs": [
+        "IGCSE:3.2.1"
+      ],
+      "original": "../?bite=igcse-3-2-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-3-1",
+      "subject": "economics",
+      "title": "The student who turned down the bigger salary",
+      "topic": "Choice of occupation",
+      "refs": [
+        "IGCSE:3.3.1"
+      ],
+      "original": "../?bite=igcse-3-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-4-1",
+      "subject": "economics",
+      "title": "The sandwich with three different addresses",
+      "topic": "Types of firms",
+      "refs": [
+        "IGCSE:3.4.1"
+      ],
+      "original": "../?bite=igcse-3-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-5-2",
+      "subject": "economics",
+      "title": "The laundry that hired nobody",
+      "topic": "Labour-intensive and capital-intensive production",
+      "refs": [
+        "IGCSE:3.5.2"
+      ],
+      "original": "../?bite=igcse-3-5-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-5-3",
+      "subject": "economics",
+      "title": "The factory that did less and won",
+      "topic": "Production and productivity",
+      "refs": [
+        "IGCSE:3.5.3"
+      ],
+      "original": "../?bite=igcse-3-5-3",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-4-3",
+      "subject": "economics",
+      "title": "The stall that had too many drinks and too few drinks",
+      "topic": "Market disequilibrium",
+      "refs": [
+        "IGCSE:2.4.3"
+      ],
+      "original": "../?bite=igcse-2-4-3",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-1-2",
+      "subject": "economics",
+      "title": "The bank that doesn't have a queue",
+      "topic": "Central and commercial banks",
+      "refs": [
+        "IGCSE:3.1.2"
+      ],
+      "original": "../?bite=igcse-3-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-5-1-2",
+      "subject": "economics",
+      "title": "The millionaire's town with no dentist",
+      "topic": "Comparing living standards and income distribution",
+      "refs": [
+        "IGCSE:5.1.2"
+      ],
+      "original": "../?bite=igcse-5-1-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-5-3-1",
+      "subject": "economics",
+      "title": "The village that ran out of children",
+      "topic": "Factors affecting population growth",
+      "refs": [
+        "IGCSE:5.3.1"
+      ],
+      "original": "../?bite=igcse-5-3-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-5-4-1",
+      "subject": "economics",
+      "title": "The two villages that earned the same harvest",
+      "topic": "Differences in economic development",
+      "refs": [
+        "IGCSE:5.4.1"
+      ],
+      "original": "../?bite=igcse-5-4-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-6-3-2",
+      "subject": "economics",
+      "title": "The money that couldn't buy a holiday",
+      "topic": "Reasons for buying and selling foreign currencies",
+      "refs": [
+        "IGCSE:6.3.2"
+      ],
+      "original": "../?bite=igcse-6-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-6-2-2",
+      "subject": "economics",
+      "title": "The phone that travelled further than its owner",
+      "topic": "Causes and consequences of globalisation",
+      "refs": [
+        "IGCSE:6.2.2"
+      ],
+      "original": "../?bite=igcse-6-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-2-2",
+      "subject": "economics",
+      "title": "The ice cream that changed its mind without changing flavour",
+      "topic": "Movements along a demand curve",
+      "refs": [
+        "IGCSE:2.2.2"
+      ],
+      "original": "../?bite=igcse-2-2-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-3-2",
+      "subject": "economics",
+      "title": "The farmer who wanted to work on Saturday",
+      "topic": "Movements along a supply curve",
+      "refs": [
+        "IGCSE:2.3.2"
+      ],
+      "original": "../?bite=igcse-2-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-3-2",
+      "subject": "economics",
+      "title": "The pay rise that started in a queue",
+      "topic": "Wage determination",
+      "refs": [
+        "IGCSE:3.3.2"
+      ],
+      "original": "../?bite=igcse-3-3-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-4-5-4",
+      "subject": "economics",
+      "title": "The shopping centre that scared itself",
+      "topic": "Recession",
+      "refs": [
+        "IGCSE:4.5.4"
+      ],
+      "original": "../?bite=igcse-4-5-4",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-1-1",
+      "subject": "economics",
+      "title": "The fruit stall nobody planned",
+      "topic": "How markets allocate resources",
+      "refs": [
+        "IGCSE:2.1.1"
+      ],
+      "original": "../?bite=igcse-2-1-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-10-1",
+      "subject": "economics",
+      "title": "The town with two kinds of shopkeeper",
+      "topic": "Mixed economy",
+      "refs": [
+        "IGCSE:2.10.1"
+      ],
+      "original": "../?bite=igcse-2-10-1",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-2-10-2",
+      "subject": "economics",
+      "title": "The park that made the shops richer",
+      "topic": "Advantages and disadvantages of a mixed economy",
+      "refs": [
+        "IGCSE:2.10.2"
+      ],
+      "original": "../?bite=igcse-2-10-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-6-2",
+      "subject": "economics",
+      "title": "The café that got cheaper by selling more",
+      "topic": "Calculating production costs",
+      "refs": [
+        "IGCSE:3.6.2"
+      ],
+      "original": "../?bite=igcse-3-6-2",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-6-4",
+      "subject": "economics",
+      "title": "The cupcake stall that sold less and took more money",
+      "topic": "Calculating revenue",
+      "refs": [
+        "IGCSE:3.6.4"
+      ],
+      "original": "../?bite=igcse-3-6-4",
+      "status": "pending"
+    },
+    {
+      "id": "igcse-3-7-1",
+      "subject": "economics",
+      "title": "The café that couldn't raise its price",
+      "topic": "Competitive markets",
+      "refs": [
+        "IGCSE:3.7.1"
+      ],
+      "original": "../?bite=igcse-3-7-1",
+      "status": "pending"
+    },
+    {
+      "id": "focus-production-subsidy",
+      "subject": "economics",
+      "title": "The shoes that got cheaper without a cheaper factory",
+      "topic": "Production subsidies",
+      "refs": [
+        "CIE:6.2.2-focus-production-subsidy",
+        "IGCSE:6.2.4-focus-production-subsidy",
+        "IB:4.2.3-focus-production-subsidy"
+      ],
+      "original": "../?bite=focus-production-subsidy",
+      "status": "pending"
+    },
+    {
+      "id": "focus-embargo",
+      "subject": "economics",
+      "title": "The cargo that could not cross at any price",
+      "topic": "Embargoes",
+      "refs": [
+        "CIE:6.2.2-focus-embargo",
+        "IGCSE:6.2.4-focus-embargo",
+        "IB:4.2.4-focus-embargo"
+      ],
+      "original": "../?bite=focus-embargo",
+      "status": "pending"
+    },
+    {
+      "id": "focus-protect-jobs",
+      "subject": "economics",
+      "title": "The good news that cost ten apprenticeships",
+      "topic": "Protecting domestic employment",
+      "refs": [
+        "CIE:6.2.3-focus-protect-jobs",
+        "IGCSE:6.2.5-focus-protect-jobs",
+        "IB:4.3.1-focus-protect-jobs"
+      ],
+      "original": "../?bite=focus-protect-jobs",
+      "status": "pending"
+    },
+    {
+      "id": "focus-security",
+      "subject": "economics",
+      "title": "The hospital that could afford everything except delivery",
+      "topic": "Strategic industry protection",
+      "refs": [
+        "CIE:6.2.3-focus-security",
+        "IGCSE:6.2.5-focus-security",
+        "IB:4.3.1-focus-security"
+      ],
+      "original": "../?bite=focus-security",
+      "status": "pending"
+    },
+    {
+      "id": "focus-dumping",
+      "subject": "economics",
+      "title": "The bicycles that seemed too cheap to refuse",
+      "topic": "Anti-dumping protection",
+      "refs": [
+        "CIE:6.2.3-focus-dumping",
+        "IGCSE:6.2.5-focus-dumping",
+        "IB:4.3.1-focus-dumping"
+      ],
+      "original": "../?bite=focus-dumping",
+      "status": "pending"
+    },
+    {
+      "id": "focus-against-prices",
+      "subject": "economics",
+      "title": "The coat that made winter more expensive",
+      "topic": "Consumer costs of protection",
+      "refs": [
+        "CIE:6.2.3-focus-against-prices",
+        "IGCSE:6.2.5-focus-against-prices",
+        "IB:4.3.1-focus-against-prices"
+      ],
+      "original": "../?bite=focus-against-prices",
+      "status": "pending"
+    },
+    {
+      "id": "focus-retaliation",
+      "subject": "economics",
+      "title": "The apple farmer who paid for a steel dispute",
+      "topic": "Trade retaliation",
+      "refs": [
+        "CIE:6.2.3-focus-retaliation",
+        "IGCSE:6.2.5-focus-retaliation",
+        "IB:4.3.1-focus-retaliation"
+      ],
+      "original": "../?bite=focus-retaliation",
+      "status": "pending"
+    },
+    {
+      "id": "focus-inefficiency",
+      "subject": "economics",
+      "title": "The factory that stopped trying",
+      "topic": "Protection and productive inefficiency",
+      "refs": [
+        "CIE:6.2.3-focus-inefficiency",
+        "IGCSE:6.2.5-focus-inefficiency",
+        "IB:4.3.1-focus-inefficiency"
+      ],
+      "original": "../?bite=focus-inefficiency",
+      "status": "pending"
+    },
+    {
+      "id": "focus-direct-tax",
+      "subject": "economics",
+      "title": "The money that never reached payday",
+      "topic": "Direct taxes",
+      "refs": [
+        "CIE:5.2.4-focus-direct-tax",
+        "IGCSE:4.2.3-focus-direct-tax",
+        "IB:3.6.1-focus-direct-tax"
+      ],
+      "original": "../?bite=focus-direct-tax",
+      "status": "pending"
+    },
+    {
+      "id": "focus-indirect-tax",
+      "subject": "economics",
+      "title": "The café's invisible third customer",
+      "topic": "Indirect taxes",
+      "refs": [
+        "CIE:5.2.4-focus-indirect-tax",
+        "IGCSE:4.2.3-focus-indirect-tax",
+        "IB:3.6.1-focus-indirect-tax",
+        "CIE:3.2.1-focus-indirect-tax",
+        "IB:2.7.3-focus-indirect-tax"
+      ],
+      "original": "../?bite=focus-indirect-tax",
+      "status": "pending"
+    },
+    {
+      "id": "focus-ad-valorem",
+      "subject": "economics",
+      "title": "The two bags with very different bills",
+      "topic": "Ad valorem taxes",
+      "refs": [
+        "CIE:3.2.1-focus-ad-valorem",
+        "IB:2.7.3-focus-ad-valorem",
+        "IGCSE:4.2.3-focus-ad-valorem"
+      ],
+      "original": "../?bite=focus-ad-valorem",
+      "status": "pending"
+    },
+    {
+      "id": "focus-progressive",
+      "subject": "economics",
+      "title": "The person who paid more than twice as much on twice the income",
+      "topic": "Progressive taxation",
+      "refs": [
+        "CIE:5.2.4-focus-progressive",
+        "IGCSE:4.2.3-focus-progressive",
+        "IB:3.6.1-focus-progressive",
+        "CIE:3.3.4-focus-progressive",
+        "IB:3.4.9-focus-progressive"
+      ],
+      "original": "../?bite=focus-progressive",
+      "status": "pending"
+    },
+    {
+      "id": "focus-regressive",
+      "subject": "economics",
+      "title": "The identical checkout bill that hit one family harder",
+      "topic": "Regressive taxation",
+      "refs": [
+        "CIE:5.2.4-focus-regressive",
+        "IGCSE:4.2.3-focus-regressive",
+        "IB:3.6.1-focus-regressive",
+        "CIE:3.3.4-focus-regressive",
+        "IB:3.4.9-focus-regressive"
+      ],
+      "original": "../?bite=focus-regressive",
+      "status": "pending"
+    },
+    {
+      "id": "focus-proportional",
+      "subject": "economics",
+      "title": "The pay gap that a flat percentage could not close",
+      "topic": "Proportional taxation",
+      "refs": [
+        "CIE:5.2.4-focus-proportional",
+        "IGCSE:4.2.3-focus-proportional",
+        "IB:3.6.1-focus-proportional",
+        "CIE:3.3.4-focus-proportional",
+        "IB:3.4.9-focus-proportional"
+      ],
+      "original": "../?bite=focus-proportional",
+      "status": "pending"
+    },
+    {
+      "id": "focus-tax-incidence",
+      "subject": "economics",
+      "title": "The bakery that could not pass on the extra pound",
+      "topic": "Tax incidence and elasticity",
+      "refs": [
+        "CIE:3.2.1-focus-tax-incidence",
+        "IB:2.7.3-focus-tax-incidence",
+        "IGCSE:4.2.3-focus-tax-incidence"
+      ],
+      "original": "../?bite=focus-tax-incidence",
+      "status": "pending"
+    },
+    {
+      "id": "focus-price-ceiling",
+      "subject": "economics",
+      "title": "The cheaper flat that nobody could rent",
+      "topic": "Maximum prices",
+      "refs": [
+        "CIE:3.2.4-focus-price-ceiling",
+        "IB:2.7.2-focus-price-ceiling",
+        "IGCSE:2.10.3-focus-price-ceiling"
+      ],
+      "original": "../?bite=focus-price-ceiling",
+      "status": "pending"
+    },
+    {
+      "id": "focus-price-floor",
+      "subject": "economics",
+      "title": "The milk nobody was allowed to sell cheaply",
+      "topic": "Minimum prices",
+      "refs": [
+        "CIE:3.2.4-focus-price-floor",
+        "IB:2.7.2-focus-price-floor",
+        "IGCSE:2.10.3-focus-price-floor"
+      ],
+      "original": "../?bite=focus-price-floor",
+      "status": "pending"
+    },
+    {
+      "id": "focus-noise-regulation",
+      "subject": "economics",
+      "title": "The restaurant that was busy but made nobody sleep",
+      "topic": "Regulation of negative externalities",
+      "refs": [
+        "CIE:8.1.1-focus-noise-regulation",
+        "IGCSE:2.10.3-focus-noise-regulation",
+        "IB:2.8.9-focus-noise-regulation"
+      ],
+      "original": "../?bite=focus-noise-regulation",
+      "status": "pending"
+    },
+    {
+      "id": "focus-positive-consumption",
+      "subject": "economics",
+      "title": "The garden that made next door richer",
+      "topic": "Positive consumption externalities",
+      "refs": [
+        "CIE:7.4.4-focus-positive-consumption",
+        "IGCSE:2.9.2-focus-positive-consumption",
+        "IB:2.8.5-focus-positive-consumption"
+      ],
+      "original": "../?bite=focus-positive-consumption",
+      "status": "pending"
+    },
+    {
+      "id": "focus-carbon-tax",
+      "subject": "economics",
+      "title": "The pipe that suddenly became an expensive habit",
+      "topic": "Corrective carbon taxes",
+      "refs": [
+        "CIE:8.1.1-focus-carbon-tax",
+        "IGCSE:2.10.3-focus-carbon-tax",
+        "IB:2.8.9-focus-carbon-tax"
+      ],
+      "original": "../?bite=focus-carbon-tax",
+      "status": "pending"
+    },
+    {
+      "id": "focus-permits",
+      "subject": "economics",
+      "title": "The factory that made money by not using a licence",
+      "topic": "Tradable emissions permits",
+      "refs": [
+        "CIE:8.1.1-focus-permits",
+        "IB:2.8.8-focus-permits"
+      ],
+      "original": "../?bite=focus-permits",
+      "status": "pending"
+    },
+    {
+      "id": "focus-transport-subsidy",
+      "subject": "economics",
+      "title": "The bus ride that was worth more than its ticket",
+      "topic": "Subsidising positive externalities",
+      "refs": [
+        "CIE:8.1.1-focus-transport-subsidy",
+        "IGCSE:2.10.3-focus-transport-subsidy",
+        "IB:2.8.9-focus-transport-subsidy"
+      ],
+      "original": "../?bite=focus-transport-subsidy",
+      "status": "pending"
+    },
+    {
+      "id": "focus-frictional",
+      "subject": "economics",
+      "title": "The worker who quit on a Friday and started on a Monday, weeks later",
+      "topic": "Frictional unemployment",
+      "refs": [
+        "CIE:4.5.3-focus-frictional",
+        "IGCSE:4.6.3-focus-frictional",
+        "IB:3.3.5-focus-frictional"
+      ],
+      "original": "../?bite=focus-frictional",
+      "status": "pending"
+    },
+    {
+      "id": "focus-structural",
+      "subject": "economics",
+      "title": "The town with empty factories and unfilled jobs",
+      "topic": "Structural unemployment",
+      "refs": [
+        "CIE:4.5.3-focus-structural",
+        "IGCSE:4.6.3-focus-structural",
+        "IB:3.3.5-focus-structural"
+      ],
+      "original": "../?bite=focus-structural",
+      "status": "pending"
+    },
+    {
+      "id": "focus-cyclical",
+      "subject": "economics",
+      "title": "The shop assistants who did nothing wrong",
+      "topic": "Cyclical unemployment",
+      "refs": [
+        "CIE:4.5.3-focus-cyclical",
+        "IGCSE:4.6.3-focus-cyclical",
+        "IB:3.3.5-focus-cyclical"
+      ],
+      "original": "../?bite=focus-cyclical",
+      "status": "pending"
+    },
+    {
+      "id": "focus-seasonal",
+      "subject": "economics",
+      "title": "The hotel that hired and fired the same people every year",
+      "topic": "Seasonal unemployment",
+      "refs": [
+        "CIE:4.5.3-focus-seasonal",
+        "IGCSE:4.6.3-focus-seasonal",
+        "IB:3.3.5-focus-seasonal"
+      ],
+      "original": "../?bite=focus-seasonal",
+      "status": "pending"
+    },
+    {
+      "id": "focus-demand-pull",
+      "subject": "economics",
+      "title": "The shopping spree that made everyone feel poorer",
+      "topic": "Demand-pull inflation",
+      "refs": [
+        "CIE:4.6.4-focus-demand-pull",
+        "IGCSE:4.7.3-focus-demand-pull",
+        "IB:3.3.11-focus-demand-pull"
+      ],
+      "original": "../?bite=focus-demand-pull",
+      "status": "pending"
+    },
+    {
+      "id": "focus-cost-push",
+      "subject": "economics",
+      "title": "The chef who sold the same meals for more money but earned less",
+      "topic": "Cost-push inflation",
+      "refs": [
+        "CIE:4.6.4-focus-cost-push",
+        "IGCSE:4.7.3-focus-cost-push",
+        "IB:3.3.11-focus-cost-push"
+      ],
+      "original": "../?bite=focus-cost-push",
+      "status": "pending"
+    },
+    {
+      "id": "focus-deflation",
+      "subject": "economics",
+      "title": "The television bargain that made shoppers wait",
+      "topic": "Deflation",
+      "refs": [
+        "CIE:4.6.1-focus-deflation",
+        "IGCSE:4.7.1-focus-deflation",
+        "IB:3.3.8-focus-deflation"
+      ],
+      "original": "../?bite=focus-deflation",
+      "status": "pending"
+    },
+    {
+      "id": "focus-monetary-contraction",
+      "subject": "economics",
+      "title": "The house that became more expensive without changing its price",
+      "topic": "Contractionary monetary policy",
+      "refs": [
+        "CIE:5.3.3-focus-monetary-contraction",
+        "IGCSE:4.3.2-focus-monetary-contraction",
+        "IB:3.5.5-focus-monetary-contraction"
+      ],
+      "original": "../?bite=focus-monetary-contraction",
+      "status": "pending"
+    },
+    {
+      "id": "focus-monetary-expansion",
+      "subject": "economics",
+      "title": "The machine that the bank made worth buying",
+      "topic": "Expansionary monetary policy",
+      "refs": [
+        "CIE:5.3.3-focus-monetary-expansion",
+        "IGCSE:4.3.2-focus-monetary-expansion",
+        "IB:3.5.5-focus-monetary-expansion"
+      ],
+      "original": "../?bite=focus-monetary-expansion",
+      "status": "pending"
+    },
+    {
+      "id": "focus-training",
+      "subject": "economics",
+      "title": "The apprentice who made the whole workshop faster",
+      "topic": "Education and training as supply-side policy",
+      "refs": [
+        "CIE:5.4.3-focus-training",
+        "IGCSE:4.4.2-focus-training",
+        "IB:3.7.2-focus-training"
+      ],
+      "original": "../?bite=focus-training",
+      "status": "pending"
+    },
+    {
+      "id": "enterprise",
+      "subject": "business",
+      "title": "The £2 banana that became a £6 breakfast",
+      "topic": "Adding value and business activity",
+      "refs": [
+        "CIE:1.1.1",
+        "IGCSE:1.1.1",
+        "IB:1.1"
+      ],
+      "original": "../business/?bite=enterprise",
+      "status": "illustrated"
+    },
+    {
+      "id": "entrepreneur",
+      "subject": "business",
+      "title": "The employee who invented her own job",
+      "topic": "Entrepreneurship and intrapreneurship",
+      "refs": [
+        "CIE:1.1.2",
+        "IGCSE:1.3.1"
+      ],
+      "original": "../business/?bite=entrepreneur",
+      "status": "pending"
+    },
+    {
+      "id": "plan",
+      "subject": "business",
+      "title": "The brilliant shop nobody would lend to",
+      "topic": "Business planning",
+      "refs": [
+        "CIE:1.1.3",
+        "IB:tool-plan"
+      ],
+      "original": "../business/?bite=plan",
+      "status": "pending"
+    },
+    {
+      "id": "sectors",
+      "subject": "business",
+      "title": "The chair that had three jobs",
+      "topic": "Primary, secondary and tertiary sectors",
+      "refs": [
+        "CIE:1.2.1",
+        "IGCSE:1.2.1"
+      ],
+      "original": "../business/?bite=sectors",
+      "status": "pending"
+    },
+    {
+      "id": "ownership",
+      "subject": "business",
+      "title": "The pizza shop that almost cost a house",
+      "topic": "Business ownership and liability",
+      "refs": [
+        "CIE:1.2.2",
+        "IGCSE:1.4.1",
+        "IB:1.2"
+      ],
+      "original": "../business/?bite=ownership",
+      "status": "pending"
+    },
+    {
+      "id": "size",
+      "subject": "business",
+      "title": "The tiny company that was bigger than a factory",
+      "topic": "Measuring business size",
+      "refs": [
+        "CIE:1.3.1",
+        "IGCSE:1.3.2"
+      ],
+      "original": "../business/?bite=size",
+      "status": "pending"
+    },
+    {
+      "id": "small",
+      "subject": "business",
+      "title": "The little hotel that refused fifty new rooms",
+      "topic": "Small business advantages and limitations",
+      "refs": [
+        "CIE:1.3.2"
+      ],
+      "original": "../business/?bite=small",
+      "status": "pending"
+    },
+    {
+      "id": "growth",
+      "subject": "business",
+      "title": "The coffee shop that bought a rival's queue",
+      "topic": "Internal and external growth",
+      "refs": [
+        "CIE:1.3.3",
+        "IGCSE:1.3.3",
+        "IB:1.5"
+      ],
+      "original": "../business/?bite=growth",
+      "status": "pending"
+    },
+    {
+      "id": "objectives",
+      "subject": "business",
+      "title": "The shop that celebrated losing money",
+      "topic": "Business objectives",
+      "refs": [
+        "CIE:1.4.1",
+        "IGCSE:1.5.1",
+        "IB:1.3"
+      ],
+      "original": "../business/?bite=objectives",
+      "status": "pending"
+    },
+    {
+      "id": "decisions",
+      "subject": "business",
+      "title": "The target that sold the wrong shoes",
+      "topic": "Objectives and business decisions",
+      "refs": [
+        "CIE:1.4.2"
+      ],
+      "original": "../business/?bite=decisions",
+      "status": "pending"
+    },
+    {
+      "id": "stakeholders",
+      "subject": "business",
+      "title": "The factory everyone wanted to move except someone",
+      "topic": "Stakeholder interests",
+      "refs": [
+        "CIE:1.5.1",
+        "IGCSE:1.5.2",
+        "IB:1.4"
+      ],
+      "original": "../business/?bite=stakeholders",
+      "status": "pending"
+    },
+    {
+      "id": "influence",
+      "subject": "business",
+      "title": "The customer who stopped a whole production line",
+      "topic": "Stakeholder power",
+      "refs": [
+        "CIE:1.5.2"
+      ],
+      "original": "../business/?bite=influence",
+      "status": "pending"
+    },
+    {
+      "id": "hr",
+      "subject": "business",
+      "title": "The office that hired a person to help people leave",
+      "topic": "Human resource management",
+      "refs": [
+        "CIE:2.1.1",
+        "IB:2.1"
+      ],
+      "original": "../business/?bite=hr",
+      "status": "pending"
+    },
+    {
+      "id": "workforce",
+      "subject": "business",
+      "title": "The bakery with too many bakers",
+      "topic": "Workforce planning",
+      "refs": [
+        "CIE:2.1.2"
+      ],
+      "original": "../business/?bite=workforce",
+      "status": "pending"
+    },
+    {
+      "id": "recruit",
+      "subject": "business",
+      "title": "The best CV that failed the coffee test",
+      "topic": "Recruitment and selection",
+      "refs": [
+        "CIE:2.1.3",
+        "IGCSE:2.1.1"
+      ],
+      "original": "../business/?bite=recruit",
+      "status": "pending"
+    },
+    {
+      "id": "redundancy",
+      "subject": "business",
+      "title": "The excellent worker whose job disappeared",
+      "topic": "Redundancy and dismissal",
+      "refs": [
+        "CIE:2.1.4",
+        "IGCSE:2.2.4"
+      ],
+      "original": "../business/?bite=redundancy",
+      "status": "pending"
+    },
+    {
+      "id": "morale",
+      "subject": "business",
+      "title": "The warehouse that saved money by buying chairs",
+      "topic": "Employee welfare and morale",
+      "refs": [
+        "CIE:2.1.5"
+      ],
+      "original": "../business/?bite=morale",
+      "status": "pending"
+    },
+    {
+      "id": "training",
+      "subject": "business",
+      "title": "The apprentice who slowed down the fastest worker",
+      "topic": "Training and development",
+      "refs": [
+        "CIE:2.1.6",
+        "IGCSE:2.1.3"
+      ],
+      "original": "../business/?bite=training",
+      "status": "pending"
+    },
+    {
+      "id": "unions",
+      "subject": "business",
+      "title": "The complaint that became a negotiation",
+      "topic": "Trade unions and employee relations",
+      "refs": [
+        "CIE:2.1.7",
+        "IGCSE:2.2.5",
+        "IB:2.7"
+      ],
+      "original": "../business/?bite=unions",
+      "status": "pending"
+    },
+    {
+      "id": "motivation",
+      "subject": "business",
+      "title": "The shop that stopped replacing its staff",
+      "topic": "Employee motivation",
+      "refs": [
+        "CIE:2.2.1",
+        "IGCSE:2.4.1"
+      ],
+      "original": "../business/?bite=motivation",
+      "status": "pending"
+    },
+    {
+      "id": "needs",
+      "subject": "business",
+      "title": "The bonus nobody celebrated",
+      "topic": "Human needs and motivation",
+      "refs": [
+        "CIE:2.2.2"
+      ],
+      "original": "../business/?bite=needs",
+      "status": "pending"
+    },
+    {
+      "id": "theories",
+      "subject": "business",
+      "title": "The factory where money stopped working",
+      "topic": "Motivation theories",
+      "refs": [
+        "CIE:2.2.3"
+      ],
+      "original": "../business/?bite=theories",
+      "status": "pending"
+    },
+    {
+      "id": "methods",
+      "subject": "business",
+      "title": "The sales prize that made customers angry",
+      "topic": "Financial and non-financial motivation",
+      "refs": [
+        "CIE:2.2.4",
+        "IGCSE:2.4.2",
+        "IB:2.4"
+      ],
+      "original": "../business/?bite=methods",
+      "status": "pending"
+    },
+    {
+      "id": "management",
+      "subject": "business",
+      "title": "The restaurant that ran out of forks",
+      "topic": "Management functions",
+      "refs": [
+        "CIE:2.3.1",
+        "IGCSE:2.2.2"
+      ],
+      "original": "../business/?bite=management",
+      "status": "pending"
+    },
+    {
+      "id": "marketing-role",
+      "subject": "business",
+      "title": "The advert that nearly closed a café",
+      "topic": "The role of marketing",
+      "refs": [
+        "CIE:3.1.1",
+        "IGCSE:3.1.1",
+        "IB:4.1"
+      ],
+      "original": "../business/?bite=marketing-role",
+      "status": "pending"
+    },
+    {
+      "id": "demand",
+      "subject": "business",
+      "title": "The umbrella seller who hoped for rain",
+      "topic": "Demand and supply in business",
+      "refs": [
+        "CIE:3.1.2",
+        "IGCSE:3.1.2"
+      ],
+      "original": "../business/?bite=demand",
+      "status": "pending"
+    },
+    {
+      "id": "markets",
+      "subject": "business",
+      "title": "The company that grew and lost ground",
+      "topic": "Market size, growth and share",
+      "refs": [
+        "CIE:3.1.3"
+      ],
+      "original": "../business/?bite=markets",
+      "status": "pending"
+    },
+    {
+      "id": "b2b",
+      "subject": "business",
+      "title": "The identical coffee that needed two sales pitches",
+      "topic": "Consumer and industrial marketing",
+      "refs": [
+        "CIE:3.1.4"
+      ],
+      "original": "../business/?bite=b2b",
+      "status": "pending"
+    },
+    {
+      "id": "niche",
+      "subject": "business",
+      "title": "The bakery that wanted fewer customers",
+      "topic": "Mass and niche markets",
+      "refs": [
+        "CIE:3.1.5",
+        "IGCSE:3.1.3"
+      ],
+      "original": "../business/?bite=niche",
+      "status": "pending"
+    },
+    {
+      "id": "segment",
+      "subject": "business",
+      "title": "The gym that sold two completely different memberships",
+      "topic": "Market segmentation",
+      "refs": [
+        "CIE:3.1.6",
+        "IGCSE:3.1.4"
+      ],
+      "original": "../business/?bite=segment",
+      "status": "pending"
+    },
+    {
+      "id": "crm",
+      "subject": "business",
+      "title": "The customer who was more valuable after leaving",
+      "topic": "Customer relationship management",
+      "refs": [
+        "CIE:3.1.7"
+      ],
+      "original": "../business/?bite=crm",
+      "status": "pending"
+    },
+    {
+      "id": "research-purpose",
+      "subject": "business",
+      "title": "The café that almost built the wrong extension",
+      "topic": "Purpose of market research",
+      "refs": [
+        "CIE:3.2.1"
+      ],
+      "original": "../business/?bite=research-purpose",
+      "status": "pending"
+    },
+    {
+      "id": "research",
+      "subject": "business",
+      "title": "The survey that beat a national report",
+      "topic": "Primary and secondary market research",
+      "refs": [
+        "CIE:3.2.2",
+        "IGCSE:3.2.1",
+        "IB:4.4"
+      ],
+      "original": "../business/?bite=research",
+      "status": "pending"
+    },
+    {
+      "id": "sampling",
+      "subject": "business",
+      "title": "The 100% survey result that fooled a shopkeeper",
+      "topic": "Sampling",
+      "refs": [
+        "CIE:3.2.3"
+      ],
+      "original": "../business/?bite=sampling",
+      "status": "pending"
+    },
+    {
+      "id": "data",
+      "subject": "business",
+      "title": "The five-star product nobody wanted to buy again",
+      "topic": "Quantitative and qualitative market data",
+      "refs": [
+        "CIE:3.2.4"
+      ],
+      "original": "../business/?bite=data",
+      "status": "pending"
+    },
+    {
+      "id": "mix",
+      "subject": "business",
+      "title": "The luxury bag sold from a bargain bin",
+      "topic": "Marketing mix",
+      "refs": [
+        "CIE:3.3.1",
+        "IB:4.5"
+      ],
+      "original": "../business/?bite=mix",
+      "status": "pending"
+    },
+    {
+      "id": "product",
+      "subject": "business",
+      "title": "The phone case that refused to die",
+      "topic": "Product differentiation and life cycle",
+      "refs": [
+        "CIE:3.3.2",
+        "IGCSE:3.3.1"
+      ],
+      "original": "../business/?bite=product",
+      "status": "pending"
+    },
+    {
+      "id": "portfolio",
+      "subject": "business",
+      "title": "The boring product that paid for the exciting one",
+      "topic": "Product portfolio and BCG matrix",
+      "refs": [
+        "CIE:3.3.3",
+        "IB:tool-bcg"
+      ],
+      "original": "../business/?bite=portfolio",
+      "status": "pending"
+    },
+    {
+      "id": "price",
+      "subject": "business",
+      "title": "The cinema that sold more by charging less",
+      "topic": "Pricing methods",
+      "refs": [
+        "CIE:3.3.4",
+        "IGCSE:3.3.2"
+      ],
+      "original": "../business/?bite=price",
+      "status": "pending"
+    },
+    {
+      "id": "promotion",
+      "subject": "business",
+      "title": "The expensive billboard nobody remembered",
+      "topic": "Promotion methods",
+      "refs": [
+        "CIE:3.3.5",
+        "IGCSE:3.3.4"
+      ],
+      "original": "../business/?bite=promotion",
+      "status": "pending"
+    },
+    {
+      "id": "place",
+      "subject": "business",
+      "title": "The jam that travelled further than its maker",
+      "topic": "Distribution channels",
+      "refs": [
+        "CIE:3.3.6",
+        "IGCSE:3.3.3"
+      ],
+      "original": "../business/?bite=place",
+      "status": "pending"
+    },
+    {
+      "id": "transform",
+      "subject": "business",
+      "title": "The plank that became a desk",
+      "topic": "Operations and transformation",
+      "refs": [
+        "CIE:4.1.1",
+        "IGCSE:4.1.1",
+        "IB:5.1"
+      ],
+      "original": "../business/?bite=transform",
+      "status": "pending"
+    },
+    {
+      "id": "productivity",
+      "subject": "business",
+      "title": "The factory that made less and got better",
+      "topic": "Productivity and efficiency",
+      "refs": [
+        "CIE:4.1.2"
+      ],
+      "original": "../business/?bite=productivity",
+      "status": "pending"
+    },
+    {
+      "id": "intensity",
+      "subject": "business",
+      "title": "The laundry that hired a machine",
+      "topic": "Labour- and capital-intensive operations",
+      "refs": [
+        "CIE:4.1.3",
+        "IGCSE:4.2.1"
+      ],
+      "original": "../business/?bite=intensity",
+      "status": "pending"
+    },
+    {
+      "id": "methods-production",
+      "subject": "business",
+      "title": "The cake factory that refused a birthday order",
+      "topic": "Job, batch and flow production",
+      "refs": [
+        "CIE:4.1.4",
+        "IGCSE:4.1.2",
+        "IB:5.2"
+      ],
+      "original": "../business/?bite=methods-production",
+      "status": "pending"
+    },
+    {
+      "id": "inventory",
+      "subject": "business",
+      "title": "The shop that sold out of its bestseller and drowned in others",
+      "topic": "Inventory management",
+      "refs": [
+        "CIE:4.2.1"
+      ],
+      "original": "../business/?bite=inventory",
+      "status": "pending"
+    },
+    {
+      "id": "jit",
+      "subject": "business",
+      "title": "The factory that saved a warehouse and lost a day",
+      "topic": "Just-in-time inventory",
+      "refs": [
+        "CIE:4.2.2"
+      ],
+      "original": "../business/?bite=jit",
+      "status": "pending"
+    },
+    {
+      "id": "capacity",
+      "subject": "business",
+      "title": "The hotel that wanted empty rooms",
+      "topic": "Capacity utilisation",
+      "refs": [
+        "CIE:4.3.1"
+      ],
+      "original": "../business/?bite=capacity",
+      "status": "pending"
+    },
+    {
+      "id": "outsourcing",
+      "subject": "business",
+      "title": "The company that fired its delivery vans",
+      "topic": "Outsourcing",
+      "refs": [
+        "CIE:4.3.2"
+      ],
+      "original": "../business/?bite=outsourcing",
+      "status": "pending"
+    },
+    {
+      "id": "finance-need",
+      "subject": "business",
+      "title": "The shop that needed money before selling anything",
+      "topic": "Business finance needs",
+      "refs": [
+        "CIE:5.1.1",
+        "IGCSE:5.1.1",
+        "IB:3.1"
+      ],
+      "original": "../business/?bite=finance-need",
+      "status": "pending"
+    },
+    {
+      "id": "working-capital",
+      "subject": "business",
+      "title": "The warehouse full of money nobody could spend",
+      "topic": "Working capital",
+      "refs": [
+        "CIE:5.1.2"
+      ],
+      "original": "../business/?bite=working-capital",
+      "status": "pending"
+    },
+    {
+      "id": "ownership-finance",
+      "subject": "business",
+      "title": "The plumber who couldn't sell shares",
+      "topic": "Ownership and access to finance",
+      "refs": [
+        "CIE:5.2.1"
+      ],
+      "original": "../business/?bite=ownership-finance",
+      "status": "pending"
+    },
+    {
+      "id": "sources",
+      "subject": "business",
+      "title": "The director who refused free money",
+      "topic": "Internal and external finance",
+      "refs": [
+        "CIE:5.2.2",
+        "IGCSE:5.1.2",
+        "IB:3.2"
+      ],
+      "original": "../business/?bite=sources",
+      "status": "pending"
+    },
+    {
+      "id": "finance-factors",
+      "subject": "business",
+      "title": "The loan that lasted longer than the machine",
+      "topic": "Factors affecting finance choices",
+      "refs": [
+        "CIE:5.2.3"
+      ],
+      "original": "../business/?bite=finance-factors",
+      "status": "pending"
+    },
+    {
+      "id": "finance-select",
+      "subject": "business",
+      "title": "The ice cream seller who borrowed for winter",
+      "topic": "Selecting finance",
+      "refs": [
+        "CIE:5.2.4"
+      ],
+      "original": "../business/?bite=finance-select",
+      "status": "pending"
+    },
+    {
+      "id": "cash-flow",
+      "subject": "business",
+      "title": "The profitable café that couldn't pay its wages",
+      "topic": "Cash flow forecasting",
+      "refs": [
+        "CIE:5.3.1",
+        "IGCSE:5.2.1",
+        "IB:3.7"
+      ],
+      "original": "../business/?bite=cash-flow",
+      "status": "pending"
+    },
+    {
+      "id": "cost",
+      "subject": "business",
+      "title": "The empty café that cost £100",
+      "topic": "Costs and revenues",
+      "refs": [
+        "CIE:5.4.1",
+        "IGCSE:4.4.1",
+        "IB:3.3"
+      ],
+      "original": "../business/?bite=cost",
+      "status": "pending"
+    },
+    {
+      "id": "contribution",
+      "subject": "business",
+      "title": "The firm that happily accepted a cheap order",
+      "topic": "Full and contribution costing",
+      "refs": [
+        "CIE:5.4.2"
+      ],
+      "original": "../business/?bite=contribution",
+      "status": "pending"
+    },
+    {
+      "id": "cost-use",
+      "subject": "business",
+      "title": "The product a shop nearly cancelled by mistake",
+      "topic": "Using cost information",
+      "refs": [
+        "CIE:5.4.3"
+      ],
+      "original": "../business/?bite=cost-use",
+      "status": "pending"
+    },
+    {
+      "id": "break-even",
+      "subject": "business",
+      "title": "The 99th cupcake that still lost money",
+      "topic": "Break-even analysis",
+      "refs": [
+        "CIE:5.4.4",
+        "IGCSE:4.4.3",
+        "IB:5.5"
+      ],
+      "original": "../business/?bite=break-even",
+      "status": "pending"
+    },
+    {
+      "id": "budgets",
+      "subject": "business",
+      "title": "The shopping list that saved a department",
+      "topic": "Budgets",
+      "refs": [
+        "CIE:5.5.1",
+        "IB:3.9"
+      ],
+      "original": "../business/?bite=budgets",
+      "status": "pending"
+    },
+    {
+      "id": "variance",
+      "subject": "business",
+      "title": "The good news that wasn't good news",
+      "topic": "Budget variances",
+      "refs": [
+        "CIE:5.5.2"
+      ],
+      "original": "../business/?bite=variance",
+      "status": "pending"
+    },
+    {
+      "id": "political",
+      "subject": "business",
+      "title": "The advert that suddenly needed rewriting",
+      "topic": "Political and legal influences",
+      "refs": [
+        "CIE:6.1.1",
+        "IGCSE:3.4.1"
+      ],
+      "original": "../business/?bite=political",
+      "status": "pending"
+    },
+    {
+      "id": "economic",
+      "subject": "business",
+      "title": "The furniture shop that blamed the central bank",
+      "topic": "Economic influences on business",
+      "refs": [
+        "CIE:6.1.2",
+        "IGCSE:6.1.2"
+      ],
+      "original": "../business/?bite=economic",
+      "status": "pending"
+    },
+    {
+      "id": "social",
+      "subject": "business",
+      "title": "The toy shop that started selling puzzles to adults",
+      "topic": "Social and demographic change",
+      "refs": [
+        "CIE:6.1.3"
+      ],
+      "original": "../business/?bite=social",
+      "status": "pending"
+    },
+    {
+      "id": "technology",
+      "subject": "business",
+      "title": "The travel agent who survived the internet",
+      "topic": "Technological change",
+      "refs": [
+        "CIE:6.1.4"
+      ],
+      "original": "../business/?bite=technology",
+      "status": "pending"
+    },
+    {
+      "id": "competition",
+      "subject": "business",
+      "title": "The restaurant that lost its best dish",
+      "topic": "Competitors and suppliers",
+      "refs": [
+        "CIE:6.1.5"
+      ],
+      "original": "../business/?bite=competition",
+      "status": "pending"
+    },
+    {
+      "id": "international",
+      "subject": "business",
+      "title": "The factory with two passports",
+      "topic": "International business and multinational firms",
+      "refs": [
+        "CIE:6.1.6",
+        "IGCSE:6.2.2",
+        "IB:1.6"
+      ],
+      "original": "../business/?bite=international",
+      "status": "pending"
+    },
+    {
+      "id": "environment",
+      "subject": "business",
+      "title": "The factory that had to rethink its roof",
+      "topic": "Environmental influences",
+      "refs": [
+        "CIE:6.1.7",
+        "IGCSE:6.3.1"
+      ],
+      "original": "../business/?bite=environment",
+      "status": "pending"
+    },
+    {
+      "id": "strategy",
+      "subject": "business",
+      "title": "The café that wanted to be famous everywhere",
+      "topic": "Developing business strategy",
+      "refs": [
+        "CIE:6.2.1",
+        "IB:tool-swot"
+      ],
+      "original": "../business/?bite=strategy",
+      "status": "pending"
+    },
+    {
+      "id": "implementation",
+      "subject": "business",
+      "title": "The strategy everyone agreed with and nobody followed",
+      "topic": "Corporate planning and implementation",
+      "refs": [
+        "CIE:6.2.2"
+      ],
+      "original": "../business/?bite=implementation",
+      "status": "pending"
+    },
+    {
+      "id": "structure-objectives",
+      "subject": "business",
+      "title": "The small company that became too slow to ask permission",
+      "topic": "Organisational structure and objectives",
+      "refs": [
+        "CIE:7.1.1"
+      ],
+      "original": "../business/?bite=structure-objectives",
+      "status": "pending"
+    },
+    {
+      "id": "structures",
+      "subject": "business",
+      "title": "The employee who had two bosses",
+      "topic": "Organisational structures",
+      "refs": [
+        "CIE:7.1.2",
+        "IGCSE:2.2.1",
+        "IB:2.2"
+      ],
+      "original": "../business/?bite=structures",
+      "status": "pending"
+    },
+    {
+      "id": "delegation",
+      "subject": "business",
+      "title": "The boss who stopped checking every receipt",
+      "topic": "Delegation and accountability",
+      "refs": [
+        "CIE:7.1.3"
+      ],
+      "original": "../business/?bite=delegation",
+      "status": "pending"
+    },
+    {
+      "id": "control",
+      "subject": "business",
+      "title": "The factory that hid mistakes until Friday",
+      "topic": "Authority, control and trust",
+      "refs": [
+        "CIE:7.1.4"
+      ],
+      "original": "../business/?bite=control",
+      "status": "pending"
+    },
+    {
+      "id": "centralise",
+      "subject": "business",
+      "title": "The Hong Kong branch that couldn't sell an umbrella",
+      "topic": "Centralisation and decentralisation",
+      "refs": [
+        "CIE:7.1.5"
+      ],
+      "original": "../business/?bite=centralise",
+      "status": "pending"
+    },
+    {
+      "id": "line-staff",
+      "subject": "business",
+      "title": "The adviser nobody had to obey",
+      "topic": "Line and staff authority",
+      "refs": [
+        "CIE:7.1.6"
+      ],
+      "original": "../business/?bite=line-staff",
+      "status": "pending"
+    },
+    {
+      "id": "communication",
+      "subject": "business",
+      "title": "The delivery that went to the wrong school",
+      "topic": "Business communication",
+      "refs": [
+        "CIE:7.2.1",
+        "IGCSE:2.3.1",
+        "IB:2.6"
+      ],
+      "original": "../business/?bite=communication",
+      "status": "pending"
+    },
+    {
+      "id": "comm-methods",
+      "subject": "business",
+      "title": "The email that couldn't explain a broken machine",
+      "topic": "Methods of communication",
+      "refs": [
+        "CIE:7.2.2"
+      ],
+      "original": "../business/?bite=comm-methods",
+      "status": "pending"
+    },
+    {
+      "id": "comm-channels",
+      "subject": "business",
+      "title": "The rumour that travelled faster than management",
+      "topic": "Communication channels",
+      "refs": [
+        "CIE:7.2.3"
+      ],
+      "original": "../business/?bite=comm-channels",
+      "status": "pending"
+    },
+    {
+      "id": "comm-barriers",
+      "subject": "business",
+      "title": "The instruction that meant two different things",
+      "topic": "Barriers to communication",
+      "refs": [
+        "CIE:7.2.4",
+        "IGCSE:2.3.2"
+      ],
+      "original": "../business/?bite=comm-barriers",
+      "status": "pending"
+    },
+    {
+      "id": "comm-management",
+      "subject": "business",
+      "title": "The suggestion box that became a dustbin",
+      "topic": "Managing effective communication",
+      "refs": [
+        "CIE:7.2.5"
+      ],
+      "original": "../business/?bite=comm-management",
+      "status": "pending"
+    },
+    {
+      "id": "leadership",
+      "subject": "business",
+      "title": "The manager who stopped asking for votes",
+      "topic": "Leadership styles",
+      "refs": [
+        "CIE:7.3.1",
+        "IGCSE:2.2.3",
+        "IB:2.3"
+      ],
+      "original": "../business/?bite=leadership",
+      "status": "pending"
+    },
+    {
+      "id": "leadership-theory",
+      "subject": "business",
+      "title": "The excellent manager who failed in another shop",
+      "topic": "Leadership theories",
+      "refs": [
+        "CIE:7.3.2"
+      ],
+      "original": "../business/?bite=leadership-theory",
+      "status": "pending"
+    },
+    {
+      "id": "emotional",
+      "subject": "business",
+      "title": "The supervisor who won an argument and lost the team",
+      "topic": "Emotional intelligence",
+      "refs": [
+        "CIE:7.3.3"
+      ],
+      "original": "../business/?bite=emotional",
+      "status": "pending"
+    },
+    {
+      "id": "hr-strategy",
+      "subject": "business",
+      "title": "The company that saved salaries and lost its future",
+      "topic": "Human resource strategy",
+      "refs": [
+        "CIE:7.4.1"
+      ],
+      "original": "../business/?bite=hr-strategy",
+      "status": "pending"
+    },
+    {
+      "id": "elasticity",
+      "subject": "business",
+      "title": "The price rise that shrank revenue",
+      "topic": "Price elasticity of demand",
+      "refs": [
+        "CIE:8.1.1"
+      ],
+      "original": "../business/?bite=elasticity",
+      "status": "pending"
+    },
+    {
+      "id": "product-dev",
+      "subject": "business",
+      "title": "The prototype that cost a fortune and saved a fortune",
+      "topic": "Product development and R&D",
+      "refs": [
+        "CIE:8.1.2",
+        "IB:5.8"
+      ],
+      "original": "../business/?bite=product-dev",
+      "status": "pending"
+    },
+    {
+      "id": "forecast",
+      "subject": "business",
+      "title": "The ice cream forecast that forgot the weather",
+      "topic": "Sales forecasting",
+      "refs": [
+        "CIE:8.1.3",
+        "IB:4.3"
+      ],
+      "original": "../business/?bite=forecast",
+      "status": "pending"
+    },
+    {
+      "id": "marketing-plan",
+      "subject": "business",
+      "title": "The brilliant campaign that had no target",
+      "topic": "Marketing planning",
+      "refs": [
+        "CIE:8.2.1",
+        "IGCSE:3.3.6",
+        "IB:4.2"
+      ],
+      "original": "../business/?bite=marketing-plan",
+      "status": "pending"
+    },
+    {
+      "id": "marketing-approach",
+      "subject": "business",
+      "title": "The product nobody had asked for",
+      "topic": "Approaches to marketing strategy",
+      "refs": [
+        "CIE:8.2.2"
+      ],
+      "original": "../business/?bite=marketing-approach",
+      "status": "pending"
+    },
+    {
+      "id": "global-marketing",
+      "subject": "business",
+      "title": "The snack whose advert failed at the border",
+      "topic": "International marketing strategy",
+      "refs": [
+        "CIE:8.2.3",
+        "IGCSE:3.3.7",
+        "IB:4.6"
+      ],
+      "original": "../business/?bite=global-marketing",
+      "status": "pending"
+    },
+    {
+      "id": "location",
+      "subject": "business",
+      "title": "The bakery that moved to a cheaper street and lost customers",
+      "topic": "Business location",
+      "refs": [
+        "CIE:9.1.1",
+        "IGCSE:4.6.1",
+        "IB:5.4"
+      ],
+      "original": "../business/?bite=location",
+      "status": "pending"
+    },
+    {
+      "id": "scale",
+      "subject": "business",
+      "title": "The factory that grew too big to save money",
+      "topic": "Economies and diseconomies of scale",
+      "refs": [
+        "CIE:9.1.2",
+        "IGCSE:4.4.2"
+      ],
+      "original": "../business/?bite=scale",
+      "status": "pending"
+    },
+    {
+      "id": "quality",
+      "subject": "business",
+      "title": "The factory that stopped checking every finished product",
+      "topic": "Quality control and assurance",
+      "refs": [
+        "CIE:9.2.1",
+        "IGCSE:4.5.1",
+        "IB:5.3"
+      ],
+      "original": "../business/?bite=quality",
+      "status": "pending"
+    },
+    {
+      "id": "benchmark",
+      "subject": "business",
+      "title": "The hospital café that copied an airport",
+      "topic": "Benchmarking",
+      "refs": [
+        "CIE:9.2.2"
+      ],
+      "original": "../business/?bite=benchmark",
+      "status": "pending"
+    },
+    {
+      "id": "operational",
+      "subject": "business",
+      "title": "The cheaper part that made repairs expensive",
+      "topic": "Operational decisions",
+      "refs": [
+        "CIE:9.3.1"
+      ],
+      "original": "../business/?bite=operational",
+      "status": "pending"
+    },
+    {
+      "id": "flexibility",
+      "subject": "business",
+      "title": "The factory that changed its mind in twenty minutes",
+      "topic": "Flexibility and innovation",
+      "refs": [
+        "CIE:9.3.2"
+      ],
+      "original": "../business/?bite=flexibility",
+      "status": "pending"
+    },
+    {
+      "id": "erp",
+      "subject": "business",
+      "title": "The company that sold the same last chair three times",
+      "topic": "Enterprise resource planning and MIS",
+      "refs": [
+        "CIE:9.3.3",
+        "IB:5.9"
+      ],
+      "original": "../business/?bite=erp",
+      "status": "pending"
+    },
+    {
+      "id": "lean",
+      "subject": "business",
+      "title": "The factory that paid people to walk less",
+      "topic": "Lean production",
+      "refs": [
+        "CIE:9.3.4"
+      ],
+      "original": "../business/?bite=lean",
+      "status": "pending"
+    },
+    {
+      "id": "operations-plan",
+      "subject": "business",
+      "title": "The café that was ready except for the electricity",
+      "topic": "Operations planning and critical path",
+      "refs": [
+        "CIE:9.3.5",
+        "IB:5.6",
+        "IB:tool-critical"
+      ],
+      "original": "../business/?bite=operations-plan",
+      "status": "pending"
+    },
+    {
+      "id": "profit-statement",
+      "subject": "business",
+      "title": "The £100,000 shop that made only £5,000",
+      "topic": "Statement of profit or loss",
+      "refs": [
+        "CIE:10.1.1",
+        "IGCSE:5.3.1",
+        "IGCSE:5.3.2",
+        "IB:3.4"
+      ],
+      "original": "../business/?bite=profit-statement",
+      "status": "pending"
+    },
+    {
+      "id": "position",
+      "subject": "business",
+      "title": "The business with £200,000 that its owner couldn't spend",
+      "topic": "Statement of financial position",
+      "refs": [
+        "CIE:10.1.2",
+        "IGCSE:5.4.1"
+      ],
+      "original": "../business/?bite=position",
+      "status": "pending"
+    },
+    {
+      "id": "valuation",
+      "subject": "business",
+      "title": "The old coats that were worth less than their labels",
+      "topic": "Inventory valuation",
+      "refs": [
+        "CIE:10.1.3"
+      ],
+      "original": "../business/?bite=valuation",
+      "status": "pending"
+    },
+    {
+      "id": "depreciation",
+      "subject": "business",
+      "title": "The van that cost money without a new bill",
+      "topic": "Depreciation",
+      "refs": [
+        "CIE:10.1.4"
+      ],
+      "original": "../business/?bite=depreciation",
+      "status": "pending"
+    },
+    {
+      "id": "liquidity",
+      "subject": "business",
+      "title": "The shop with a comfortable ratio and uncomfortable bills",
+      "topic": "Liquidity ratios",
+      "refs": [
+        "CIE:10.2.1",
+        "IGCSE:5.5.2",
+        "IB:3.5"
+      ],
+      "original": "../business/?bite=liquidity",
+      "status": "pending"
+    },
+    {
+      "id": "profitability",
+      "subject": "business",
+      "title": "The bigger restaurant with the smaller margin",
+      "topic": "Profitability ratios",
+      "refs": [
+        "CIE:10.2.2",
+        "IGCSE:5.5.1",
+        "IB:3.5-focus-profitability"
+      ],
+      "original": "../business/?bite=profitability",
+      "status": "pending"
+    },
+    {
+      "id": "efficiency-ratios",
+      "subject": "business",
+      "title": "The shop that sold stock before it paid for it",
+      "topic": "Financial efficiency ratios",
+      "refs": [
+        "CIE:10.2.3"
+      ],
+      "original": "../business/?bite=efficiency-ratios",
+      "status": "pending"
+    },
+    {
+      "id": "gearing",
+      "subject": "business",
+      "title": "The profitable factory that feared interest rates",
+      "topic": "Gearing and financial risk",
+      "refs": [
+        "CIE:10.2.4",
+        "IB:3.6"
+      ],
+      "original": "../business/?bite=gearing",
+      "status": "pending"
+    },
+    {
+      "id": "investment-ratios",
+      "subject": "business",
+      "title": "The company with a rising share price and worried investors",
+      "topic": "Shareholder investment ratios",
+      "refs": [
+        "CIE:10.2.5"
+      ],
+      "original": "../business/?bite=investment-ratios",
+      "status": "pending"
+    },
+    {
+      "id": "appraisal-concept",
+      "subject": "business",
+      "title": "The machine that looked cheaper than doing nothing",
+      "topic": "Investment appraisal",
+      "refs": [
+        "CIE:10.3.1",
+        "IB:3.8"
+      ],
+      "original": "../business/?bite=appraisal-concept",
+      "status": "pending"
+    },
+    {
+      "id": "payback",
+      "subject": "business",
+      "title": "The machine that paid back twice as fast without earning more",
+      "topic": "Payback and accounting rate of return",
+      "refs": [
+        "CIE:10.3.2",
+        "IB:3.8-focus-payback"
+      ],
+      "original": "../business/?bite=payback",
+      "status": "pending"
+    },
+    {
+      "id": "npv",
+      "subject": "business",
+      "title": "The £1,000 that wasn't worth £1,000",
+      "topic": "Net present value",
+      "refs": [
+        "CIE:10.3.3",
+        "IB:3.8-focus-npv"
+      ],
+      "original": "../business/?bite=npv",
+      "status": "pending"
+    },
+    {
+      "id": "appraisal-decisions",
+      "subject": "business",
+      "title": "The profitable project the board rejected",
+      "topic": "Investment appraisal decisions",
+      "refs": [
+        "CIE:10.3.4"
+      ],
+      "original": "../business/?bite=appraisal-decisions",
+      "status": "pending"
+    },
+    {
+      "id": "accounts-data",
+      "subject": "business",
+      "title": "The same accounts that worried the bank and delighted the owner",
+      "topic": "Accounting data and stakeholders",
+      "refs": [
+        "CIE:10.4.1",
+        "IGCSE:5.5.3"
+      ],
+      "original": "../business/?bite=accounts-data",
+      "status": "pending"
+    },
+    {
+      "id": "ratio-strategy",
+      "subject": "business",
+      "title": "The branch that looked profitable until everything was compared",
+      "topic": "Accounting and ratio-based strategy",
+      "refs": [
+        "CIE:10.4.2"
+      ],
+      "original": "../business/?bite=ratio-strategy",
+      "status": "pending"
+    },
+    {
+      "id": "failure",
+      "subject": "business",
+      "title": "The queue that fooled a shop owner",
+      "topic": "Business success and failure",
+      "refs": [
+        "IGCSE:1.3.4"
+      ],
+      "original": "../business/?bite=failure",
+      "status": "pending"
+    },
+    {
+      "id": "ecommerce",
+      "subject": "business",
+      "title": "The shop that opened without opening",
+      "topic": "E-commerce",
+      "refs": [
+        "IGCSE:3.3.5"
+      ],
+      "original": "../business/?bite=ecommerce",
+      "status": "pending"
+    },
+    {
+      "id": "sustainable-production",
+      "subject": "business",
+      "title": "The can that came back to the factory",
+      "topic": "Sustainable production",
+      "refs": [
+        "IGCSE:4.3.1"
+      ],
+      "original": "../business/?bite=sustainable-production",
+      "status": "pending"
+    },
+    {
+      "id": "external-costs",
+      "subject": "business",
+      "title": "The restaurant that sent a bill to the neighbours",
+      "topic": "External costs and benefits",
+      "refs": [
+        "IGCSE:6.2.3"
+      ],
+      "original": "../business/?bite=external-costs",
+      "status": "pending"
+    },
+    {
+      "id": "exchange",
+      "subject": "business",
+      "title": "The unchanged shoe order that suddenly cost more",
+      "topic": "Exchange rates and business",
+      "refs": [
+        "IGCSE:6.2.4"
+      ],
+      "original": "../business/?bite=exchange",
+      "status": "pending"
+    },
+    {
+      "id": "ethics",
+      "subject": "business",
+      "title": "The cheap shirt nobody wanted to explain",
+      "topic": "Business ethics",
+      "refs": [
+        "IGCSE:6.4.1"
+      ],
+      "original": "../business/?bite=ethics",
+      "status": "pending"
+    },
+    {
+      "id": "pressure",
+      "subject": "business",
+      "title": "The photograph that changed a supermarket's packaging",
+      "topic": "Pressure groups",
+      "refs": [
+        "IGCSE:6.5.1"
+      ],
+      "original": "../business/?bite=pressure",
+      "status": "pending"
+    },
+    {
+      "id": "culture",
+      "subject": "business",
+      "title": "The meeting where everyone agreed and nobody agreed",
+      "topic": "Organisational culture",
+      "refs": [
+        "IB:2.5"
+      ],
+      "original": "../business/?bite=culture",
+      "status": "pending"
+    },
+    {
+      "id": "crisis",
+      "subject": "business",
+      "title": "The restaurant that served lunch with no electricity",
+      "topic": "Crisis management and contingency planning",
+      "refs": [
+        "IB:5.7"
+      ],
+      "original": "../business/?bite=crisis",
+      "status": "pending"
+    },
+    {
+      "id": "decision-tree",
+      "subject": "business",
+      "title": "The food truck that had to choose before it knew the weather",
+      "topic": "Decision trees",
+      "refs": [
+        "IB:tool-tree"
+      ],
+      "original": "../business/?bite=decision-tree",
+      "status": "pending"
+    },
+    {
+      "id": "force-field",
+      "subject": "business",
+      "title": "The warehouse whose workers resisted a better system",
+      "topic": "Force field analysis",
+      "refs": [
+        "IB:tool-force"
+      ],
+      "original": "../business/?bite=force-field",
+      "status": "pending"
+    },
+    {
+      "id": "steeple",
+      "subject": "business",
+      "title": "The bicycle rental company that discovered six surprises",
+      "topic": "STEEPLE analysis",
+      "refs": [
+        "IB:tool-steeple"
+      ],
+      "original": "../business/?bite=steeple",
+      "status": "pending"
+    },
+    {
+      "id": "descriptive",
+      "subject": "business",
+      "title": "The average order that nobody placed",
+      "topic": "Descriptive statistics",
+      "refs": [
+        "IB:tool-stats"
+      ],
+      "original": "../business/?bite=descriptive",
+      "status": "pending"
+    },
+    {
+      "id": "circular",
+      "subject": "business",
+      "title": "The washing machine that returned to its maker",
+      "topic": "Circular business models",
+      "refs": [
+        "IB:tool-circular"
+      ],
+      "original": "../business/?bite=circular",
+      "status": "pending"
+    },
+    {
+      "id": "gantt",
+      "subject": "business",
+      "title": "The shop that renovated twice",
+      "topic": "Gantt charts",
+      "refs": [
+        "IB:tool-gantt"
+      ],
+      "original": "../business/?bite=gantt",
+      "status": "pending"
+    },
+    {
+      "id": "porter",
+      "subject": "business",
+      "title": "The restaurant that tried to be luxury and cheap",
+      "topic": "Porter's generic strategies",
+      "refs": [
+        "IB:tool-porter"
+      ],
+      "original": "../business/?bite=porter",
+      "status": "pending"
+    },
+    {
+      "id": "contribution-tool",
+      "subject": "business",
+      "title": "The school trip that paid for the empty bus",
+      "topic": "Contribution analysis",
+      "refs": [
+        "IB:tool-contribution"
+      ],
+      "original": "../business/?bite=contribution-tool",
+      "status": "pending"
+    },
+    {
+      "id": "hacs",
+      "subject": "business",
+      "title": "The manager whose silence was mistaken for agreement",
+      "topic": "Hofstede's cultural dimensions",
+      "refs": [
+        "IB:tool-culture"
+      ],
+      "original": "../business/?bite=hacs",
+      "status": "pending"
+    },
+    {
+      "id": "business-cycle",
+      "subject": "business",
+      "title": "The car showroom that became a waiting room",
+      "topic": "Business cycle",
+      "refs": [
+        "IGCSE:6.1.1"
+      ],
+      "original": "../business/?bite=business-cycle",
+      "status": "pending"
+    },
+    {
+      "id": "employment-law",
+      "subject": "business",
+      "title": "The new worker who didn't know when she was paid",
+      "topic": "Employment contracts and legal controls",
+      "refs": [
+        "IGCSE:2.1.2"
+      ],
+      "original": "../business/?bite=employment-law",
+      "status": "pending"
+    },
+    {
+      "id": "globalisation",
+      "subject": "business",
+      "title": "The phone that had travelled more than its owner",
+      "topic": "Globalisation",
+      "refs": [
+        "IGCSE:6.2.1"
+      ],
+      "original": "../business/?bite=globalisation",
+      "status": "pending"
+    },
+    {
+      "id": "ansoff",
+      "subject": "business",
+      "title": "The lemonade seller who wanted to sell bicycles",
+      "topic": "Ansoff matrix",
+      "refs": [
+        "IB:tool-ansoff",
+        "CIE:6.2.1-focus-ansoff"
+      ],
+      "original": "../business/?bite=ansoff",
+      "status": "pending"
+    },
+    {
+      "id": "regression",
+      "subject": "business",
+      "title": "The advert that seemed to predict sales perfectly",
+      "topic": "Simple linear regression",
+      "refs": [
+        "IB:tool-regression"
+      ],
+      "original": "../business/?bite=regression",
+      "status": "pending"
+    },
+    {
+      "id": "limited",
+      "subject": "business",
+      "title": "The investor who slept through a factory failure",
+      "topic": "Limited liability companies",
+      "refs": [
+        "CIE:1.2.2-focus-limited",
+        "IGCSE:1.4.1-focus-limited",
+        "IB:1.2-focus-limited"
+      ],
+      "original": "../business/?bite=limited",
+      "status": "pending"
+    },
+    {
+      "id": "franchise",
+      "subject": "business",
+      "title": "The burger shop that wasn't allowed to change its burgers",
+      "topic": "Franchising",
+      "refs": [
+        "CIE:1.2.2-focus-franchise",
+        "IGCSE:1.4.1-focus-franchise",
+        "IB:1.2-focus-franchise"
+      ],
+      "original": "../business/?bite=franchise",
+      "status": "pending"
+    },
+    {
+      "id": "social-enterprise",
+      "subject": "business",
+      "title": "The shop that hired somebody its rivals wouldn't",
+      "topic": "Social enterprise",
+      "refs": [
+        "IB:1.2-focus-social",
+        "IGCSE:1.4.1-focus-social"
+      ],
+      "original": "../business/?bite=social-enterprise",
+      "status": "pending"
+    },
+    {
+      "id": "maslow",
+      "subject": "business",
+      "title": "The award that nobody wanted",
+      "topic": "Maslow's hierarchy of needs",
+      "refs": [
+        "CIE:2.2.3-focus-maslow",
+        "IB:2.4-focus-maslow"
+      ],
+      "original": "../business/?bite=maslow",
+      "status": "pending"
+    },
+    {
+      "id": "herzberg",
+      "subject": "business",
+      "title": "The office that fixed everything and inspired nobody",
+      "topic": "Herzberg's two-factor theory",
+      "refs": [
+        "CIE:2.2.3-focus-herzberg",
+        "IGCSE:2.4.2-focus-herzberg",
+        "IB:2.4-focus-herzberg"
+      ],
+      "original": "../business/?bite=herzberg",
+      "status": "pending"
+    },
+    {
+      "id": "taylor",
+      "subject": "business",
+      "title": "The extra pound that made the packing line faster",
+      "topic": "Taylor's scientific management",
+      "refs": [
+        "CIE:2.2.3-focus-taylor",
+        "IB:2.4-focus-taylor"
+      ],
+      "original": "../business/?bite=taylor",
+      "status": "pending"
+    },
+    {
+      "id": "sevenps",
+      "subject": "business",
+      "title": "The perfect hotel room with the terrible review",
+      "topic": "The seven Ps of service marketing",
+      "refs": [
+        "IB:4.5-focus-service"
+      ],
+      "original": "../business/?bite=sevenps",
+      "status": "pending"
+    },
+    {
+      "id": "price-skim",
+      "subject": "business",
+      "title": "The headphones that got cheaper after everyone queued",
+      "topic": "Price skimming",
+      "refs": [
+        "CIE:3.3.4-focus-skimming",
+        "IGCSE:3.3.2-focus-skimming",
+        "IB:4.5-focus-skimming"
+      ],
+      "original": "../business/?bite=price-skim",
+      "status": "pending"
+    },
+    {
+      "id": "penetration",
+      "subject": "business",
+      "title": "The subscription that was almost free",
+      "topic": "Penetration pricing",
+      "refs": [
+        "CIE:3.3.4-focus-penetration",
+        "IGCSE:3.3.2-focus-penetration",
+        "IB:4.5-focus-penetration"
+      ],
+      "original": "../business/?bite=penetration",
+      "status": "pending"
+    },
+    {
+      "id": "costplus",
+      "subject": "business",
+      "title": "The cake that cost £10 and sat in the window",
+      "topic": "Cost-plus pricing",
+      "refs": [
+        "CIE:3.3.4-focus-cost-plus",
+        "IGCSE:3.3.2-focus-cost-plus",
+        "IB:4.5-focus-cost-plus"
+      ],
+      "original": "../business/?bite=costplus",
+      "status": "pending"
+    }
+  ]
+}

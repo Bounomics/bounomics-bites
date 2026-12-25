@@ -10,3 +10,7 @@ A standalone, static, graphic-novel collection; existing Economics, Business and
 - Original narrated Bite linked separately.
 
 - The vocabulary ending is rendered as a responsive comic-panel glossary, with selectable definitions and story examples. A story can supply a 3×2 or other equal-cell illustration atlas in vocabularyArt and assign the corresponding artIndex to each term. If an atlas is unavailable, the same comic-styled text panels remain readable.
+
+## Production workflow
+The production queue records the 523 source Bite IDs from the Economics (374) and Business (149) catalogues, with only finished and checked comics marked illustrated. `content.json` is the published collection; unfinished queue entries are not exposed as comics.
+New comics may supply `pages[].panels` in place of a whole baked-in image. Each panel provides an illustration atlas cell, alt text, scene caption and ordered speaker-labelled dialogue. This keeps the artwork consistent and the teaching text selectable, editable and unambiguous. Existing full-page comics continue to use `pages[].image` intact. Every new comic has five narrative pages and one final six-term illustrated vocabulary slide. Qualification codes match the original Bites' syllabus mappings; internal IB subsection codes are retained.
