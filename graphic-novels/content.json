@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stories": [
     {
       "id": "as-1-1-3",
@@ -209,7 +209,9 @@
         {
           "scene": "Saturday morning · Three invitations",
           "context": "Daniel is planning a special day with his daughter Nia.",
-          "panels": [
+          "transcript": "Panel 1 — Three invitations land on the breakfast table.\nDANIEL: Take a look! We could spend the day anywhere.\n\nPanel 2\nNIA: Anywhere? What are the choices?\n\nPanel 3 — Nia studies the invitations.\nNIA: A beach house, a ski chalet and your football club?\nDANIEL: Exactly. I thought we could do all three.",
+          "image": "art/scarcity-comic-01.webp",
+          "sourcePanels": [
             {
               "artIndex": 0,
               "image": "art/scarcity-a.webp",
@@ -250,13 +252,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Three invitations land on the breakfast table.\nDANIEL: Take a look! We could spend the day anywhere.\nNIA: Anywhere? What are the choices?\n\nPanel 2 — Nia studies the invitations.\nNIA: A beach house, a ski chalet and your football club?\nDANIEL: Exactly. I thought we could do all three."
+          ]
         },
         {
           "scene": "Saturday morning · The perfect plan",
           "context": "Daniel can afford each trip, so he assumes they can do everything.",
-          "panels": [
+          "transcript": "Panel 1 — Daniel points to the beach house invitation.\nDANIEL: Lunch by the sea. Then we could visit our chalet.\n\nPanel 2\nNIA: And the match?\n\nPanel 3 — Daniel points to the other invitations.\nDANIEL: We’ll watch the team play too. I’ll make it happen.\nNIA: Sounds brilliant. But when do they all start?",
+          "image": "art/scarcity-comic-02.webp",
+          "sourcePanels": [
             {
               "artIndex": 2,
               "image": "art/scarcity-a.webp",
@@ -297,13 +300,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Daniel points to the beach house invitation.\nDANIEL: Lunch by the sea. Then we could visit our chalet.\nNIA: And the match?\n\nPanel 2 — Daniel points to the other invitations.\nDANIEL: We’ll watch the team play too. I’ll make it happen.\nNIA: Sounds brilliant. But when do they all start?"
+          ]
         },
         {
           "scene": "Saturday morning · One small problem",
           "context": "Nia notices a clash in the schedule.",
-          "panels": [
+          "transcript": "Panel 1 — All three events begin at noon.\nNIA: Lunch, the ski event and kick-off are all at twelve!\n\nPanel 2\nDANIEL: Then I’ll get the helicopter ready.\n\nPanel 3 — Omar, Daniel’s assistant, hears the plan.\nDANIEL: Omar, arrange the quickest route between all three.\nOMAR: I can speed up the journey. I can’t make noon last longer.",
+          "image": "art/scarcity-comic-03.webp",
+          "sourcePanels": [
             {
               "artIndex": 4,
               "image": "art/scarcity-a.webp",
@@ -344,13 +348,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — All three events begin at noon.\nNIA: Lunch, the ski event and kick-off are all at twelve!\nDANIEL: Then I’ll get the helicopter ready.\n\nPanel 2 — Omar, Daniel’s assistant, hears the plan.\nDANIEL: Omar, arrange the quickest route between all three.\nOMAR: I can speed up the journey. I can’t make noon last longer."
+          ]
         },
         {
           "scene": "Saturday · The impossible purchase",
           "context": "Even the fastest journey cannot allow Daniel to attend three simultaneous events in different places.",
-          "panels": [
+          "transcript": "Panel 1 — Omar checks the schedule again.\nOMAR: Even if we could travel instantly, you’d still only be in one place at a time.\n\nPanel 2\nDANIEL: Could we move the match?\n\nPanel 3 — Nia laughs, pointing at the clock.\nNIA: You’re not asking thousands of fans to change their plans!\nDANIEL: You’re right. We have to choose.",
+          "image": "art/scarcity-comic-04.webp",
+          "sourcePanels": [
             {
               "artIndex": 0,
               "image": "art/scarcity-b.webp",
@@ -391,13 +396,14 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — Omar checks the schedule again.\nOMAR: Even if we could travel instantly, you’d still only be in one place at a time.\nDANIEL: Could we move the match?\n\nPanel 2 — Nia laughs, pointing at the clock.\nNIA: You’re not asking thousands of fans to change their plans!\nDANIEL: You’re right. We have to choose."
+          ]
         },
         {
           "scene": "Saturday afternoon · The answer",
           "context": "Daniel and Nia choose the football match. The other events must go ahead without them.",
-          "panels": [
+          "transcript": "Panel 1 — The pair enjoy the game together.\nDANIEL: I’m glad we chose this.\n\nPanel 2\nNIA: Me too. But the other two events have already finished.\n\nPanel 3 — After the match, Daniel finally understands.\nNIA: That’s scarcity, Dad. Our wants exceed the resources we have available.\nDANIEL: So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose.",
+          "image": "art/scarcity-comic-05.webp",
+          "sourcePanels": [
             {
               "artIndex": 2,
               "image": "art/scarcity-b.webp",
@@ -438,8 +444,7 @@
                 }
               ]
             }
-          ],
-          "transcript": "Panel 1 — The pair enjoy the game together.\nDANIEL: I’m glad we chose this.\nNIA: Me too. But the other two events have already finished.\n\nPanel 2 — After the match, Daniel finally understands.\nNIA: That’s scarcity, Dad. Our wants exceed the resources we have available.\nDANIEL: So the one thing I couldn’t buy was more time. Even my money couldn’t remove the need to choose."
+          ]
         }
       ],
       "vocabulary": [
